@@ -1,0 +1,25 @@
+<details class="session-minutes-attendance">
+  <summary><%= i18n('general.minutes-attendance') %></summary>
+  <% if (typeof attendance.opening_count === 'number') { %>
+    <p><strong><%= i18n('general.minutes-attendance-opening', { count: attendance.opening_count }) %></strong></p>
+  <% } %>
+  <% if (attendance.opening_present?.length) { %>
+    <p><%= attendance.opening_present.join(', ') %></p>
+  <% } %>
+  <% if (attendance.absent?.length) { %>
+    <p><strong><%= i18n('general.minutes-attendance-absent') %></strong> <%= attendance.absent.join(', ') %></p>
+  <% } %>
+  <% if (typeof attendance.participation_count === 'number') { %>
+    <p><strong><%= i18n('general.minutes-attendance-participation', { count: attendance.participation_count }) %></strong></p>
+  <% } %>
+  <% if (attendance.note) { %>
+    <p><%= attendance.note %></p>
+  <% } %>
+  <% if (attendance.changes?.length) { %>
+    <ul class="list-unstyled">
+      <% for (const change of attendance.changes) { %>
+        <li><%= change %></li>
+      <% } %>
+    </ul>
+  <% } %>
+</details>

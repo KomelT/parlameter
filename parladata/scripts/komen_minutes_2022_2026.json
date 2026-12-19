@@ -1,0 +1,2433 @@
+{
+  "2026061109220836": {
+    "source": "https://www.komen.si/mma/ZAPISNIK_23.REDNE_SEJE_Z_DNE_22.6.2026.pdf/2026080311594157/?m=1785751181",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Potrditev zapisnika 22. redne seje",
+        "summary": "Svet je potrdil zapisnik 22. redne seje z dne 20. 5. 2026.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Razširitev dnevnega reda",
+        "summary": "Svet je na dnevni red dodal soglasje k doplačilu oskrbnih stroškov in obvezno razlago odloka o občinskem prostorskem načrtu.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Potrditev dopolnjenega dnevnega reda",
+        "summary": "Svet je sprejel dopolnjeni dnevni red. Obvezna razlaga odloka o OPN je v potrjenem dnevnem redu uvrščena pod 17. točko.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 4,
+        "minutes_order": 4,
+        "title": "Razporeditev presežka ZGRS Sežana",
+        "summary": "Presežek za leto 2025 v višini 110.499,89 EUR je namenjen nabavi, servisiranju in vzdrževanju opreme in vozil. Delež Občine Komen znaša 14.132,93 EUR. Z uveljavitvijo tega sklepa preneha veljati prejšnji sklep z dne 1. 4. 2026.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 5,
+        "minutes_order": 5,
+        "title": "Seznanitev s poročilom o pogrebni in pokopališki dejavnosti",
+        "summary": "Svet se je seznanil s poročilom Komunale Sežana o 24-urni dežurni pogrebni službi in pokopališki dejavnosti za leto 2025.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 1
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 6,
+        "minutes_order": 6,
+        "title": "Seznanitev s poročilom o zbiranju in prevozu odpadkov",
+        "summary": "Svet se je seznanil s poročilom Komunale Sežana o izvajanju službe zbiranja in prevoza komunalnih odpadkov v letu 2025.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 7,
+        "agenda_order": 7,
+        "minutes_order": 7,
+        "title": "Seznanitev s poročilom Zdravstvenega doma Sežana",
+        "summary": "Svet se je seznanil z letnim poročilom Zdravstvenega doma Sežana za leto 2025.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 8,
+        "minutes_order": 8,
+        "title": "Sprejem Mladinske strategije 2026–2031",
+        "summary": "Svet je sprejel Mladinsko strategijo Občine Komen za obdobje 2026–2031.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 9,
+        "agenda_order": 9,
+        "minutes_order": 9,
+        "title": "Soglasje k oddelkom in sistemizaciji Vrtca Sežana",
+        "summary": "Svet je soglašal s številom in vrsto oddelkov ter s sistemizacijo delovnih mest v šolskem letu 2026/2027. Župana je pooblastil za soglasje k spremembi vrste oddelka pod pogoji iz sklepa.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 10,
+        "agenda_order": 10,
+        "minutes_order": 10,
+        "title": "Združitev obravnav odloka o Vrtcu Sežana",
+        "summary": "Ker v prvi obravnavi ni bilo vsebinskih pripomb, je svet združil prvo in drugo obravnavo odloka.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 11,
+        "agenda_order": 10,
+        "minutes_order": 10,
+        "title": "Sprejem odloka o ustanovitvi Vrtca Sežana",
+        "summary": "Svet je sprejel odlok o ustanovitvi javnega vzgojno-izobraževalnega zavoda Vrtec Sežana.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 12,
+        "agenda_order": 3,
+        "minutes_order": 11,
+        "title": "Soglasje k plačilu oziroma doplačilu oskrbe",
+        "summary": "Svet je izdal soglasje k plačilu oziroma doplačilu oskrbe v stanovanjski skupini zunaj mreže javne službe. O morebitni oprostitvi plačila odloči pristojni center za socialno delo.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        },
+        "added_to_agenda": true
+      },
+      {
+        "number": 13,
+        "agenda_order": 11,
+        "minutes_order": 12,
+        "title": "Seznanitev s pripravo regionalne prometne strategije",
+        "summary": "Svet se je seznanil s potekom, namenom in cilji priprave regionalne celostne prometne strategije Obalno-kraške regije.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 14,
+        "agenda_order": 12,
+        "minutes_order": 13,
+        "title": "Sprejem amandmaja k odloku o komunalnih odpadkih",
+        "summary": "Svet je sprejel amandma k 9. členu o obvezni vključitvi v zbiranje odpadkov in izjemah.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 15,
+        "agenda_order": 12,
+        "minutes_order": 13,
+        "title": "Sprejem odloka o komunalnih odpadkih",
+        "summary": "Svet je sprejel odlok o zbiranju in obdelavi določenih vrst komunalnih odpadkov ter odlaganju ostankov predelave ali odstranjevanja.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 16,
+        "agenda_order": 13,
+        "minutes_order": 14,
+        "title": "Sprejem odloka o turističnem vodenju",
+        "summary": "Svet je sprejel odlok o turističnem vodenju v občinah Divača, Hrpelje - Kozina, Komen, Miren - Kostanjevica in Sežana.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 17,
+        "agenda_order": 14,
+        "minutes_order": 15,
+        "title": "Predlog odloka o ustanovitvi Kraškega vodovoda Sežana ni sprejet",
+        "summary": "Zapisnik navaja 12 prisotnih, 3 glasove za in 7 proti. Preostala glasova nista opredeljena.",
+        "passed": false,
+        "tally": {
+          "for": 3,
+          "against": 7
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 18,
+        "agenda_order": 15,
+        "minutes_order": 16,
+        "title": "Sofinanciranje Pihalnega orkestra Komen v letu 2027",
+        "summary": "Svet je sprejel sklep o neposredni pogodbi za sofinanciranje dejavnosti, programov in projektov društva v letu 2027 do največ 50 % sredstev po finančnem načrtu društva.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 19,
+        "agenda_order": 15,
+        "minutes_order": 16,
+        "title": "Potrditev proračuna za leto 2027",
+        "summary": "Svet je potrdil odlok o proračunu Občine Komen za leto 2027 s prilogami v predlagani obliki in vsebini.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 20,
+        "agenda_order": 3,
+        "minutes_order": 17,
+        "title": "Obvezna razlaga 81. člena odloka o OPN",
+        "summary": "Svet je sprejel obvezno razlago šestega in desetega odstavka 81. člena odloka o občinskem prostorskem načrtu.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        },
+        "added_to_agenda": true
+      }
+    ]
+  },
+  "2026030313243832": {
+    "source": "https://www.komen.si/mma/Zapisnik_3._izredne_-_skupne_seje_OS_-12._3._2026.pdf/2026031814502765/?m=1773841827",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 1,
+        "minutes_order": 1,
+        "title": "Soglasje k imenovanju direktorja Zdravstvenega doma Sežana",
+        "summary": "Svet je soglašal z imenovanjem Petra Butinarja za direktorja Zdravstvenega doma Sežana za mandatno obdobje 2026–2030.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 1
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Odobritev konvencije in statuta ter pristop k EZTS Kras – Carso",
+        "summary": "Svet je odobril predloga konvencije in statuta, soglašal s pristopom občine v članstvo EZTS Kras – Carso ter pooblastil župana za podpis obeh dokumentov.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      }
+    ]
+  },
+  "2025111014443337": {
+    "source": "https://www.komen.si/mma/ZAPISNIK_18._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_19.11.2025.pdf/2025121813370408/?m=1766061424",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Potrditev zapisnika 17. redne seje",
+        "summary": "Svet je potrdil zapisnik 17. redne seje z dne 24. 9. 2025 z upoštevanjem pripombe.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Potrditev zapisnika 7. dopisne seje",
+        "summary": "Svet je potrdil zapisnik 7. dopisne seje z dne 29. 10. 2025.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Potrditev spremenjenega dnevnega reda",
+        "summary": "Svet je potrdil spremenjeni dnevni red brez predlagane 5. točke o navodilih za urejanje pokopališča. Naslednje točke so se preštevilčile.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 4,
+        "minutes_order": 4,
+        "title": "Potrditev programa pokopališke in dežurne pogrebne službe za leto 2026",
+        "summary": "Svet je potrdil program dela za leto 2026 v predlagani vsebini.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 6,
+        "minutes_order": 5,
+        "title": "Imenovanje predstavnika občine v svet Zdravstvenega doma Sežana",
+        "summary": "Svet je za predstavnika ustanoviteljice Občine Komen v svetu zavoda za štiriletni mandat imenoval Ivana Žezlino.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 7,
+        "minutes_order": 6,
+        "title": "Imenovanje predstavnika občine v skupščino razvojne agencije",
+        "summary": "Svet je za petletni mandat v skupščino Območne razvojne agencije Krasa in Brkinov imenoval Marka Bandellija, ki se je iz glasovanja izločil. Glasovalo je 11 članov; zapisnik 2 glasov ne opredeli.",
+        "passed": true,
+        "tally": {
+          "for": 9
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 7,
+        "agenda_order": 8,
+        "minutes_order": 7,
+        "title": "Imenovanje članov vaškega odbora Gabrovica–Coljava",
+        "summary": "Svet je za mandat 2022–2026 v odbor imenoval Boštjana Švaro, Gašperja Trobca, Nejca Guština, Tineta Coljo in Nika Coljo.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 9,
+        "minutes_order": 8,
+        "title": "Ukinitev statusa grajenega javnega dobra v Gabrovici",
+        "summary": "Svet je sprejel sklep o ukinitvi statusa grajenega javnega dobra na parcelah 1687/34 in 1687/36, obe k. o. 2423 Gabrovica.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 9,
+        "agenda_order": 10,
+        "minutes_order": 9,
+        "title": "Potrditev predloga proračuna za leto 2026 v prvi obravnavi",
+        "summary": "Svet je v prvi obravnavi potrdil predlagano obliko in vsebino odloka o proračunu s prilogami. Postopek sprejemanja se nadaljuje.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      }
+    ]
+  },
+  "2025091517301633": {
+    "source": "https://www.komen.si/mma/ZAPISNIK_17._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_24.9.2025.pdf/2025121813361624/?m=1766061376",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Potrditev zapisnika 16. redne seje",
+        "summary": "Zapisnik z dne 28. 5. 2025 je potrjen z upoštevanjem pripombe. Od 12 prisotnih je zapisanih 11 glasov za; preostali ni opredeljen.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 2,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Potrditev zapisnika 6. dopisne seje",
+        "summary": "Svet je potrdil zapisnik 6. dopisne seje z dne 11. 6. 2025.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Umik predloga cenika Gradu Štanjel",
+        "summary": "Svet je iz dnevnega reda umaknil predlog cenika občasne uporabe prostorov in storitev Gradu Štanjel za 2025/2026.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Skrajšani postopek za spremembo odloka o koncesiji",
+        "summary": "Svet je določil skrajšani postopek za spremembo odloka o koncesiji za upravljanje spomeniških območij in varstvo nepremične dediščine.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Skrajšani postopek za spremembe statuta",
+        "summary": "Svet je določil skrajšani postopek za spremembe Statuta Občine Komen.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Skrajšani postopek za spremembe poslovnika",
+        "summary": "Svet je določil skrajšani postopek za spremembe in dopolnitve poslovnika občinskega sveta.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 7,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Potrditev spremenjenega dnevnega reda",
+        "summary": "Svet je potrdil dnevni red z umikom predlagane 5. točke in preštevilčenjem naslednjih točk.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 4,
+        "minutes_order": 4,
+        "title": "Sofinanciranje Hiše dobre volje Komen",
+        "summary": "Neporabljena sredstva s proračunske postavke za leto 2025 se namenijo za delno sofinanciranje delovanja Hiše dobre volje. Višina se ugotovi decembra 2025.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 9,
+        "agenda_order": 6,
+        "minutes_order": 5,
+        "title": "Tehnična posodobitev občinskega prostorskega načrta",
+        "summary": "Svet je sprejel uskladitev grafičnega dela izvedbenega OPN s katastrom nepremičnin; identifikacijska številka akta je 3895.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 10,
+        "agenda_order": 7,
+        "minutes_order": 6,
+        "title": "Soglasje k razporeditvi presežka Zdravstvenega doma Sežana",
+        "summary": "Svet je soglašal z razporeditvijo presežka prihodkov nad odhodki v skladu s sklepom sveta zavoda z dne 22. 4. 2025.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 11,
+        "agenda_order": 8,
+        "minutes_order": 7,
+        "title": "Lokacijska preveritev v enoti KO-16 (CU)",
+        "summary": "Svet je dovolil individualno odstopanje od prostorskih izvedbenih pogojev za rekonstrukcijo in prizidavo gasilskega doma v Komnu.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 12,
+        "agenda_order": 9,
+        "minutes_order": 8,
+        "title": "Sprejem pravilnika za spodbujanje zaposlovanja",
+        "summary": "Svet je sprejel pravilnik o dodeljevanju proračunskih sredstev v predlaganem besedilu. Od 12 prisotnih je zapisanih 11 glasov za; preostali ni opredeljen.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 13,
+        "agenda_order": 10,
+        "minutes_order": 9,
+        "title": "Sprememba odloka o koncesiji za upravljanje spomeniških območij",
+        "summary": "Svet je sprejel spremembo odloka. Od 12 prisotnih je zapisanih 7 glasov za in 2 proti; ostali niso opredeljeni.",
+        "passed": true,
+        "tally": {
+          "for": 7,
+          "against": 2
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 14,
+        "agenda_order": 11,
+        "minutes_order": 10,
+        "title": "Sprememba pravilnika o plačah, prejemkih in povračilih",
+        "summary": "Svet je sprejel spremembo pravilnika o plačah in prejemkih občinskih funkcionarjev, članov delovnih teles in drugih organov ter o povračilih stroškov.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 15,
+        "agenda_order": 12,
+        "minutes_order": 11,
+        "title": "Prvi predlog za predstavnika v svetu Kraških lekarn",
+        "summary": "Prvi predlog za imenovanje predstavnika občine v svet zavoda ni bil sprejet.",
+        "passed": false,
+        "tally": {
+          "for": 5,
+          "against": 7
+        }
+      },
+      {
+        "number": 16,
+        "agenda_order": 12,
+        "minutes_order": 11,
+        "title": "Imenovanje predstavnice v svet Kraških lekarn",
+        "summary": "Svet je imenoval Alenko Tavčar. Od 11 prisotnih je zapisanih 6 glasov za in 1 proti; ostali niso opredeljeni.",
+        "passed": true,
+        "tally": {
+          "for": 6,
+          "against": 1
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 17,
+        "agenda_order": 13,
+        "minutes_order": 12,
+        "title": "Predlog imenovanja predstavnika v skupščino razvojne agencije",
+        "summary": "Predlog za imenovanje Sima Komela ni bil sprejet. Od 12 prisotnih je zapisan 1 glas za in 8 proti; ostali niso opredeljeni.",
+        "passed": false,
+        "tally": {
+          "for": 1,
+          "against": 8
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 18,
+        "agenda_order": 14,
+        "minutes_order": 13,
+        "title": "Sprejem sprememb Statuta Občine Komen",
+        "summary": "Svet je sprejel spremembe občinskega statuta.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 19,
+        "agenda_order": 16,
+        "minutes_order": 15,
+        "title": "Polletno poročilo o izvrševanju proračuna 2025",
+        "summary": "Svet je sprejel poročilo za obdobje od 1. 1. do 30. 6. 2025.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 20,
+        "agenda_order": 15,
+        "minutes_order": 14,
+        "title": "Amandma k poslovniku o številu rednih sej",
+        "summary": "Svet je sprejel amandma, po katerem poslovnik določa najmanj osem rednih sej letno. Od 12 prisotnih je zapisanih 8 glasov za; ostali niso opredeljeni.",
+        "passed": true,
+        "tally": {
+          "for": 8
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 21,
+        "agenda_order": 15,
+        "minutes_order": 14,
+        "title": "Sprejem sprememb poslovnika z amandmajem",
+        "summary": "Svet je sprejel spremembe in dopolnitve poslovnika z amandmajem. Od 12 prisotnih je zapisanih 9 glasov za; ostali niso opredeljeni.",
+        "passed": true,
+        "tally": {
+          "for": 9
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 22,
+        "agenda_order": 17,
+        "minutes_order": 16,
+        "title": "Sprejem prvega rebalansa proračuna 2025",
+        "summary": "Svet je sprejel prvi rebalans proračuna. Od 12 prisotnih je zapisanih 11 glasov za; preostali ni opredeljen.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 23,
+        "agenda_order": 18,
+        "minutes_order": 17,
+        "title": "Seznanitev s končnim poročilom nadzora nad postopkom OPN",
+        "summary": "Svet se je seznanil s poročilom nadzornega odbora. Od 12 prisotnih je zapisanih 8 glasov za in 3 proti; preostali ni opredeljen.",
+        "passed": true,
+        "tally": {
+          "for": 8,
+          "against": 3
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 24,
+        "agenda_order": 18,
+        "minutes_order": 17,
+        "title": "Nadaljnji ukrepi glede sprememb OPN",
+        "summary": "Svet je med drugim zahteval terminski načrt izvajalca, dodatni sestanek nadzornega odbora in pripravo gradiva za naslednjo sejo. Spremljanje napredka OPN naj bo stalna točka sej.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      }
+    ]
+  },
+  "2025021013080729": {
+    "source": "https://www.komen.si/mma/Potrjen_zapisnik__14._redna.pdf/2025040107075077/?m=1743484070",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Potrditev zapisnika 13. redne seje",
+        "summary": "Svet je potrdil zapisnik z dne 18. 12. 2024 z upoštevanjem pripomb.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Potrditev dnevnega reda",
+        "summary": "Svet je potrdil predlagani dnevni red.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 4,
+        "minutes_order": 4,
+        "title": "Potrditev cen ravnanja s komunalnimi odpadki",
+        "summary": "Svet je potrdil elaborat iz novembra 2024 in cene za Komen, skupaj 8,30 EUR na osebo z DDV. Cene se uporabljajo od 1. 3. 2025.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 5,
+        "minutes_order": 5,
+        "title": "Podpora nabavi gasilskega vozila PGD Komen",
+        "summary": "Svet je podprl nabavo vozila GCGP-1 ter sprejel zagotovitev 50.000 EUR letno za odplačevanje obveznosti do vključno leta 2031.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 7,
+        "minutes_order": 7,
+        "title": "Seznanitev s pojasnilom o boniteti zemljišč",
+        "summary": "Svet se je seznanil s pojasnilom Ministrstva za naravne vire in prostor oziroma Geodetske uprave RS.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 8,
+        "minutes_order": 8,
+        "title": "Imenovanje predstavnikov v svet osnovne šole",
+        "summary": "Svet je za predstavnike lokalne skupnosti v svetu OŠ Antona Šibelja – Stjenka Komen imenoval Saro Štrekelj Ličen, Davida Zego in Matjaža Brusa.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 7,
+        "agenda_order": 9,
+        "minutes_order": 9,
+        "title": "Imenovanje skupne predstavnice v svet knjižnice",
+        "summary": "Svet je za skupno predstavnico občin Hrpelje - Kozina in Komen v svetu Kosovelove knjižnice Sežana za mandat 2025–2029 imenoval Nives Mahne Čehovin.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 10,
+        "minutes_order": 10,
+        "title": "Predlog predstavnika občin v nadzornem svetu Komunale Sežana",
+        "summary": "Svet je skupščini družbe predlagal izvolitev Jožefa Strnada za predstavnika občin delničark za mandat 2025–2029.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 9,
+        "agenda_order": 11,
+        "minutes_order": 11,
+        "title": "Predlog predstavnice v svetu območne izpostave JSKD",
+        "summary": "Svet je predlagal imenovanje Silvestre Grižnik Kačič za predstavnico Občine Komen v svetu območne izpostave JSKD Sežana.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 10,
+        "agenda_order": 12,
+        "minutes_order": 12,
+        "title": "Imenovanje članov vaškega odbora Komen",
+        "summary": "Svet je za mandat 2022–2026 imenoval Jožefa Strnada, Primoža Gustinčiča, Vasjo Furlana, Iris Žvanut in Darka Žiberno.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      }
+    ]
+  },
+  "2024120916022681": {
+    "source": "https://www.komen.si/mma/Potrjen_zapisnik__13._redna_seja.pdf/2025022615334389/?m=1740580423",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Potrditev zapisnika 12. redne seje",
+        "summary": "Svet je potrdil zapisnik z dne 27. 11. 2024. Od 13 prisotnih je zapisanih 10 glasov za; ostali niso opredeljeni.",
+        "passed": true,
+        "tally": {
+          "for": 10
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Skrajšani postopek za spremembo odloka o turistični taksi",
+        "summary": "Svet je potrdil skrajšani postopek, ne spremembe odloka. Obravnava 4. točke je bila prekinjena do odločitev sosednjih občin.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Potrditev dnevnega reda",
+        "summary": "Svet je potrdil dnevni red s skrajšanim postopkom za 4. točko.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 5,
+        "minutes_order": 5,
+        "title": "Sprejem letnega programa športa 2025",
+        "summary": "Svet je sprejel Letni program športa Občine Komen za leto 2025.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 6,
+        "minutes_order": 6,
+        "title": "Amandma k pravilniku o stanovanjskih subvencijah",
+        "summary": "Svet je sprejel amandma o subvencioniranju upravičenih stroškov priprave OPPN do višine izračunanega komunalnega prispevka. Od 13 prisotnih je zapisanih 9 glasov za; ostali niso opredeljeni.",
+        "passed": true,
+        "tally": {
+          "for": 9
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 6,
+        "agenda_order": 6,
+        "minutes_order": 6,
+        "title": "Spremembe pravilnika o stanovanjskih subvencijah",
+        "summary": "Svet je sprejel spremembe pravilnika o subvencijah mladim in mladim družinam za prvo reševanje stanovanjskega vprašanja. Od 13 prisotnih je zapisanih 12 glasov za; preostali ni opredeljen.",
+        "passed": true,
+        "tally": {
+          "for": 12
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 7,
+        "agenda_order": 7,
+        "minutes_order": 7,
+        "title": "Sofinanciranje Hiše dobre volje Komen",
+        "summary": "Svet je potrdil 50-odstotno sofinanciranje stroškov dela ene zaposlene v prvih treh mesecih leta 2025 pod pogoji iz sklepa in od 1. 4. 2025 še 50-odstotno subvencioniranje cene storitve za občane s stalnim prebivališčem v občini.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 8,
+        "minutes_order": 8,
+        "title": "Sofinanciranje Pihalnega orkestra Komen 2025",
+        "summary": "Svet je sprejel sklep o neposredni pogodbi za sofinanciranje dejavnosti, programov in projektov društva do največ 50 % sredstev po finančnem načrtu. Znesek določi proračun.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 9,
+        "agenda_order": 8,
+        "minutes_order": 8,
+        "title": "Sprejem proračuna za leto 2025",
+        "summary": "Svet je v drugi obravnavi sprejel odlok o proračunu Občine Komen za leto 2025 s prilogami.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      }
+    ]
+  },
+  "2024100714275316": {
+    "source": "https://www.komen.si/mma/Zapisnik_5._dopisne_seje_.pdf/2024120414032299/?m=1733317402",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 1,
+        "minutes_order": 1,
+        "title": "Dopolnitev odloka o kategorizaciji občinskih cest",
+        "summary": "Svet je po skrajšanem postopku sprejel dopolnitev odloka. Pravočasno je glasovalo 10 svetnikov.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      }
+    ]
+  },
+  "2024092515174891": {
+    "source": "https://www.komen.si/mma/ZApisnik_4._dopisne_seje_.pdf/2024120414040182/?m=1733317441",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 1,
+        "minutes_order": 1,
+        "title": "Sprejem pravilnika za razvoj kmetijstva in podeželja",
+        "summary": "Svet je sprejel pravilnik. Glasovalo je 11 svetnikov; pravočasno jih je glasovalo 10. Upoštevanih je bilo 10 glasov za in noben proti.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      }
+    ]
+  },
+  "2024090214383660": {
+    "source": "https://www.komen.si/mma/Zapisnik__11._redna..pdf/2024120512495378/?m=1733399393",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Potrditev zapisnika 10. redne seje",
+        "summary": "Svet je potrdil zapisnik 10. redne seje z dne 12. 6. 2024.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Potrditev zapisnika 3. dopisne seje",
+        "summary": "Svet je potrdil zapisnik 3. dopisne seje z upoštevanjem pripombe.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Skrajšani postopek za dopolnitev odloka o Vrtcu Sežana",
+        "summary": "Svet je potrdil obravnavo dopolnitve odloka po skrajšanem postopku.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Potrditev dnevnega reda",
+        "summary": "Svet je potrdil predlagani dnevni red. Predlog za dodatno točko je obravnaval v okviru vprašanj, pobud in odgovorov.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 4,
+        "minutes_order": 4,
+        "title": "Seznanitev s pripravo občinske celostne prometne strategije",
+        "summary": "Svet se je seznanil z nameni, cilji in postopkom priprave strategije.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 5,
+        "minutes_order": 5,
+        "title": "Seznanitev s poročilom o zbiranju in prevozu odpadkov",
+        "summary": "Svet se je seznanil s poročilom koncesionarja za leto 2023. Od 12 prisotnih je zapisanih 11 glasov za; preostali ni opredeljen.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 7,
+        "agenda_order": 6,
+        "minutes_order": 6,
+        "title": "Potrditev cen pitne vode in ravnanja z odpadnimi vodami",
+        "summary": "Svet je potrdil elaborata in cene z začetkom uporabe 1. 10. 2024 ter 30-odstotno subvencijo določenega dela omrežnine za gospodinjstva in neprofitne dejavnosti. Od 12 prisotnih je zapisanih 10 glasov za.",
+        "passed": true,
+        "tally": {
+          "for": 10
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 8,
+        "agenda_order": 6,
+        "minutes_order": 6,
+        "title": "Preveritev stroškov odvajanja in čiščenja odpadnih vod",
+        "summary": "Svet je pooblastil tričlansko komisijo za preveritev stroškov Kraškega vodovoda Sežana na območju Komna in poročanje na seji v novembru 2024.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 9,
+        "agenda_order": 7,
+        "minutes_order": 7,
+        "title": "Polletno poročilo o izvrševanju proračuna 2024",
+        "summary": "Svet je sprejel poročilo o izvrševanju proračuna v prvi polovici leta 2024.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 10,
+        "agenda_order": 8,
+        "minutes_order": 8,
+        "title": "Amandma k rebalansu proračuna 2024",
+        "summary": "Svet je 2.500 EUR s postavke za opravljanje funkcije podžupana prerazporedil na promocijo občine.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 11,
+        "agenda_order": 8,
+        "minutes_order": 8,
+        "title": "Sprejem rebalansa proračuna 2024",
+        "summary": "Svet je sprejel odlok o rebalansu z vključenim amandmajem.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 12,
+        "agenda_order": 9,
+        "minutes_order": 9,
+        "title": "Kratkotrajno parkiranje pri Zdravstveni postaji Komen",
+        "summary": "Svet je na zahodnem delu parkirišča določil parkiranje do dveh ur v času delovanja zdravstvene postaje, z označenim časom prihoda.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 13,
+        "agenda_order": 10,
+        "minutes_order": 10,
+        "title": "Sprememba tarife za pomožne parkirne površine",
+        "summary": "Najvišji znesek parkirnine za 24 ur je 8 EUR z DDV.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 14,
+        "agenda_order": 11,
+        "minutes_order": 11,
+        "title": "Sprememba tarife za plačljive parkirne površine",
+        "summary": "Najvišji znesek parkirnine za 24 ur je 8 EUR z DDV. Zapisnik tudi ta sklep označuje s številko 13.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        },
+        "minutes_number": 13
+      },
+      {
+        "number": 15,
+        "agenda_order": 12,
+        "minutes_order": 12,
+        "title": "Nadomestni član odbora za gospodarstvo, okolje in prostor",
+        "summary": "Svet je ugotovil prenehanje članstva Daliborju Kosmini in za preostanek mandata imenoval Andreja Malgaja.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        },
+        "minutes_number": 14
+      },
+      {
+        "number": 16,
+        "agenda_order": 13,
+        "minutes_order": 13,
+        "title": "Dopolnitev odloka o ustanovitvi Vrtca Sežana",
+        "summary": "Svet je po skrajšanem postopku sprejel dopolnitev odloka.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        },
+        "minutes_number": 15
+      },
+      {
+        "number": 17,
+        "agenda_order": 14,
+        "minutes_order": 14,
+        "title": "Priprava spremembe odloka o nadomestilu za uporabo stavbnega zemljišča",
+        "summary": "Uprava naj do naslednje seje pripravi predlog pravil za identifikacijo nezazidanih stavbnih zemljišč in izračun nadomestila. Zapisnik ima ta sklep pod številko 16.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        },
+        "minutes_number": 16
+      },
+      {
+        "number": 18,
+        "agenda_order": 14,
+        "minutes_order": 14,
+        "title": "Poziv k vključevanju občine v postopke državnih organov",
+        "summary": "Svet je pozval k zgodnjemu obveščanju in vključitvi občine v postopke, ki jo zadevajo, ter k spremembi zakonodaje glede prostorskih ukrepov. Zapisnik tudi ta sklep označuje s številko 16.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        },
+        "minutes_number": 16
+      }
+    ]
+  },
+  "2024031809184002": {
+    "source": "https://www.komen.si/mma/ZAPISNIK_9._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_27.3.2024.pdf/2024090308574823/?m=1725346668",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Potrditev zapisnika 8. redne seje",
+        "summary": "Svet je potrdil zapisnik z dne 20. 12. 2023 z upoštevanjem pripomb. Zapisnik 9. seje izrecno popravlja izid pri pristopu k Energetski zadrugi Gmajna na 9 glasov za ob 12 prisotnih.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 4,
+        "minutes_order": 4,
+        "title": "Razširitev dnevnega reda",
+        "summary": "Svet je dodal točko o problematiki Pihalnega orkestra Komen in prireditve MusicKras.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 4,
+        "minutes_order": 4,
+        "title": "Skrajšani postopek za spremembo odloka o turistični taksi",
+        "summary": "Svet je potrdil obravnavo po skrajšanem postopku.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 4,
+        "minutes_order": 4,
+        "title": "Skrajšani postopek za spremembo odloka o ZGRS Sežana",
+        "summary": "Svet je potrdil obravnavo po skrajšanem postopku.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 4,
+        "minutes_order": 4,
+        "title": "Potrditev spremenjenega dnevnega reda",
+        "summary": "Svet je potrdil dnevni red z dodano točko in preštevilčenjem naslednjih točk.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 4,
+        "minutes_order": 5,
+        "title": "Podpora Pihalnemu orkestru Komen in prireditvi MusicKras",
+        "summary": "Svet se je zavezal k podpori orkestru in kulturnim pobudam ter prizadevanjem za vrnitev prireditve MusicKras v Štanjel.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        },
+        "added_to_agenda": true
+      },
+      {
+        "number": 7,
+        "agenda_order": 5,
+        "minutes_order": 6,
+        "title": "Letni program izobraževanja odraslih 2024",
+        "summary": "Svet je sprejel Letni program izobraževanja odraslih v Občini Komen za leto 2024.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 6,
+        "minutes_order": 7,
+        "title": "Seznanitev s poročilom o lokalnem energetskem konceptu",
+        "summary": "Svet se je seznanil s poročilom o izpolnjevanju ukrepov za leto 2023 in načrtom aktivnosti za leto 2024.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 9,
+        "agenda_order": 7,
+        "minutes_order": 8,
+        "title": "Seznanitev s poročilom o trajnostnih ukrepih 2023",
+        "summary": "Svet se je seznanil z letnim poročilom o uresničevanju akcijskega načrta trajnostnih ukrepov.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 10,
+        "agenda_order": 8,
+        "minutes_order": 9,
+        "title": "Sprememba odloka o turistični taksi",
+        "summary": "Svet je sprejel spremembo odloka o turistični taksi v Občini Komen.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 11,
+        "agenda_order": 9,
+        "minutes_order": 10,
+        "title": "Sprememba odloka o ustanovitvi ZGRS Sežana",
+        "summary": "Svet je sprejel spremembo odloka o ustanovitvi Zavoda za gasilno in reševalno službo Sežana. Od 12 prisotnih je zapisanih 11 glasov za; preostali ni opredeljen.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 12,
+        "agenda_order": 11,
+        "minutes_order": 12,
+        "title": "Ukinitev statusa grajenega javnega dobra",
+        "summary": "Svet je ukinil status grajenega javnega dobra na navedenih parcelah v katastrskih občinah Štanjel, Štjak in Komen.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 13,
+        "agenda_order": 12,
+        "minutes_order": 13,
+        "title": "Soglasje k imenovanju direktorice Zdravstvenega doma Sežana",
+        "summary": "Svet je soglašal z imenovanjem Katerine Rihter za štiri leta. Zapisnik navaja 12 prisotnih in izid »z 10 glasovi in 1 glasom PROTI«; pri prvih 10 ne navede izrecne oznake.",
+        "passed": true,
+        "tally": {
+          "against": 1
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 14,
+        "agenda_order": 10,
+        "minutes_order": 11,
+        "title": "Dopolnitev načrta ravnanja z nepremičnim premoženjem",
+        "summary": "Svet je sprejel dopolnitev načrta za leto 2024. Od 12 prisotnih je zapisanih 10 glasov za; ostali niso opredeljeni.",
+        "passed": true,
+        "tally": {
+          "for": 10
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 15,
+        "agenda_order": 13,
+        "minutes_order": 14,
+        "title": "Imenovanje predstavnice Občine Komen v svet Vrtca Sežana",
+        "summary": "Svet je za mandat 2024–2028 imenoval Dunjo Peric. Od 12 prisotnih je zapisanih 11 glasov za; preostali ni opredeljen.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      }
+    ]
+  },
+  "2023111311240586": {
+    "source": "https://www.komen.si/mma/Zapisnik_7._redne_seje_22.11.2023.pdf/2023122115440518/?m=1703169845",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Zapisnik 6. redne seje ni bil potrjen",
+        "summary": "Pri predlogu za potrditev zapisnika z dne 4. 10. 2023 je bilo prisotnih 11 članov. Zapisnik navaja 3 glasove za in 4 proti, ostalih pa ne opredeli.",
+        "passed": false,
+        "tally": {
+          "for": 3,
+          "against": 4
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Potrditev spremenjenega dnevnega reda",
+        "summary": "Svet je potrdil dnevni red brez predloga odloka o obdelavi in odlaganju komunalnih odpadkov.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 4,
+        "minutes_order": 4,
+        "title": "Soglasje k ceni pomoči družini na domu",
+        "summary": "Svet je soglašal s ceno 23,92 EUR na efektivno uro za delavnik, od tega 6,00 EUR za uporabnika in 17,92 EUR občinske subvencije. Uporaba od 1. 12. 2023.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 6,
+        "minutes_order": 6,
+        "title": "Potrditev cenikov za obisk Štanjela in Grad Štanjel",
+        "summary": "Zapisnik pravi, da je bil sklep sprejet s štirimi glasovi za ob 11 prisotnih, drugih glasov pa ne pojasni. Cenika začneta veljati 1. 1. 2024.",
+        "passed": true,
+        "tally": {
+          "for": 4
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 5,
+        "agenda_order": 7,
+        "minutes_order": 7,
+        "title": "Sofinanciranje Hiše dobre volje Komen",
+        "summary": "Občina v letu 2024 sofinancira stroške dela ene zaposlene za polni delovni čas. Sofinanciranje se prekine, če ima Hiša pozitiven poslovni rezultat.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 8,
+        "minutes_order": 8,
+        "title": "Prva obravnava proračuna za leto 2024",
+        "summary": "Svet je v prvi obravnavi sprejel odlok o proračunu za leto 2024 s prilogami.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 7,
+        "agenda_order": 9,
+        "minutes_order": 9,
+        "title": "Prva obravnava odloka o nadomestilu za uporabo stavbnega zemljišča",
+        "summary": "Svet je v prvem branju potrdil predlagano besedilo odloka.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 11,
+        "minutes_order": 10,
+        "title": "Enkratna pomoč ob rojstvu ali posvojitvi",
+        "summary": "Svet je določil enkratno pomoč 500 EUR za novorojenca oziroma posvojenca.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 9,
+        "agenda_order": 11,
+        "minutes_order": 10,
+        "title": "Združitev obravnav odloka o pomoči ob rojstvu",
+        "summary": "Svet je v skupnem glasovanju s sklepom št. 10 združil prvo in drugo obravnavo odloka.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        },
+        "vote_title": "Sklepa 9 in 10: združitev obravnav in sprejem odloka o pomoči ob rojstvu"
+      },
+      {
+        "number": 10,
+        "agenda_order": 11,
+        "minutes_order": 10,
+        "title": "Sprejem odloka o pomoči ob rojstvu",
+        "summary": "Svet je sprejel odlok v istem glasovanju kot sklep št. 9.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        },
+        "shared_vote": true
+      },
+      {
+        "number": 11,
+        "agenda_order": 12,
+        "minutes_order": 11,
+        "title": "Vrednost točke za občinske takse 2024",
+        "summary": "Svet je določil vrednost točke 0,0676 EUR, tudi za oglaševanje, z uporabo od 1. 1. 2024.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      }
+    ]
+  },
+  "2024080911560071": {
+    "source": "https://www.komen.si/mma/Zapisnik_3._dopisne_seje_obcinskega_sveta_14.8.2024.pdf/2024091311030798/?m=1726218187",
+    "decisions": [],
+    "agenda_notes": {
+      "1": "Pravočasno je glasovalo šest članov. Seja ni bila sklepčna; zapisnik ne navaja izida za in proti."
+    }
+  },
+  "2023121113132006": {
+    "source": "https://www.komen.si/mma/ZAPISNIK_9._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_27.3.2024.pdf/2024090308574823/?m=1725346668",
+    "source_session_gov_id": "2024031809184002",
+    "decisions": [],
+    "agenda_notes": {
+      "9": "**Popravek, potrjen na 9. redni seji:** sklep o pristopu v članstvo Energetske zadruge Gmajna je bil sprejet z 9 glasovi za ob 12 prisotnih. Drugi glasovi niso opredeljeni."
+    }
+  },
+  "2023082808110472": {
+    "source": "https://www.komen.si/mma/Zapisnik_5._redne_seje.pdf/2023100511563686/?m=1696499796",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Potrditev zapisnika 4. redne seje",
+        "summary": "Svet je potrdil zapisnik z dne 24. 5. 2023.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Potrditev zapisnika 1. dopisne seje",
+        "summary": "Svet je brez pripomb potrdil zapisnik z dne 7. 7. 2023.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Potrditev zapisnika 2. dopisne seje",
+        "summary": "Svet je potrdil zapisnik z dne 23. 8. 2023.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Potrditev dnevnega reda",
+        "summary": "Predlagani dnevni red je bil potrjen brez sprememb.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 4,
+        "minutes_order": 4,
+        "title": "Projektna naloga za športno dvorano",
+        "summary": "Svet se je seznanil s projektno nalogo za javni natečaj in naročil finančno in prostorsko analizo alternativne rešitve s postavitvijo balona.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 5,
+        "minutes_order": 5,
+        "title": "Soglasje k razporeditvi presežka Zdravstvenega doma Sežana",
+        "summary": "Svet je soglašal z razporeditvijo presežka v skladu s sklepom sveta zavoda z dne 12. 6. 2023 in dopolnitvijo vloge.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 7,
+        "agenda_order": 6,
+        "minutes_order": 6,
+        "title": "Odločitev o tajnem glasovanju",
+        "summary": "Svet je odločil, da bo o soglasju k imenovanju direktorja glasoval tajno. Pri tem proceduralnem sklepu zapisnik navaja 12 prisotnih, ne opredeli pa preostalih dveh glasov.",
+        "passed": true,
+        "tally": {
+          "for": 7,
+          "against": 3
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 8,
+        "agenda_order": 6,
+        "minutes_order": 6,
+        "title": "Komisija za tajno glasovanje",
+        "summary": "Svet je imenoval župana Erika Modica za predsednika komisije ter Urbana Grmeka Masiča in Bojana Žlebnika za člana.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 9,
+        "agenda_order": 6,
+        "minutes_order": 6,
+        "title": "Soglasje k imenovanju direktorja Zdravstvenega doma Sežana",
+        "summary": "Na tajnem glasovanju je bilo oddanih 10 veljavnih glasovnic in nobena neveljavna. Svet je soglašal z imenovanjem Tilna Pahorja od 1. 11. 2023 za štiri leta.",
+        "passed": true,
+        "tally": {
+          "for": 7,
+          "against": 3
+        }
+      },
+      {
+        "number": 10,
+        "agenda_order": 7,
+        "minutes_order": 7,
+        "title": "Polletno poročilo o izvrševanju proračuna 2023",
+        "summary": "Svet je sprejel poročilo za obdobje od 1. 1. do 30. 6. 2023.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      }
+    ]
+  },
+  "2023082114371510": {
+    "source": "https://www.komen.si/mma/Zapisnik_2._dopisne_seje.pdf/2023091317203895/?m=1694618438",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 1,
+        "minutes_order": 1,
+        "title": "Soglasje k zadolžitvi ZGRS Sežana",
+        "summary": "Svet je soglašal s pogoji zadolžitve zavoda za posodobitev gasilskih vozil. Glavnica znaša 400.000 EUR, fiksna obrestna mera pa 1,86 % letno.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      }
+    ]
+  },
+  "2023070410591701": {
+    "source": "https://www.komen.si/mma/Zapisnik_1._dopisne_seje.pdf/2023091317211326/?m=1694618473",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 1,
+        "minutes_order": 1,
+        "title": "Soglasje k sistemizaciji Vrtca Sežana",
+        "summary": "Svet je izdal soglasje k sistemizaciji delovnih mest v šolskem letu 2023/2024.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Ukinitev statusa grajenega javnega dobra v Gorjanskem",
+        "summary": "Svet je ukinil status grajenega javnega dobra za parcelo 860/19, k. o. 2425 Gorjansko. Izid je v celotnem besedilu iz gradiva 5. redne seje; zapisnik je bil na tej seji potrjen brez pripomb.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        },
+        "source": "https://www.komen.si/mma/Zapisnik_1._dopisne_5.7.-7.7._-_OSNUTEK.docx/2023082809251501/?m=1693207515"
+      }
+    ]
+  },
+  "2023051114250550": {
+    "source": "https://www.komen.si/mma/Zapisnik_4._redne_seje_OS.pdf/2023091317215962/?m=1694618519",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Potrditev zapisnika 3. redne seje",
+        "summary": "Svet je potrdil zapisnik z dne 29. 3. 2023.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Skrajšani postopek za odlok o dežurni pogrebni službi",
+        "summary": "Potrjena je obravnava po skrajšanem postopku. Pri 10 prisotnih je zapisanih 9 glasov za.",
+        "passed": true,
+        "tally": {
+          "for": 9
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 3,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Skrajšani postopek za dopolnitev odloka o koncesiji za ravnanje z odpadki",
+        "summary": "Potrjena je obravnava po skrajšanem postopku.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Potrditev dnevnega reda",
+        "summary": "Svet je potrdil predlagani dnevni red.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 4,
+        "minutes_order": 4,
+        "title": "Razporeditev presežka OŠ Komen",
+        "summary": "Svet je soglašal z razporeditvijo dela presežka prihodkov nad odhodki v letu 2023.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 5,
+        "minutes_order": 5,
+        "title": "Sofinanciranje ločenega pouka v podružnični šoli Štanjel",
+        "summary": "Občina bo v okviru proračuna sofinancirala ločen pouk nekaterih predmetov v kombiniranem oddelku 1. in 3. razreda v šolskem letu 2023/2024.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 7,
+        "agenda_order": 6,
+        "minutes_order": 6,
+        "title": "Oddelki in sistemizacija Vrtca Sežana",
+        "summary": "Svet je izdal soglasje k številu in vrsti oddelkov ter sistemizaciji delovnih mest za šolsko leto 2023/2024.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 10,
+        "minutes_order": 10,
+        "title": "Sprememba odloka o koncesiji za 24-urno dežurno pogrebno službo",
+        "summary": "Svet je sprejel spremembo odloka po skrajšanem postopku.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 9,
+        "agenda_order": 11,
+        "minutes_order": 11,
+        "title": "Dopolnitev odloka o koncesiji za ravnanje z odpadki",
+        "summary": "Svet je sprejel dopolnitev odloka po skrajšanem postopku.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 10,
+        "agenda_order": 12,
+        "minutes_order": 12,
+        "title": "Način opravljanja javne službe vzdrževanja občinskih cest",
+        "summary": "Svet je sprejel odlok v prvi obravnavi.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 11,
+        "agenda_order": 13,
+        "minutes_order": 13,
+        "title": "Predmet in pogoji koncesije za vzdrževanje občinskih cest",
+        "summary": "Svet je sprejel odlok v prvi obravnavi.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 12,
+        "agenda_order": 14,
+        "minutes_order": 14,
+        "title": "Predstavnica v svetu lokalnih skupnosti CSD Južna Primorska",
+        "summary": "Svet je imenoval Adrijano Konjedič.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 13,
+        "agenda_order": 15,
+        "minutes_order": 15,
+        "title": "Priznanje Občine Komen Ekipi Oratorija Komen",
+        "summary": "Svet je ekipi podelil priznanje za leto 2023.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 14,
+        "agenda_order": 15,
+        "minutes_order": 15,
+        "title": "Priznanje Občine Komen Evgenu Kavčiču",
+        "summary": "Svet je Evgenu Kavčiču podelil priznanje za leto 2023.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 15,
+        "agenda_order": 8,
+        "minutes_order": 8,
+        "title": "Letno poročilo o zbiranju in prevozu odpadkov",
+        "summary": "Svet se je seznanil s poročilom koncesionarja za leto 2022.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 16,
+        "agenda_order": 9,
+        "minutes_order": 9,
+        "title": "Letno poročilo o urejanju in vzdrževanju pokopališč",
+        "summary": "Svet se je seznanil s poročilom koncesionarja za leto 2022. Pri 10 prisotnih je zapisanih 6 glasov za.",
+        "passed": true,
+        "tally": {
+          "for": 6
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 17,
+        "agenda_order": 7,
+        "minutes_order": 7,
+        "title": "Potrditev novih cen pitne vode in odpadnih vod",
+        "summary": "Svet je potrdil elaborata in cene. Pri 10 prisotnih je zapisanih 7 glasov za.",
+        "passed": true,
+        "tally": {
+          "for": 7
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 18,
+        "agenda_order": 7,
+        "minutes_order": 7,
+        "title": "Zahteva za novelacijo elaborata cen vodnih storitev",
+        "summary": "Svet je zahteval pripravo novih izračunov na podlagi spremenjenih cen električne energije do 15. 9. 2023.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      }
+    ]
+  },
+  "2023022217001161": {
+    "source": "https://www.komen.si/mma/Zapisnik_3._redne_seje_OS.pdf/2023070608210360/?m=1688624463",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Potrditev zapisnika 2. redne seje",
+        "summary": "Svet je potrdil zapisnik z dne 15. 2. 2023.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Razširitev dnevnega reda – zadolžitev Kraškega vodovoda",
+        "summary": "Svet je dodal točko o kratkoročni zadolžitvi javnega podjetja.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Razširitev dnevnega reda – upravne enote",
+        "summary": "Svet je dodal točko o problematiki ukinjanja upravnih enot.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 1
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Potrditev dopolnjenega dnevnega reda",
+        "summary": "Svet je potrdil dnevni red z dvema dodatnima točkama.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Predlog prednostne obravnave proračunskih točk",
+        "summary": "Predlog, da bi rebalans in zaključni račun obravnavali pred četrto točko, ni bil sprejet. Pri 13 prisotnih je zapisanih 2 za in 7 proti.",
+        "passed": false,
+        "tally": {
+          "for": 2,
+          "against": 7
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 6,
+        "agenda_order": 4,
+        "minutes_order": 4,
+        "title": "Potrditev elaborata cen ravnanja z odpadki",
+        "summary": "Svet je potrdil elaborat z uporabo cen od 1. 5. 2023. Pri 13 prisotnih je zapisanih 7 za in 4 proti.",
+        "passed": true,
+        "tally": {
+          "for": 7,
+          "against": 4
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 7,
+        "agenda_order": 5,
+        "minutes_order": 5,
+        "title": "Cene programov Vrtca Sežana",
+        "summary": "Svet je določil nove ekonomske cene po programih od 1. 4. 2023.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 6,
+        "minutes_order": 6,
+        "title": "Letni program izobraževanja odraslih",
+        "summary": "Svet je sprejel program za leto 2023. Pri 13 prisotnih je zapisanih 12 za.",
+        "passed": true,
+        "tally": {
+          "for": 12
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 9,
+        "agenda_order": 7,
+        "minutes_order": 7,
+        "title": "Razporeditev presežka ZGRS Sežana",
+        "summary": "Svet je soglašal z razporeditvijo 41.855,55 EUR presežka za opremo in vozila; delež Komna je 5.353,32 EUR.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 10,
+        "agenda_order": 8,
+        "minutes_order": 8,
+        "title": "Soglasje k izplačilu redne delovne uspešnosti direktorja ZGRS",
+        "summary": "Svet je soglašal z izplačilom za leto 2022 v višini 5 % letne mase osnovne plače.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 11,
+        "agenda_order": 9,
+        "minutes_order": 9,
+        "title": "Poročilo o lokalnem energetskem konceptu",
+        "summary": "Svet se je seznanil s poročilom za leto 2022 in načrtom aktivnosti za leto 2023.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 12,
+        "agenda_order": 3,
+        "minutes_order": 10,
+        "title": "Soglasje k zadolžitvi Kraškega vodovoda Sežana",
+        "summary": "Pod dodatno točko je bil sprejet sklep o kratkoročni zadolžitvi do 400.000 EUR. Besedilo sklepa v zapisniku Občine Komen navaja Občinski svet Občine Sežana.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        },
+        "added_to_agenda": true
+      },
+      {
+        "number": 13,
+        "agenda_order": 10,
+        "minutes_order": 11,
+        "title": "Sprememba pravilnika o spodbujanju zaposlovanja",
+        "summary": "Svet je pravilnik sprejel v predlagani vsebini.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 14,
+        "agenda_order": 11,
+        "minutes_order": 12,
+        "title": "Imenovanji in predlog za organe Kraškega vodovoda Sežana",
+        "summary": "Svet je imenoval Jožefa Strnada in namestnika Iva Kobala v skupščino ter za nadzorni svet predlagal Damjana Grmeka. Pri 13 prisotnih je zapisanih 11 za.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 15,
+        "agenda_order": 12,
+        "minutes_order": 13,
+        "title": "Ukinitev statusa grajenega javnega dobra",
+        "summary": "Svet je ukinil status za navedene parcele v katastrskih občinah Kobjeglava, Volčji Grad in Štanjel.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 16,
+        "agenda_order": 13,
+        "minutes_order": 14,
+        "title": "Amandma za vozilo OŠ Komen",
+        "summary": "Svet je 7.500 EUR s financiranja političnih strank prenesel na materialne stroške OŠ Komen za nabavo vozila.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 17,
+        "agenda_order": 13,
+        "minutes_order": 14,
+        "title": "Amandma za tablične računalnike",
+        "summary": "Svet je 5.000 EUR s postavke za dejavnost uprave prenesel na računalniško opremo. Pri 13 prisotnih je zapisanih 12 za.",
+        "passed": true,
+        "tally": {
+          "for": 12
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 18,
+        "agenda_order": 13,
+        "minutes_order": 14,
+        "title": "Sprejem prvega rebalansa proračuna 2023",
+        "summary": "Svet je sprejel odlok o rebalansu s prilogami.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 19,
+        "agenda_order": 14,
+        "minutes_order": 15,
+        "title": "Zaključni račun proračuna za leto 2022",
+        "summary": "Svet je sprejel zaključni račun v predlagani obliki in vsebini.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 20,
+        "agenda_order": 3,
+        "minutes_order": 16,
+        "title": "Stališče do reorganizacije upravnih enot",
+        "summary": "Svet je pod dodatno točko nasprotoval reorganizaciji upravnih enot. Pri 13 prisotnih je zapisanih 11 za.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true,
+        "added_to_agenda": true
+      }
+    ]
+  },
+  "2023020116122791": {
+    "source": "https://www.komen.si/mma/ZAPISNIK_2._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_15.2.2023.pdf/2023040516415431/?m=1680705714",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Potrditev zapisnika konstitutivne seje",
+        "summary": "Svet je potrdil zapisnik z dne 14. 12. 2022.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Skrajšani postopek za odlok o skupni občinski upravi",
+        "summary": "Svet je potrdil obravnavo po skrajšanem postopku.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Potrditev dnevnega reda",
+        "summary": "Svet je potrdil predlagani dnevni red.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 4,
+        "minutes_order": 4,
+        "title": "Sprememba odloka o skupni občinski upravi",
+        "summary": "Svet je sprejel spremembo odloka po skrajšanem postopku.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 5,
+        "minutes_order": 5,
+        "title": "Sprememba pravilnika o plačah, prejemkih in povračilih",
+        "summary": "Svet je sprejel spremembo pravilnika o prejemkih občinskih funkcionarjev, članov delovnih teles in drugih občinskih organov.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 6,
+        "minutes_order": 6,
+        "title": "Imenovanje nadzornega odbora",
+        "summary": "Svet je imenoval Margo Milavec, Karmen Cotič Peras in Petra Švaglja. Pri 12 prisotnih je zapisanih 11 za.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 7,
+        "agenda_order": 7,
+        "minutes_order": 7,
+        "title": "Odbor za negospodarstvo in družbene dejavnosti",
+        "summary": "Svet je imenoval Urbana Grmeka Masiča za predsednika ter Dunjo Peric, Metko Zver, Denisa Rebulo in Marjana Mržka za člane. Zapisanih je 11 glasov za ob 12 prisotnih.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 8,
+        "agenda_order": 7,
+        "minutes_order": 7,
+        "title": "Odbor za gospodarstvo, okolje in prostor ter gospodarske javne službe",
+        "summary": "Svet je imenoval Bojana Žlebnika za predsednika ter Davida Zego, Iva Kobala, Daliborja Kosmino in Tomaža Zverja za člane. Zapisanih je 11 glasov za ob 12 prisotnih.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 9,
+        "agenda_order": 7,
+        "minutes_order": 7,
+        "title": "Odbor za proračun, finance, premoženjske in splošne zadeve",
+        "summary": "Svet je imenoval Damjana Grmeka za predsednika ter Jožefa Strnada, Alenko Tavčar, Ivana Žvoklja in Marinko Žlebnik za člane. Zapisanih je 11 glasov za ob 12 prisotnih.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 10,
+        "agenda_order": 7,
+        "minutes_order": 7,
+        "title": "Odbor za kmetijstvo, turizem, medobčinske in mednarodne odnose",
+        "summary": "Svet je imenoval Marka Bandellija za predsednika ter Damjana Grmeka, Adrijano Konjedič, Evgena Kavčiča in Miroslava Prodnika za člane. Zapisanih je 11 glasov za ob 12 prisotnih.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 11,
+        "agenda_order": 7,
+        "minutes_order": 7,
+        "title": "Statutarno-pravna komisija",
+        "summary": "Svet je imenoval Stojana Kosmino za predsednika ter Martino Suban in Gorana Živca za člana. Zapisanih je 11 glasov za ob 12 prisotnih.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 12,
+        "agenda_order": 8,
+        "minutes_order": 8,
+        "title": "Svet za varstvo uporabnikov javnih dobrin",
+        "summary": "Svet je ustanovil tričlansko telo in imenoval Borisa Mastna, Nino Buda in Marijana Zego.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 13,
+        "agenda_order": 8,
+        "minutes_order": 8,
+        "title": "Svet za preventivo in vzgojo v cestnem prometu",
+        "summary": "Svet je ustanovil tričlansko telo in imenoval Ivana Žvoklja, Nika Kajtno in Uroša Coljo.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 14,
+        "agenda_order": 8,
+        "minutes_order": 8,
+        "title": "Svet za varstvo najemnikov neprofitnih stanovanj",
+        "summary": "Svet je ustanovil tričlansko telo in imenoval Doro Saksida, Branka Trofenika in Luciana de Furlana.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 15,
+        "agenda_order": 9,
+        "minutes_order": 9,
+        "title": "Uredniški odbor občinskega glasila",
+        "summary": "Svet je imenoval Heidi Vrčon za odgovorno urednico, Marijo Umek za pomočnico ter Tanjo Bratina Grmek, Tamaro Kukanja in Martino Godnič za članice.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      }
+    ]
+  },
+  "2022120210461092": {
+    "source": "https://www.komen.si/mma/Zapisnik_1._redne_seje_14.12.2022.pdf/2023021517233161/?m=1676478211",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Seznanitev s poročilom o izidu volitev 2022",
+        "summary": "Novoizvoljeni člani sveta so se seznanili s poročilom občinske volilne komisije o izidu županskih in svetniških volitev.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Imenovanje mandatne komisije",
+        "summary": "Svet je imenoval Davida Zego za predsednika ter Stojana Kosmino in Gorana Živca za člana.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 4,
+        "minutes_order": 4,
+        "title": "Potrditev mandatov 13 svetnikov",
+        "summary": "Svet je potrdil mandate vsem svetnikom, izvoljenim 20. 11. 2022.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 5,
+        "minutes_order": 5,
+        "title": "Ugotovitev izvolitve župana",
+        "summary": "Svet je ugotovil, da je bil na volitvah izvoljen Erik Modic.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 5,
+        "minutes_order": 5,
+        "title": "Seznanitev s poklicnim opravljanjem funkcije župana",
+        "summary": "Svet se je seznanil s pisno izjavo Erika Modica o poklicnem opravljanju funkcije v mandatu 2022–2026.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 6,
+        "minutes_order": 6,
+        "title": "Imenovanje komisije za mandatna vprašanja, volitve in imenovanja",
+        "summary": "Svet je imenoval Davida Zego za predsednika ter Stojana Kosmino in Gorana Živca za člana.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      }
+    ]
+  }
+}

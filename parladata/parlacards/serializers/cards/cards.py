@@ -112,7 +112,54 @@ from parladata.models.vote import Vote
 class PersonCardSerializer(PersonScoreCardSerializer):
     def get_results(self, person):
         person_serializer = PersonBasicInfoSerializer(person, context=self.context)
-        return person_serializer.data
+        results = dict(person_serializer.data)
+        memberships = PersonMembership.valid_before(
+            self.context["request_date"]
+        ).filter(
+            member=person,
+            organization=self.playing_field,
+            organization__classification="house",
+            role="voter",
+        )
+        if self.context.get("GET", {}).get("include_council_mandates") == "true":
+            terms = self.get_council_mandates(memberships)
+            results["council_mandates"] = terms
+            recorded_mandates = len(terms)
+        else:
+            recorded_mandates = (
+                memberships.order_by().values("mandate_id").distinct().count()
+            )
+        if recorded_mandates:
+            results["number_of_mandates"] = recorded_mandates
+        return results
+
+    def get_council_mandates(self, memberships):
+        memberships = memberships.select_related("mandate", "on_behalf_of").order_by(
+            "-mandate__beginning", "-start_time", "-id"
+        )
+        terms = {}
+        for membership in memberships:
+            term = terms.setdefault(
+                membership.mandate_id,
+                {
+                    "id": membership.mandate_id,
+                    "name": membership.mandate.description,
+                    "groups": [],
+                },
+            )
+            if membership.on_behalf_of_id:
+                group = membership.on_behalf_of
+                reference_date = membership.start_time or membership.mandate.beginning
+                name = (
+                    group.versionable_property_value_on_date(
+                        group, "OrganizationName", reference_date
+                    )
+                    if reference_date
+                    else group.name
+                )
+                if name and name not in term["groups"]:
+                    term["groups"].append(name)
+        return list(terms.values())
 
 
 class PersonAvgSpeechesPerSessionCardSerializer(PersonScoreCardSerializer):

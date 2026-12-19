@@ -22,6 +22,9 @@
         <% }); %>
         <h3><%- slovenianDate(session.start_time) %></h3>
       </div>
+      <% if (session.minutes_attendance) { %>
+        <%- await include('./_attendance.ejs', { attendance: session.minutes_attendance }) %>
+      <% } %>
 
       <div class="group-container-menu">
         <ul class="clearfix">

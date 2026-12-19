@@ -1,40 +1,76 @@
-# Parlameter
+# Parlameter Komen
 
-## Developing with docker-compose
+Občinska različica [Parlametra](https://github.com/danesjenovdan/parlameter),
+po vzoru [veje za Medvode](https://github.com/danesjenovdan/parlameter/tree/medvode).
+`parlasite` uporablja `sl-obcina-komen` za besedila in poti, `parlacards` pa pod
+isto oznako gradi prevode kartic. Seje, glasovanja in svetnike bere iz Parladata,
+ne neposredno z občinskega spletišča.
 
-Feel free to use the provided [VS] Code workspace file to ensure formatting and all the other niceties work. Make sure you have all the required extensions installed ([VS] Code) should let you know.
+## Lokalni zagon z Docker Compose
 
-You can run [VS] Code from the command line with the workspace file loaded with `code parlameter.code-workspace`.
+1. Pripravi ločeno razvojno bazo za Komen. Compose uporablja omrežje gostitelja,
+   zato pred zagonom ustavi morebitno drugo lokalno instanco Parlametra. Ime
+   projekta `parlameter-komen` loči podatkovne nosilce od prejšnje namestitve.
 
-### 1. Start docker compose
+   ```sh
+   mkdir -p parlacards/dist/client
+   docker compose -p parlameter-komen up -d db solr parladata
+   docker compose -p parlameter-komen exec parladata python manage.py migrate
+   docker compose -p parlameter-komen exec parladata python manage.py createsuperuser
+   ```
+
+2. V bazo uvozi podatke za Komen. Za osnovno nastavitev v
+   [Django adminu](http://localhost:8000/admin/) potrebuješ mandat, krovno organizacijo (`root`), občinski svet (`house`) in
+   zapis za župana. Članstvo organizacije naj občinski svet poveže s krovno
+   organizacijo v izbranem mandatu. Nato dodaj svetnike in njihova članstva,
+   seje, točke, zapisnike in glasovanja glede na razpoložljive podatke. Obnovitev obstoječe baze je opisana v
+   [parladata/README.md](./parladata/README.md).
+   Uradna vira: [občinski svet](https://www.komen.si/organi-obcine/obcinski-svet/)
+   in [arhiv sej](https://www.komen.si/novice/seje-obcinskega-sveta/).
+   Samodejni uvoz občinskih objav ni vključen.
+   Dodatni uradni viri so zbrani v [seznamu virov](./docs/viri-obcina-komen.md).
+
+3. Ustvari lokalno datoteko `compose.override.yaml` poleg `compose.yaml`.
+   Dodaj `/compose.override.yaml` v `.git/info/exclude`, da datoteka ostane lokalna.
+   Pod `services.parlasite.environment` vpiši ID-je iz
+   **baze Parladata za Komen**: `PARLASITE_LEADER_ID` (oseba župana),
+   `PARLASITE_ROOT_ORG_ID` (občinski svet, `house`) in
+   `PARLASITE_MANDATE_ID` (mandat). ID-je najdeš v naslovih strani za urejanje
+   posameznih zapisov v adminu. `PARLASITE_DEFAULT_CARD_DATE` pusti prazno, če
+   naj kartice ne uporabljajo fiksnega presečnega datuma.
+
+   ```sh
+   docker compose -p parlameter-komen up -d
+   ```
+
+   Spletno mesto je na http://localhost:3066, API na http://localhost:8000,
+   kartice na http://localhost:3000 in statične datoteke na http://localhost:8080.
+   Razvojni strežnik kartic s sprotnim osveževanjem je na http://localhost:3001.
+   Za ponovno gradnjo vdelanih kartic po spremembah prevodov zaženi
+   `docker compose -p parlameter-komen restart parlacards`.
+
+Za produkcijo je treba določiti domene, podatkovno zbirko in nastavitve za
+namestitev. `kustomize/` vsebuje izvorne predloge, ne produkcijskih nastavitev za
+Komen.
+
+## Varnostna kopija lokalne baze
+
+Kopija PostgreSQL vsebuje uvožene podatke in uporabniške račune. Hrani jo
+zunaj repozitorija, v mapi, dostopni samo skrbniku:
 
 ```sh
-docker-compose up
+umask 077
+mkdir -p "$HOME/parlameter-backups"
+backup="$HOME/parlameter-backups/komen-$(date -u +%Y%m%dT%H%M%SZ).dump"
+docker compose exec -T db pg_dump -U postgres -Fc parladata > "$backup" && \
+  docker compose exec -T db pg_restore --file=/dev/null < "$backup" && \
+  sha256sum "$backup" > "$backup.sha256"
 ```
 
-Running docker compose will:
-
-- start `postgresql` and `solr`
-- start `parladata` on port `8000` (backend)
-- start `parlassets` on port `8080` (static files)
-- start `parlasite` on port `3066` (frontend)
-- start a `parlacards` server with built cards on port `3000`
-- start a `parlacards` server for card development on port `3001`
-
-You should now be able to access the Parlameter website on http://localhost:3066 and the admin interface at http://localhost:8000/admin.
-
-> [!NOTE]
-> The `parlacards` server on port 3000 is a "production" style server that builds cards only on restart. Use the development server on port 3001 for card development with hot reload.
-
-**If something doesn't load you may need to change evironment variables in docker-compose.yaml with correct urls.**
-
-### 2. Get some data
-
-You should set up Parladata minimally. Run:
-
-- `docker-compose exec parladata python manage.py migrate` to make sure the database schema is up to date,
-- `docker-compose exec parladata python manage.py createsuperuser` to make yourself a superuser,
-- import a database. For now, please check [parladata/README.md](./parladata/README.md) for more instructions on this step, but a "simplest version" should appear here shortly after this TODO is resolved.
+Če za zagon uporabljaš `docker compose -p IME`, uporabi isto ime tudi pri
+izvozu. Kopija ne vsebuje datotek iz medijske shrambe ali lokalnih nastavitev iz `compose.override.yaml`;
+po potrebi jih shrani ločeno. Pred obnovitvijo produkcijske baze najprej
+preizkusi obnovitev v ločeni bazi.
 
 ## Developing individual cards
 

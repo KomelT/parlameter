@@ -288,6 +288,7 @@ class LinkView(viewsets.ModelViewSet):
     filter_backends = (DjangoFilterBackend,)
     filterset_fields = (
         "person",
+        "session",
         "tags__name",
         "organization",
         "question",

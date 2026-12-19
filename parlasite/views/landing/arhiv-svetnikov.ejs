@@ -1,0 +1,67 @@
+<%- await include('../_partials/header.ejs') %>
+
+<%
+  const showLists = !archivedMandate.overviewOnly || archivedMandate.hasLists;
+  const descriptionKey = !archivedMandate.overviewOnly
+    ? 'description'
+    : showLists ? 'overview-with-lists' : 'overview-only';
+%>
+<h1><%= pageTitle %></h1>
+<p><%= i18n(`council_archive.${descriptionKey}`) %></p>
+<% if (archivedMandate.hasSessions) { %>
+  <p><a href="/<%= sm.landing.sessions %>?mandat=<%= encodeURIComponent(archivedMandate.id) %>"><%= i18n('council_archive.sessions', { mandate: archivedMandate.name }) %></a></p>
+<% } %>
+<% if (archivedMandate.source) { %>
+  <p><a href="<%= archivedMandate.source %>"><%= i18n('council_archive.source') %></a></p>
+<% } %>
+<% if (archivedMandate.listSource) { %>
+  <p><a href="<%= archivedMandate.listSource %>"><%= i18n('council_archive.list-source') %></a></p>
+<% } %>
+<% if (members.length) { %>
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th scope="col"><%= i18n('menu.mps') %></th>
+        <% if (showLists) { %>
+          <th scope="col"><%= i18n('council_archive.group') %></th>
+        <% } %>
+      </tr>
+    </thead>
+    <tbody>
+      <% for (const member of members) { %>
+        <tr>
+          <td><%= member.name %></td>
+          <% if (showLists) { %>
+            <td><%= archivedMandate.listLabels?.[member.group?.name] || member.group?.name || '–' %></td>
+          <% } %>
+        </tr>
+      <% } %>
+    </tbody>
+  </table>
+<% } else { %>
+  <p><%= i18n('council_archive.no-members') %></p>
+<% } %>
+
+<% if (archivedMandate.replacements?.length) { %>
+  <h2><%= i18n('council_archive.replacements') %></h2>
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th scope="col"><%= i18n('council_archive.replacement-ended') %></th>
+        <th scope="col"><%= i18n('council_archive.replacement-confirmed') %></th>
+        <th scope="col"><%= i18n('council_archive.source') %></th>
+      </tr>
+    </thead>
+    <tbody>
+      <% for (const change of archivedMandate.replacements) { %>
+        <tr>
+          <td><%= change.outgoing_label || change.outgoing %> – <%= slovenianDate(change.effective_end) %></td>
+          <td><%= change.incoming %> – <%= slovenianDate(change.confirmed) %></td>
+          <td><a href="<%= change.source %>"><%= i18n('council_archive.replacement-source') %></a></td>
+        </tr>
+      <% } %>
+    </tbody>
+  </table>
+<% } %>
+
+<%- await include('../_partials/footer.ejs') %>

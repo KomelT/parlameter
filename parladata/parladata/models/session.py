@@ -54,6 +54,11 @@ class Session(Timestampable):
         related_name="sessions",
         through="SessionOrganizationThrough",
     )
+    minutes_attendance = models.JSONField(
+        blank=True,
+        null=True,
+        verbose_name=_("attendance as recorded in minutes"),
+    )
     classification = models.CharField(
         verbose_name=_("classification"),
         help_text=_("Select the session classification"),

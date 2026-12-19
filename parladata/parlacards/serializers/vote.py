@@ -450,8 +450,7 @@ class SessionVoteSerializer(CommonSerializer):
         return False
 
     def get_has_named_votes(self, obj):
-        # TODO before some day
-        return True
+        return obj.ballots.filter(personvoter__isnull=False).exists()
 
     def get_title(self, obj):
         # TODO return motion object

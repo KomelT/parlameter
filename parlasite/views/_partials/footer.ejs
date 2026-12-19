@@ -71,6 +71,9 @@
       <section class="col-12 col-sm-6 col-md-4 footer-col">
         <div class="footer-block">
           <h3 class="lead semi-bold"><%= i18n("footer.newsletter_title") %></h3>
+          <% if (i18n.exists("footer.newsletter_url")) { %>
+          <a href="<%= i18n("footer.newsletter_url") %>"><%= i18n("footer.newsletter_subscribe") %></a>
+          <% } else { %>
           <form class="newsletter-form">
             <div class="form-group">
               <label>
@@ -87,6 +90,7 @@
               <button class="submit-button"><%= i18n("footer.newsletter_subscribe") %></button>
             </div>
           </form>
+          <% } %>
         </div>
       </section>
     </div>

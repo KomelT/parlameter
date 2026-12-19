@@ -5,6 +5,7 @@ import dateFormatter from '@/_helpers/dateFormatter.js';
 
 function getOgImageUrl(comp, type, params = {}) {
   const { urls } = comp.$root.$options.contextData;
+  if (!urls.metaImages) return `${urls.cdn}/img/OG.png`;
   const url = `${urls.metaImages}/${type}`;
   const query = stringifyParams({ theme: comp.$i18n.locale, ...params });
   return `${url}${query}`;

@@ -62,6 +62,35 @@ def test_misc_last_session(first_root_org, current_root_org):
 
 
 @pytest.mark.django_db()
+def test_misc_last_session_without_votes_or_scores(main_organization, first_mandate):
+    other_mandate = Mandate.objects.create()
+    for name, mandate, start_time in (
+        ("Latest eligible session", first_mandate, datetime(2099, 1, 1, 17)),
+        ("Different mandate", other_mandate, datetime(2099, 1, 2, 17)),
+        ("Future session", first_mandate, datetime(2099, 1, 4, 17)),
+        ("Undated session", first_mandate, None),
+    ):
+        session = Session.objects.create(
+            name=name, mandate=mandate, start_time=start_time
+        )
+        session.organizations.add(main_organization)
+
+    response = client.get(
+        "/v3/cards/misc/last-session/",
+        {
+            "id": main_organization.pk,
+            "mandate": first_mandate.pk,
+            "date": "2099-01-03",
+        },
+    )
+    assert response.status_code == 200
+    data = response.json()
+    assert data["session"]["name"] == "Latest eligible session"
+    assert data["results"]["votes"] == []
+    assert data["results"]["tfidf"] == []
+
+
+@pytest.mark.django_db()
 def test_misc_search(first_mandate_params, current_mandate_params):
     run_test_urls(
         "/v3/cards/misc/search/", [first_mandate_params, current_mandate_params]

@@ -45,17 +45,45 @@ async function getNewData(id) {
       `${urls.parladata}/cards/session/single/${params}`,
     );
     const data = await res.json();
+    const session = {
+      ...data.results,
+      id,
+    };
+    const links = await getSessionSourceLinks(id);
     return {
       session: {
-        ...data.results,
-        id,
+        ...session,
       },
+      sessionSourceLinks: links,
     };
   } catch (error) {
     if (error.response && [400, 404].includes(error.response.status)) {
       return null;
     }
     throw error;
+  }
+}
+
+async function getSessionSourceLinks(id) {
+  try {
+    const params = stringifyParams({
+      session: id,
+      tags__name: 'komen-session-source',
+    });
+    const response = await sentryFetch(`${urls.parladata}/links/${params}`);
+    const data = await response.json();
+    return (Array.isArray(data.results) ? data.results : []).filter((link) => {
+      if (typeof link.url !== 'string') return false;
+      try {
+        const url = new URL(link.url);
+        return ['http:', 'https:'].includes(url.protocol);
+      } catch {
+        return false;
+      }
+    });
+  } catch {
+    // Source documents are optional; their API must not break session pages.
+    return [];
   }
 }
 

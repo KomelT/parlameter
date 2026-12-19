@@ -1,5 +1,4 @@
 from django.core.cache import cache
-from django.db.models import Q
 from rest_framework import status
 from rest_framework.permissions import AllowAny
 from rest_framework.response import Response
@@ -686,17 +685,13 @@ class LastSession(CardView):
     # the session might not (new, empty installation) we
     # should return 404 if the session does not exist
     def get(self, request, format=None):
-        # if the thing with id exists return serialized data
-        if the_thing := self.thing.objects.filter(id=request.card_id).first():
-            # the_thing is the parent organization,
-            # we should check if any sessions exist
-            if (
-                the_thing.sessions.filter(
-                    Q(motions__isnull=False) | Q(sessiontfidf_related__isnull=False)
-                ).count()
-                > 0
-            ):
-                return Response(self.get_serializer_data(request, the_thing))
+        if organization := self.thing.objects.filter(id=request.card_id).first():
+            mandate_id = request.GET.get("mandate")
+            candidates = self.card_serializer.session_candidates(
+                organization, request.card_date, mandate_id
+            )
+            if candidates.exists():
+                return Response(self.get_serializer_data(request, organization))
 
         # otherwise return 404
         return Response({"error": "not found"}, status=status.HTTP_404_NOT_FOUND)

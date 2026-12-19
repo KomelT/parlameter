@@ -2,6 +2,25 @@
 
 <%- await include('./_header.ejs') %>
 
+<% if (mp.council_mandates?.length) { %>
+<section aria-labelledby="council-mandates-heading">
+  <h2 id="council-mandates-heading"><%= i18n('council_archive.member-mandates') %></h2>
+  <ul>
+    <% for (const term of mp.council_mandates) { %>
+      <% const archivedTerm = config.councilMandates.find(m => m.date && Number(m.id) === term.id); %>
+      <li>
+        <% if (archivedTerm) { %>
+          <a href="/<%= sm.landing.members %>?mandat=<%= term.id %>"><%= term.name %></a>
+        <% } else { %>
+          <%= term.name %>
+        <% } %>
+        <% if (term.groups.length) { %> – <%= term.groups.join(', ') %><% } %>
+      </li>
+    <% } %>
+  </ul>
+</section>
+<% } %>
+
 <div class="row">
   <div class="col-md-6">
     <%- fetchCard('/person/basic-information/', mp.id, { "showExportButton": true }) %>

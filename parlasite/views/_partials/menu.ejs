@@ -18,11 +18,13 @@
           <a class="logo" href="/" aria-label="<%- i18n('landing.home-link-label') %>">
             <img class="logo-image-height" src="<%- config.urls.cdn %>/img/logo-parlameter.svg" alt="">
           </a>
-          <% if (config.mandates?.length) { %>
+          <% if (config.councilMandates.length) { %>
           <div class="select">
-            <select class="mandate-select">
-              <% for (const m of config.mandates) { %>
-                <option value="<%- m.url %>" <%- mandateId == m.id ? 'selected' : '' %>><%- m.name %></option>
+            <% const selectedTerm = typeof archivedMandate === 'undefined' ? mandateId : archivedMandate.id; %>
+            <select class="mandate-select" aria-label="<%= i18n('menu.council-mandate') %>">
+              <% for (const m of config.councilMandates) { %>
+                <% const url = `/${sm.landing.members}${m.date ? `?mandat=${encodeURIComponent(m.id)}` : ''}`; %>
+                <option value="<%= url %>" <%= String(selectedTerm) === String(m.id) ? 'selected' : '' %>><%= m.name %></option>
               <% } %>
             </select>
           </div>

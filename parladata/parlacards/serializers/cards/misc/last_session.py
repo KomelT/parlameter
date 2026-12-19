@@ -1,4 +1,3 @@
-from django.db.models import Q
 from rest_framework import serializers
 
 from parlacards.models import SessionGroupAttendance
@@ -12,23 +11,24 @@ from parladata.models import Vote
 
 
 class MiscLastSessionCardSerializer(CardSerializer):
+    @staticmethod
+    def session_candidates(organization, card_date, mandate_id=None):
+        # An imported session can have a date and agenda without votes or text scores.
+        sessions = organization.sessions.filter(start_time__lte=card_date)
+        if mandate_id:
+            if not str(mandate_id).isascii() or not str(mandate_id).isdigit():
+                return sessions.none()
+            sessions = sessions.filter(mandate_id=mandate_id)
+        return sessions
+
     def get_last_session(self, organization):
-        return (
-            organization.sessions.filter(
-                Q(motions__isnull=False) | Q(sessiontfidf_related__isnull=False)
-            )
-            .distinct("id", "start_time")
-            .latest("start_time")
-        )
+        mandate_id = self.context.get("GET", {}).get("mandate")
+        return self.session_candidates(
+            organization, self.context["card_date"], mandate_id
+        ).latest("start_time", "pk")
 
     def get_mandate(self, playing_field):
-        organization_membership = playing_field.organization_memberships.filter(
-            organization__classification=None
-        ).first()
-        if organization_membership:
-            mandate = organization_membership.mandate
-        else:
-            mandate = None
+        mandate = self.get_last_session(playing_field).mandate
         serializer = MandateSerializer(mandate, context=self.context)
         return serializer.data
 

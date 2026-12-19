@@ -82,6 +82,7 @@ class SessionSerializer(CommonCachableSerializer):
         serializers.CharField()
     )  # TODO regular, irregular, urgent, correspondent
     in_review = serializers.BooleanField()
+    minutes_attendance = serializers.JSONField(read_only=True)
     has_transcript = serializers.SerializerMethodField()
     has_agenda_items = serializers.SerializerMethodField()
     has_minutes = serializers.SerializerMethodField()

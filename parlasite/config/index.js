@@ -7,12 +7,16 @@ const config = {
     cdn: process.env.PARLASITE_CDN_URL || 'http://localhost:8080',
     cards: process.env.PARLASITE_CARDS_URL || 'http://localhost:3000',
     parladata: process.env.PARLASITE_DATA_URL || 'http://localhost:8000/v3',
-    metaImages: 'https://meta-image-generator.djnd.si/parlameter',
+    metaImages: process.env.PARLASITE_METAIMAGES_URL,
   },
-  mandates: [
-    // insert mandates for selector here e.g. { id: 1, name: '2018–2022', url: 'https://x.parlameter.si' },
+  councilMandates: [
+    {
+      id: process.env.PARLASITE_MANDATE_ID,
+      name: process.env.PARLASITE_CURRENT_MANDATE_NAME || '2026–2030',
+    },
+    ...JSON.parse(process.env.PARLASITE_ARCHIVED_COUNCIL_TERMS || '[]'),
   ],
-  locale: 'sl-obcina-ljubljana',
+  locale: 'sl-obcina-komen',
   leaderId: process.env.PARLASITE_LEADER_ID,
   rootOrgId: process.env.PARLASITE_ROOT_ORG_ID,
   mandateId: process.env.PARLASITE_MANDATE_ID,
@@ -22,8 +26,18 @@ const config = {
 
 config.locale = sanitizeSlug(config.locale);
 
-if (!config.leaderId || !config.rootOrgId || !config.mandateId) {
-  throw new Error('Required config values are not defined!');
+const requiredIds = [
+  'PARLASITE_LEADER_ID',
+  'PARLASITE_ROOT_ORG_ID',
+  'PARLASITE_MANDATE_ID',
+];
+const invalidIds = requiredIds.filter(
+  (name) => !/^[1-9]\d*$/.test(process.env[name] || ''),
+);
+if (invalidIds.length) {
+  throw new Error(
+    `Set Parladata IDs (positive integers): ${invalidIds.join(', ')}`,
+  );
 }
 
 module.exports = config;

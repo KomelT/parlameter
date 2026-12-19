@@ -1,0 +1,238 @@
+{
+  "landing": {
+    "title": "Parlameter Komen",
+    "home-link-label": "Parlameter Komen – vstopna stran",
+    "lead": "Parlameter Komen omogoča spremljanje dela Občinskega sveta Občine Komen.",
+    "description": "Razišči, kdo so občinski svetniki in svetnice, katere teme obravnavajo na sejah, kako glasujejo ter katere odloke in druge akte je občina sprejela v tem mandatu. Prikaz je odvisen od razpoložljivih podatkov.",
+    "search": {
+      "part_one": "Išči",
+      "part_two": "odloke, glasovanja, svetnike, svetniške skupine ali njihove govore",
+      "info-label": "Informacije o iskanju"
+    }
+  },
+  "about": {
+    "lead": "Parlameter Komen omogoča spremljanje dela Občinskega sveta Občine Komen.",
+    "afterlead": "Uporabnikom prijazna vizualna zasnova in tehnološko napredna modularna zasnova povečujeta transparentnost delovanja najpomembnejše demokratične institucije in omogočata učinkovit vpogled v odločevalski proces.",
+    "videourl": "https://www.youtube.com/embed/49rAjdfnmYU",
+    "columns": {
+      "first": {
+        "title": "Splošna javnost",
+        "paragraph": "Delovanje demokracije je odvisno od budnega in odgovornega nadzora nad delovanjem oblasti, za kar pa je predpogoj dobro informirana javnost. Hvala, ker ti ni vseeno."
+      },
+      "second": {
+        "title": "Medijska javnost",
+        "paragraph": "Vse obstoječe kartice je mogoče brezplačno vdelati na katero koli spletno mesto. Podatke obdelamo mi, da se lahko mediji posvetijo interpretaciji."
+      },
+      "third": {
+        "title": "Razvijalska javnost",
+        "paragraph": "Vsi podatki so brezplačno na voljo preko dveh API vmesnikov, na Githubu pa je objavljena tudi vsa koda. Vse potrebno najdeš na <a href=\"https://dev.parlameter.si\">strani za razvijalce</a>, če potrebuješ še kakšno pomoč, pa se nam javi po e-pošti!"
+      }
+    },
+    "thanks": "Parlameter nastaja v okviru inštituta <a href=\"http://danesjenovdan.si\" class=\"funblue-light-hover\">Danes je nov dan</a>, ki se osredotoča na digitalno politično participacijo, transparentnost in nadzor. Hvala Google DNI, Amebisu, Ameriški ambasadi, NED in vsem posameznicam in posameznikom, ki so nam nesebično pomagali pri razvoju."
+  },
+  "legal": {
+    "title": "Pravno obvestilo in viri podatkov",
+    "body": "[empty]"
+  },
+  "press": {
+    "todo": true,
+    "title": "Za boljšo in lepšo zgodbo",
+    "body": "Na tej strani so zbrane informacije o Parlametru, objave za medije ter vizualni materiali. Vse je ponujeno v prosto rabo. Neposredna vprašanja in/ali povabila k izjavam oz. intervjujem naslovite na <a href=\"mailto:info@parlameter.si\">info@parlameter.si</a>, odzvali se bomo hitro in z veseljem.",
+    "photos": {
+      "title": "Slikovno gradivo"
+    },
+    "releases": {
+      "title": "Objave za medije"
+    },
+    "video": {
+      "title": "Video gradivo"
+    }
+  },
+  "menu": {
+    "skip-link": "Preskoči na glavno vsebino",
+    "navigation-label": "Glavna navigacija",
+    "council-mandate": "Mandat občinskega sveta",
+    "legislation": "Odloki",
+    "sessions": "Seje",
+    "mps": "Svetniki",
+    "pgs": "Svetniške skupine",
+    "tools": "Orodja",
+    "search": "Iskanje"
+  },
+  "footer": {
+    "footer-label": "Informacije v nogi",
+    "description": "Parlameter Komen je neodvisna postavitev, ki jo je pripravil <strong>Tilen Komel</strong>. Temelji na odprtokodnem projektu Parlameter, ki ga je razvil inštitut <a href=\"https://danesjenovdan.si/\" target=\"_blank\" rel=\"noopener noreferrer\">Danes je nov dan</a>. Izvorna koda te različice je dostopna na <a href=\"https://github.com/KomelT/parlameter\" target=\"_blank\" rel=\"noopener noreferrer\">GitHubu</a>. Uradne objave so na <a href=\"https://www.komen.si/\" target=\"_blank\" rel=\"noopener noreferrer\">spletnem mestu Občine Komen</a>.",
+    "about": "Predstavitev Parlametra",
+    "legal": "Pravno obvestilo in viri podatkov",
+    "financial_support": "Finančna podpora",
+    "financial_support_link": "https://danesjenovdan.si/parlameter/",
+    "contact_mail": "info@parlameter.si",
+    "support_our_work": "Podpri delo inštituta Danes je nov dan",
+    "select_donation": "Izberi višino donacije.",
+    "donation_custom": "Poljubno",
+    "donation_monthly": "Mesečno",
+    "newsletter_title": "Novice Občine Komen",
+    "newsletter_subscribe": "Prijava na občinske novice",
+    "press": "Za medije",
+    "newsletter_url": "https://www.komen.si/prijava-na-novice/"
+  },
+  "council_archive": {
+    "member-mandates": "Mandati v občinskem svetu",
+    "description": "Arhiv začetne sestave občinskega sveta. Potrjene zamenjave so navedene pod seznamom, kjer so znane.",
+    "overview-only": "Občinski seznam nekdanjih svetnikov za ta mandat. Vir ne navaja list in natančnih datumov članstva.",
+    "overview-with-lists": "Občinski seznam nekdanjih svetnikov za ta mandat. Kjer je bilo mogoče, so dodane liste ob izvolitvi; natančni datumi članstva niso znani.",
+    "list-source": "Vir za kandidatne liste",
+    "replacements": "Zamenjave med mandatom",
+    "replacement-ended": "Prenehanje mandata",
+    "replacement-confirmed": "Potrditev novega mandata",
+    "replacement-source": "Zapisnik",
+    "sessions": "Seje občinskega sveta v mandatu {mandate}",
+    "group": "Lista",
+    "source": "Vir podatkov",
+    "no-members": "Za ta mandat še ni vnesenih svetnikov."
+  },
+  "search_popup": {
+    "title": "Kako iskati?",
+    "first_paragraph": "Za privzet način iskanja je nastavljeno široko ujemanje (med zadetki se znajdejo vsi govori, ki vsebujejo katero koli od besed v iskalnem nizu). Med rezultati zadetkov se zaradi pregibanja pojavljajo vse slovnične oblike znotraj iste besedne vrste. To ne velja zgolj za iskanje z natančnim ujemanjem (\"narekovaji\").",
+    "second_paragraph": "Če želiš svoj iskalni niz dodatno modificirati, lahko uporabiš naslednje operatorje:",
+    "operators": [
+      {
+        "name": "IN",
+        "description": "med rezultati iskanja bodo zgolj zadetki, ki vključujejo vse besede v iskalnem nizu (a ne glede na njihov vrstni red)",
+        "example_title": "Primer iskanja:",
+        "example_text": "Ivan IN Cankar",
+        "example_result_title": "Rezultati iskanja:",
+        "example_result_text": "Ivan Cankar<br> Cankar, Ivan",
+        "example_excluded_result_title": "",
+        "example_excluded_result_text": ""
+      },
+      {
+        "name": "\"NAREKOVAJI\"",
+        "description": "med rezultati iskanja bodo samo zadetki, ki vključujejo točen nabor znakov",
+        "example_title": "Primer iskanja:",
+        "example_text": "Humanitarna kriza",
+        "example_result_title": "",
+        "example_result_text": "",
+        "example_excluded_result_title": "",
+        "example_excluded_result_text": ""
+      },
+      {
+        "name": "! (KLICAJ)",
+        "description": "rezultati iskanja nujno vključujejo s klicajem označeno besedo v iskalnem nizu, druge besede iskalnega niza pa služijo zgolj za rangiranje rezultatov",
+        "example_title": "Primer iskanja:",
+        "example_text": "Svetniška !skupina",
+        "example_result_title": "Rezultati iskanja:",
+        "example_result_text": "Poslanska skupina,<br> skupina poslancev,<br> mednarodna skupina",
+        "example_excluded_result_title": "Ni rezultat iskanja",
+        "example_excluded_result_text": "Poslanska služba"
+      },
+      {
+        "name": "- (MINUS)",
+        "description": "rezultati iskanja izključujejo zadetke s posamezno besedo v iskalnem nizu, če to besedo predhaja minus (-)",
+        "example_title": "Primer iskanja:",
+        "example_text": "-Svetniška skupina",
+        "example_result_title": "Rezultati iskanja:",
+        "example_result_text": "skupina poslancev,<br> mednarodna skupina",
+        "example_excluded_result_title": "Ni rezultat iskanja",
+        "example_excluded_result_text": "Poslanska skupina"
+      }
+    ]
+  },
+  "donation": {
+    "intro": "Tvoja donacija bo pomagala zagotoviti nadaljnji razvoj in omogočiti dolgoročno delovanje Parlametra.",
+    "personal": "OSEBNA<br>DONACIJA",
+    "business": "CORPORATE<br>DONACIJA",
+    "bitcoin": "BITCOIN DONACIJA",
+    "business_success": "Najlažje, da se o podrobnostih pogovorimo po e-pošti.",
+    "business_success_email": "e-pošta",
+    "business_success_message": "sporočilo",
+    "business_success_send": "POŠLJI",
+    "thank_you": "HVALA!",
+    "error": "Ups, nekaj je šlo narobe. :(",
+    "choice": "DONACIJA PO IZBIRI",
+    "amount": "količina",
+    "card": "S KARTICO",
+    "monthly": "mesečna donacija"
+  },
+  "tools": {
+    "notifications": {
+      "title": "Obvestila",
+      "text": "Izberi besedo ali besedno zvezo in prejmi e-pošto, ko bo uporabljena v govoru na seji občinskega sveta."
+    },
+    "voteComparator": {
+      "title": "Primerjalnik glasovanj",
+      "text": "Primerjaj glasovanja izbranih svetnic in svetnikov občinskega sveta."
+    },
+    "unity": {
+      "title": "Enotnost",
+      "text": "Preveri, kako pogosto člani in članice posamezne svetniške skupine glasujejo enako."
+    },
+    "compass": {
+      "title": "Parlamentarni kompas",
+      "text": "Dlje ko sta svetnika na prikazu narazen, bolj različno glasujeta."
+    },
+    "wordGroups": {
+      "title": "Skupine besed",
+      "text": "Razišči, kdo največ govori o določenih tematikah oziroma kdo največkrat izgovori določene skupine besed.<br><br>"
+    }
+  },
+  "general": {
+    "coalition": "koalicija",
+    "opposition": "opozicija",
+    "inactive": "NEAKTIVEN",
+    "overview": "Pregled",
+    "voting": "Glasovanja",
+    "speeches": "Govori",
+    "data_published": "podatki objavljeni",
+    "in_review": "v pregledu",
+    "vote-result--enacted": "Sprejet",
+    "vote-result--submitted": "Oddan",
+    "vote-result--rejected": "Zavrnjen",
+    "vote-result--retracted": "Umaknjen",
+    "vote-result--adopted": "Sprejet",
+    "vote-result--received": "Prejet",
+    "vote-result--in_procedure": "V obravnavi",
+    "vote-result--suspended": "Suspended",
+    "legislation": "Odloki",
+    "other_votings": "Glasovanja",
+    "agenda": "Dnevni red",
+    "transcripts": "Transkript",
+    "minutes": "Zapisnik",
+    "tools_intro": "Demokracija je nenehen proces, odvisen od našega sodelovanja. Pri tem ti lahko pomagajo spodnja orodja!",
+    "page-not-found-text": "Tukaj ni ničesar. Kaj pa iščeš?",
+    "info_email": "info@parlameter.si",
+    "unaffiliated": "nepovezan/a",
+    "no-session-data": "Za to sejo (še) nimamo podatkov.",
+    "minutes-attendance": "Prisotnost po zapisniku",
+    "minutes-attendance-opening": "Prisotni svetniki ob odprtju: {count}",
+    "minutes-attendance-absent": "Odsotni po zapisniku:",
+    "minutes-attendance-participation": "Pravočasno glasovalo: {count}",
+    "minutes-extract-note": "To so povzeti sklepi, ne celotni zapisnik. Številke točk v povzetku so iz zapisnika in se lahko razlikujejo od sklica.",
+    "vote-tallies-note": "Prikazani so samo izidi z znanim številom glasov za in proti. Delno objavljeni izidi so v povzetku zapisnika.",
+    "joint-session": "Skupna seja"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/parlameter",
+    "twitter": "https://twitter.com/Parlameter_si",
+    "instagram": "[empty]"
+  },
+  "titles": {
+    "session": "Seja",
+    "legislation": "Odloki",
+    "other-votings": "Glasovanja",
+    "agenda": "Dnevni red",
+    "transcript": "Transkript",
+    "minutes": "Zapisnik",
+    "voting": "Glasovanje",
+    "session-list": "Seznam sej",
+    "sessions-search": "Išči seje",
+    "thank-you": "Hvala!",
+    "ups": ":(",
+    "leader": "Župan"
+  },
+  "legislation": {
+    "act": "A",
+    "decree": "O",
+    "law": "Z"
+  }
+}

@@ -1,0 +1,203 @@
+[
+  {
+    "name": "2022–2026",
+    "has_sessions": true,
+    "beginning": "2022-12-14",
+    "end_before": "2026-12-17",
+    "source": "https://pisrs.si/pregledPredpisa?id=MP_DRUG10398",
+    "groups": {
+      "Slovenska demokratska stranka": ["Goran Živec", "Jožef Strnad"],
+      "Zveza za Primorsko – ZZP": ["Damjan Grmek"],
+      "Levica": ["Stojan Kosmina"],
+      "Nova Slovenija – krščanski demokrati": ["Ivo Kobal"],
+      "Lista Marka Bandellija": ["Marko Bandelli"],
+      "Gibanje Svoboda": ["Bojan Žlebnik", "Metka Zver"],
+      "Svež kraški veter": ["David Zega", "Alenka Tavčar", "Urban Grmek Masič", "Adrijana Konjedič"],
+      "Lista za prihodnost naših otrok": ["Dunja Peric"]
+    }
+  },
+  {
+    "name": "2018–2022",
+    "beginning": "2018-12-12",
+    "end_before": "2022-12-14",
+    "source": "https://pisrs.si/pregledPredpisa?sop=2018-01-3605",
+    "groups": {
+      "Nova Slovenija – krščanski demokrati": ["Ivo Kobal"],
+      "Zveza za Primorsko – ZZP": ["Damjan Grmek"],
+      "Stranka Alenke Bratušek": ["Stojan Tavčar"],
+      "Čas je za Kras": ["Goran Živec"],
+      "Lista za prihodnost naših otrok": ["Marjan Mržek"],
+      "Levica": ["Stojan Kosmina"],
+      "OKO – Organizacija komenskih občanov": ["Matjaž Brus"],
+      "Svež kraški veter": ["David Zega", "Urban Grmek Masič", "Adrijana Konjedič", "Alenka Tavčar", "Evgen Kavčič"],
+      "Slovenska demokratska stranka": ["Boris Budal"]
+    }
+  },
+  {
+    "name": "2014–2018",
+    "beginning": "2014-11-05",
+    "end_before": "2018-12-12",
+    "source": "https://pisrs.si/api/datoteke/integracije/607909440",
+    "groups": {
+      "Slovenska ljudska stranka": ["Valter Ščuka"],
+      "Nova Slovenija – krščanski demokrati": ["Ivan Žežlina"],
+      "Zveza za Primorsko – ZZP": ["David Zega", "Danijel Božič", "Mateja Terčon"],
+      "Slovenska demokratska stranka": ["Jožef Strnad", "Boris Budal"],
+      "Socialni demokrati": ["Marijan Gulič"],
+      "Stranka Mira Cerarja": ["Rajko Lisjak"],
+      "Lista za naše domačije": ["Marjan Mržek"],
+      "Lista za rast in razvoj (ZaAB, Zares)": ["Bogdan Kosovelj", "Marko Bandelli"],
+      "IDS – Iniciativa za demokratični socializem": ["Stojan Kosmina"]
+    },
+    "replacements": [
+      {"outgoing": "Marko Bandelli", "last_day": "2014-11-06", "effective_end": "2014-11-06", "incoming": "Blanka Malgaj", "confirmed": "2014-12-17", "source": "https://www.komen.si/mma/osnutek-zapisnika-2-redne-17-12-2014/2015011915453697/?m=1421678736"},
+      {"outgoing": "Danijel Božič", "last_day": "2016-05-03", "effective_end": "2016-05-04", "incoming": "Damjan Grmek", "confirmed": "2016-05-25", "source": "https://www.komen.si/mma/osnutek-zapisnika-11-redne-seje-25-5-2016/2016062708224483/?m=1467008500"},
+      {"outgoing": "Mateja Terčon", "outgoing_label": "Mateja Terčon Knap", "last_day": "2016-09-20", "effective_end": "2016-09-21", "incoming": "Dunja Peric", "confirmed": "2016-11-23", "source": "https://www.komen.si/mma/osnutek-zapisnika-14-redne-seje-23-11-2016/2016121315275717/?m=1481639167"}
+    ]
+  },
+  {
+    "name": "2010–2014",
+    "beginning": "2010-11-12",
+    "end_before": "2014-11-05",
+    "source": "https://pisrs.si/api/datoteke/integracije/607403188",
+    "groups": {
+      "Za Kras in Brkine, Neodvisna lista občanov": ["Vojko Markočič"],
+      "Slovenska ljudska stranka": ["Vid Sorta"],
+      "Lista za naše kmetije": ["Marjan Mržek"],
+      "NSi – Krščanska ljudska stranka": ["Ivo Kobal", "Ivan Žežlina"],
+      "LDS – Liberalna demokracija Slovenije": ["Danijel Božič", "Ivan Žvokelj"],
+      "Slovenska demokratska stranka": ["Martina Rebula", "Igor Zega"],
+      "Socialni demokrati": ["Gojmir Lešnjak", "Marijan Gulič"],
+      "Zares – nova politika": ["Stojan Kosmina"],
+      "Zveza za Primorsko – ZZP": ["Damjan Grmek"]
+    },
+    "replacements": [
+      {"outgoing": "Danijel Božič", "last_day": "2010-11-12", "effective_end": "2010-11-12", "incoming": "Ivanka Grmek", "confirmed": "2010-12-15", "source": "https://www.komen.si/mma/zapisnik-2-redne-seje-15-12-2010/2011032513315008/?m=1301056310"}
+    ]
+  },
+  {
+    "name": "2006–2010",
+    "beginning": "2006-10-22",
+    "end_before": "2010-11-12",
+    "source": "https://www.komen.si/mma/nekdanji-clani-os-2018/2018121308270628/?m=1544686026",
+    "overview_only": true,
+    "groups": {
+      "Lista za naše kmetije": [
+        "Marjan Mržek",
+        "Dejan Kukanja"
+      ],
+      "LDS – Liberalna demokracija Slovenije": [
+        "Milivoj Štrekelj",
+        "Ivan Žvokelj",
+        "Karmen Masten",
+        "Jožef Adamič"
+      ],
+      "Zveza za Primorsko – ZZP": [
+        "Damjan Grmek"
+      ],
+      "Socialni demokrati": [
+        "Tanja Godnič"
+      ],
+      "Slovenska ljudska stranka": [
+        "Stojan Grmek"
+      ],
+      "NSi – Krščanska ljudska stranka": [
+        "Ivo Kobal",
+        "Karmen Cotič Peras"
+      ],
+      "Slovenska demokratska stranka": [
+        "Igor Zega",
+        "Boris Budal"
+      ]
+    },
+    "list_source": "https://pisrs.si/api/datoteke/integracije/606949896",
+    "list_labels": {
+      "Lista za naše kmetije": "Lista Za naše kmetije",
+      "NSi – Krščanska ljudska stranka": "N.Si Nova Slovenija"
+    }
+  },
+  {
+    "name": "2002–2006",
+    "beginning": "2002-11-10",
+    "end_before": "2006-10-22",
+    "source": "https://www.komen.si/mma/nekdanji-clani-os-2018/2018121308270628/?m=1544686026",
+    "overview_only": true,
+    "members": [
+      "Jožef Adamič",
+      "Darko Grbec",
+      "Damjan Grmek",
+      "Zdravko Kralj",
+      "Vojko Markočič",
+      "Karmen Masten",
+      "Vid Sorta",
+      "Valter Ščuka",
+      "Egon Škerlj",
+      "Damjan Luin",
+      "Sergej Tibljaš",
+      "Igor Zega",
+      "Ivan Žvokelj"
+    ]
+  },
+  {
+    "name": "1998–2002",
+    "beginning": "1998-11-22",
+    "end_before": "2002-11-10",
+    "source": "https://www.komen.si/mma/nekdanji-clani-os-2018/2018121308270628/?m=1544686026",
+    "overview_only": true,
+    "groups": {
+      "Zveza za Primorsko – ZZP": [
+        "Damjan Grmek",
+        "Egon Škerlj"
+      ],
+      "LDS – Liberalna demokracija Slovenije": [
+        "Sergej Tibljaš",
+        "Ivan Žvokelj",
+        "Rado Štrekelj",
+        "Karmen Masten"
+      ],
+      "Slovenska demokratska stranka": [
+        "Darko Žiberna",
+        "Darko Grbec",
+        "Igor Zega"
+      ],
+      "Neodvisna lista": [
+        "Stojan Kosmina"
+      ],
+      "Slovenski krščanski demokrati (SKD)": [
+        "Andreja Krt"
+      ],
+      "Slovenska ljudska stranka": [
+        "Jožef Strnad",
+        "Vid Sorta"
+      ]
+    },
+    "list_source": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/1998-01-4228/porocilo-o-izidu-volitev-zupana-in-obcinskega-sveta-v-obcini-komen",
+    "list_labels": {
+      "LDS – Liberalna demokracija Slovenije": "Liberalna demokracija Slovenije (LDS)",
+      "Slovenska demokratska stranka": "Socialdemokratska stranka Slovenije (SDS)",
+      "Slovenska ljudska stranka": "Slovenska ljudska stranka (SLS)"
+    }
+  },
+  {
+    "name": "1994–1998",
+    "beginning": "1994-12-04",
+    "end_before": "1998-11-22",
+    "source": "https://www.komen.si/mma/nekdanji-clani-os-2018/2018121308270628/?m=1544686026",
+    "overview_only": true,
+    "members": [
+      "Damjan Grmek",
+      "Vekoslav Jerič",
+      "Zdravko Kralj",
+      "Andreja Krt",
+      "Valter Makovec",
+      "Ivo Petelin",
+      "Vid Sorta",
+      "Jožef Strnad",
+      "Radovan Suban",
+      "Valter Ščuka",
+      "Egon Škerlj",
+      "Angela Štrekelj",
+      "Ivan Žvokelj"
+    ]
+  }
+]

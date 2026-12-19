@@ -49,10 +49,24 @@ export default {
   data() {
     const { cardData } = this.$root.$options.contextData;
 
+    const sessionDocuments = cardData?.data?.results?.documents || [];
+    const isKomen = this.$i18n.locale === 'sl-obcina-komen';
+    const officialNotice = isKomen
+      ? sessionDocuments.find((link) =>
+          link.url?.startsWith(
+            'https://www.komen.si/novice/seje-obcinskega-sveta/',
+          ),
+        )
+      : null;
+
     return {
       session: cardData?.data?.session || {},
       agendaItems: cardData?.data?.results?.agenda_items || [],
-      documents: cardData?.data?.results?.documents || [],
+      documents: isKomen
+        ? officialNotice
+          ? [{ ...officialNotice, name: this.$t('card.official-notice') }]
+          : []
+        : sessionDocuments,
     };
   },
 };

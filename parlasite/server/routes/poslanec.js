@@ -26,9 +26,13 @@ function redirectIfLeader(req, res, next) {
   }
 }
 
-async function getNewData(slug) {
+async function getNewData(slug, includeCouncilMandates = false) {
   const id = parseInt(slug.split('-')[0], 10);
-  const params = stringifyParams({ id, date: defaultCardDate || null });
+  const params = stringifyParams({
+    id,
+    date: defaultCardDate || null,
+    include_council_mandates: includeCouncilMandates ? true : null,
+  });
   try {
     const res = await sentryFetch(
       `${urls.parladata}/cards/person/basic-information/${params}`,
@@ -58,7 +62,7 @@ router.get(
   ['/:slug', `/:slug/${sm.member.overview}`],
   redirectIfLeader,
   ar(async (render, req, res, next) => {
-    const mpData = await getNewData(req.params.slug);
+    const mpData = await getNewData(req.params.slug, true);
     if (mpData) {
       render('poslanec/pregled', {
         ogImageUrl: getOgImageUrl('circle', {

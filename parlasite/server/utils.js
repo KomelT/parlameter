@@ -405,6 +405,7 @@ function i18n(lang) {
 }
 
 function getOgImageUrl(type, params = {}) {
+  if (!urls.metaImages) return `${urls.cdn}/img/OG.png`;
   const url = `${urls.metaImages}/${type}`;
   const query = stringifyParams({ theme: locale, ...params });
   return `${url}${query}`;

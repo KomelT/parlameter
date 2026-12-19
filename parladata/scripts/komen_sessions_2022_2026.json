@@ -1,0 +1,1306 @@
+[
+  {
+    "gov_id": "2022120210461092",
+    "name": "1. redna (konstitutivna) seja",
+    "kind": "regular",
+    "start": "2022-12-14T17:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Ugotovitev števila navzočih novoizvoljenih članov",
+      "Poročilo občinske volilne komisije o izidu volitev v svet in volitev župana",
+      "Imenovanje mandatne komisije za potrditev mandatov članov občinskega sveta in ugotovitev izvolitve župana",
+      "Poročilo mandatne komisije in potrditev mandatov svetnikov",
+      "Poročilo mandatne komisije in ugotovitev izvolitve župana",
+      "Imenovanje komisije za mandatna vprašanja, volitve in imenovanja."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2022120210461092/1-redna-konstitutivna-seja-obcinskega-sveta-14-12-2022-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_1._redne__konstitutivne__seje.pdf/2022120514192875/?m=1670246368",
+        "name": "Sklic 1. redne (konstitutivne) seje.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Zapisnik_1._redne_seje_14.12.2022.pdf/2023021517233161/?m=1676478211",
+        "name": "Zapisnik 1. redne seje 14.12.2022.pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ],
+    "end": "2022-12-14T17:35"
+  },
+  {
+    "gov_id": "2023020116122791",
+    "name": "2. redna seja",
+    "kind": "regular",
+    "start": "2023-02-15T17:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregledi in realizacije sklepov ter potrditev zapisnikov:",
+      "Določitev in potrditev dnevnega reda",
+      "Predlog Odloka o spremembi odloka o ustanovitvi organov skupne občinske uprave – skrajšani postopek",
+      "Predlog Pravilnika o spremembi pravilnika o plačah in drugih prejemkih občinskih funkcionarjev, članov delovnih teles občinskega sveta ter članov drugih občinskih organov ter o povračilu stroškov",
+      "Predlog Sklepa o imenovanju Nadzornega odbora Občine Komen",
+      "Predlog Sklepov o imenovanju stalnih delovnih teles občinskega sveta Občine Komen",
+      "Predlog Sklepov o imenovanju drugih delovnih teles, katerih ustanovitev in naloge določajo zakoni",
+      "Predlog Sklepa o imenovanju uredniškega odbora",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2023020116122791/2-redna-seja-obcinskega-sveta-obcine-komen-15-2-2023-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_2._redne_seje_ob__inskega_sveta_15.2.2023.pdf/2023020611111464/?m=1675678274",
+        "name": "Sklic 2. redne seje občinskega sveta 15.2.2023.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/ZAPISNIK_2._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_15.2.2023.pdf/2023040516415431/?m=1680705714",
+        "name": "ZAPISNIK 2. REDNE SEJE OBCINSKEGA SVETA Z DNE 15.2.2023.pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ]
+  },
+  {
+    "gov_id": "2023022217001161",
+    "name": "3. redna seja",
+    "kind": "regular",
+    "start": "2023-03-29T17:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregledi in realizacije sklepov ter potrditev zapisnikov:",
+      "Določitev in potrditev dnevnega reda",
+      "Predlog Sklepa o potrditvi Elaborata o oblikovanju cen storitev javne službe ravnanja s komunalnimi odpadki v občinah Sežana, Hrpelje – Kozina, Komen, Divača",
+      "Predlog Sklepa o določitvi cene programov javnega vzgojno-izobraževalnega zavoda Vrtec Sežana od 1. 4. 2023",
+      "Predlog Letnega programa izobraževanja odraslih v Občini Komen za leto 2023",
+      "Predlog Sklepa o izdaji soglasja k razporeditvi presežka prihodkov nad odhodki javnega zavoda Zavod za gasilno in reševalno službo Sežana iz leta 2022",
+      "Predlog Sklepa o soglasju k izplačilu dela plače za redno delovno uspešnost direktorja - poveljnika Zavoda za gasilno in reševalno službo Sežana za leto 2022",
+      "Letno poročilo o izvedenih ukrepih iz akcijskega načrta lokalnega energetskega koncepta in njihovih učinkih za leto 2022 in plan aktivnosti za leto 2023 (seznanitev)",
+      "Predlog Pravilnika o spremembah in dopolnitvah pravilnika o spodbujanju zaposlovanja v Občini Komen",
+      "Predlog Sklepa o imenovanju člana in namestnika člana Skupščine JP Kraški vodovod Sežana in predlaganje kandidata za imenovanje v Nadzorni svet JP Kraški vodovod Sežana",
+      "Sklep o ukinitvi statusa grajenega javnega dobra na parcelah št. 2717/7, 2080/3, 2080/27 vse k.o. 2415 Kobjeglava, 1437/18 in 430 obe k.o. 2424 Volčji Grad in 957/9 k.o. 2416 Štanjel",
+      "Predlog Odloka o rebalansu proračuna Občine Komen za leto 2023",
+      "Zaključni račun proračuna Občine Komen za leto 2022",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2023022217001161/3-redna-seja-obcinskega-sveta-obcine-komen-29-3-2023-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_3._redne_seje_OS.pdf/2023031709333198/?m=1679042011",
+        "name": "Sklic 3. redne seje OS.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Zapisnik_3._redne_seje_OS.pdf/2023070608210360/?m=1688624463",
+        "name": "Zapisnik 3. redne seje OS.pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ]
+  },
+  {
+    "gov_id": "2023051114250550",
+    "name": "4. redna seja",
+    "kind": "regular",
+    "start": "2023-05-24T17:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregledi in realizacije sklepov ter potrditev zapisnikov:",
+      "Določitev in potrditev dnevnega reda",
+      "Predlog Sklepa o izdaji soglasja k razporeditvi dela presežka prihodkov nad odhodki javnega vzgojno-izobraževalnega zavoda Osnovna šola Antona Šibelja-Stjenka Komen",
+      "Predlog Sklepa o sofinanciranju ločenega izvajanja pouka posameznih predmetov v kombiniranem oddelku 1. in 3. razreda v Podružnični šoli Štanjel v šolskem letu 2023/2024",
+      "Predlog Sklepa o izdaji soglasja k številu in vrsti oddelkov ter sistemizaciji delovnih mest v javnem vzgojno-izobraževalnem zavodu Vrtec Sežana v šolskem letu 2023/2024",
+      "Predlog Sklepa o sprejetju novih cen storitev oskrbe s pitno vodo, odvajanje in čiščenje odpadnih vod in storitev povezanih z nepretočnimi in obstoječimi greznicami ter MKČN v Občini Komen",
+      "Letno poročilo koncesionarja o izvajanju gospodarske javne službe »Zbiranje in prevoz komunalnih odpadkov« v Občini Komen za leto 2022 – seznanitev",
+      "Letno poročilo koncesionarja o izvajanju gospodarske javne službe »Urejanje in vzdrževanje pokopališč« v Občini Komen za leto 2022 – seznanitev",
+      "Predlog Odloka o spremembah Odloka o predmetu in pogojih za podelitev koncesije za opravljanje obvezne gospodarske javne službe 24-urne dežurne pogrebne službe v Občini Komen – skrajšani postopek",
+      "Predlog Odloka o dopolnitvi Odloka o koncesiji za opravljanje lokalnih gospodarskih javnih služb ravnanja z odpadki v Občini Komen – skrajšani postopek",
+      "Predlog Odloka o načinu opravljanja gospodarske javne službe »vzdrževanje občinskih javnih cest« - prva obravnava",
+      "Predlog Odloka o predmetu in pogojih za podelitev koncesije za opravljanje obvezne gospodarske javne službe »vzdrževanje občinskih javnih cest« - prva obravnava",
+      "Predlog Sklepa o imenovanju predstavnika lokalne skupnosti v svet lokalnih skupnosti – CSD Južna Primorska",
+      "Predlog Sklepa o Priznanjih Občine Komen za leto 2023",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2023051114250550/4-redna-seja-obcinskega-sveta-obcine-komen-24-5-2023-s-pricetkom-ob-17-00/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_4._redne_seje__24._5._2023.pdf/2023051509525363/?m=1684137173",
+        "name": "Sklic 4. redne seje, 24. 5. 2023.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Zapisnik_4._redne_seje_OS.pdf/2023091317215962/?m=1694618519",
+        "name": "Zapisnik 4. redne seje OS.pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ]
+  },
+  {
+    "gov_id": "2023070410591701",
+    "name": "1. dopisna seja",
+    "kind": "correspondent",
+    "start": "2023-07-05T08:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Predlog Sklepa o izdaji soglasja k sistemizaciji delovnih mest v javnem vzgojno-izobraževalnem zavodu Vrtec Sežana v šolskem letu 2023/2024",
+      "Predlog Sklepa o ukinitvi statusa grajenega javnega dobra na parceli št. 860/19 k.o. 2425 Gorjansko"
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2023070410591701/1-dopisna-seja-obcinskega-sveta-obcina-komen-5-7-2023-7-7-2023/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_1._dopisne_seje__5.7.-7.7__1_.pdf/2023070410574483/?m=1688461064",
+        "name": "Sklic 1. dopisne seje (5.7.-7.7 (1).pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Zapisnik_1._dopisne_seje.pdf/2023091317211326/?m=1694618473",
+        "name": "Zapisnik 1. dopisne seje.pdf",
+        "note": "Objavljeni zapisnik"
+      },
+      {
+        "url": "https://www.komen.si/mma/Zapisnik_1._dopisne_5.7.-7.7._-_OSNUTEK.docx/2023082809251501/?m=1693207515",
+        "name": "Celotno besedilo zapisnika v gradivu 5. redne seje",
+        "note": "Objavljeno kot osnutek; zapisnik potrjen brez pripomb na 5. redni seji (sklep 2)"
+      }
+    ],
+    "end": "2023-07-07T10:00"
+  },
+  {
+    "gov_id": "2023082114371510",
+    "name": "2. dopisna seja",
+    "kind": "correspondent",
+    "start": "2023-08-22T08:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Predlog Sklepa o izdaji soglasja k zadolžitvi in pogojem zadolžitve Zavodu za gasilno in reševalno službo Sežana"
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2023082114371510/2-dopisna-seja-obcinskega-sveta-obcina-komen-22-8-2023-od-8-ure-do-23-8-2023-do-9-ure/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_2._dopisne_seje_obcinskega_sveta_22.8.2023-23.8.pdf/2023082114353849/?m=1692621338",
+        "name": "Sklic 2. dopisne seje obcinskega sveta 22.8.2023-23.8.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Zapisnik_2._dopisne_seje.pdf/2023091317203895/?m=1694618438",
+        "name": "Zapisnik 2. dopisne seje.pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ],
+    "end": "2023-08-23T09:00"
+  },
+  {
+    "gov_id": "2023082808110472",
+    "name": "5. redna seja",
+    "kind": "regular",
+    "start": "2023-09-06T17:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregledi in realizacije sklepov ter potrditev zapisnikov:",
+      "Določitev in potrditev dnevnega reda",
+      "Izgradnja nove športne dvorane v Komnu",
+      "Predlog Sklepa o izdaji soglasja k razporeditvi presežka prihodkov nad odhodki javnega zavoda Zdravstveni dom Sežana",
+      "Predlog Sklepa o podaji soglasja k imenovanju direktorja Zdravstvenega doma Sežana",
+      "Poročilo o izvrševanju proračuna Občine Komen za obdobje od 1. 1. 2023 do 30. 6. 2023",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2023082808110472/5-redna-seja-obcinskega-sveta-obcine-komen-6-9-2023-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_5._redne_seje.pdf/2023082809235313/?m=1693207434",
+        "name": "Sklic 5. redne seje.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Zapisnik_5._redne_seje.pdf/2023100511563686/?m=1696499796",
+        "name": "Zapisnik 5. redne seje.pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ]
+  },
+  {
+    "gov_id": "2023092213022608",
+    "name": "6. redna seja",
+    "kind": "regular",
+    "start": "2023-10-04T17:00",
+    "has_minutes_link": false,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregledi in realizacije sklepov ter potrditev zapisnikov:",
+      "Določitev in potrditev dnevnega reda",
+      "Predstavitev aktualnega stanja Dnevnega centra Komen",
+      "Predlog Odloka o razglasitvi cerkve sv. Antona Puščavnika v Škrbini, cerkve sv. Petra v Gabrovici pri Komnu in cerkve Najdenja sv. Križa na Ivanjem Gradu za kulturne spomenike lokalnega pomena – prva obravnava",
+      "Predlog Odloka o zbiranju in obdelavi določenih vrst komunalnih odpadkov in odlaganju ostankov predelave ali odstranjevanja komunalnih odpadkov v Občini Komen - prva obravnava",
+      "Predlog Sklepa o oceni izvajanja Občinskega programa varnosti Občine Komen v letu 2022",
+      "Predlog Sklepa o sprejemu Lokalnega energetskega koncepta Občine Komen",
+      "Predlog Odloka o načinu opravljanja gospodarske javne službe »vzdrževanje občinskih javnih cest« - druga obravnava",
+      "Predlog Odloka o predmetu in pogojih za podelitev koncesije za opravljanje obvezne gospodarske javne službe »vzdrževanje občinskih javnih cest« - druga obravnava",
+      "Predlog Odloka o spremembah Odloka o proračunu Občine Komen za leto 2023 – skrajšani postopek",
+      "Predlog Sklepa o izdaji soglasja k zadolžitvi Območne razvojne agencije Krasa in Brkinov d.o.o. za potrebe izvajanja projekta KRAS-CARSO II v letih 2023 – 2025",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2023092213022608/6-redna-seja-obcinskega-sveta-obcine-komen-4-10-2023-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_6._redne_seje__4.10.2023.pdf/2023092512384902/?m=1695638329",
+        "name": "Sklic 6. redne seje, 4.10.2023.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/19.12.2023_Osnutek_zapisnika_6_redna_04102023-dopolnjena_18122023-koncna_verzija.docx/2023121910494059/?m=1702979380",
+        "name": "19.12.2023 Osnutek zapisnika 6_redna 04102023-dopolnjena_18122023-koncna verzija.docx",
+        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+      }
+    ]
+  },
+  {
+    "gov_id": "2023111311240586",
+    "name": "7. redna seja",
+    "kind": "regular",
+    "start": "2023-11-22T17:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregledi in realizacije sklepov ter potrditev zapisnikov:",
+      "Določitev in potrditev dnevnega reda",
+      "Predlog Sklepa o izdaji soglasja Zavodu za socialno oskrbo Pristan k ceni socialno varstvene storitve »Pomoč družini na domu«",
+      "Predstavitev nastajajočega Geoparka in EZTS v sklopu projekta Kras-Carso II – seznanitev",
+      "Predlog Sklepa o potrditvi cenikov vstopnin in vodenj Štanjel 2024 in cenika občasne uporabe prostorov in storitev Grad Štanjel",
+      "Predlog Sklepa o sofinanciranju delovanja Hiše dobre volje Komen",
+      "Predlog Odloka o proračunu Občine Komen za leto 2024 - prva obravnava",
+      "Predlog Odloka o nadomestilu za uporabo stavbnega zemljišča na območju Občine Komen – prva obravnava",
+      "Predlog Odloka o zbiranju in obdelavi določenih vrst komunalnih odpadkov in odlaganju ostankov predelave ali odstranjevanja komunalnih odpadkov v Občini Komen – druga obravnava",
+      "Predlog Odloka o dodelitvi enkratne denarne pomoči ob rojstvu otroka v Občini Komen – prva obravnava",
+      "Predlog Sklepa o določitvi vrednosti točke za obračun občinskih taks za leto 2024",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2023111311240586/7-redna-seja-obcinskega-sveta-obcine-komen-22-11-2023-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_7._redne_seje.pdf/2023111311203950/?m=1699870839",
+        "name": "Sklic 7. redne seje.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Zapisnik_7._redne_seje_22.11.2023.pdf/2023122115440518/?m=1703169845",
+        "name": "Zapisnik 7. redne seje 22.11.2023.pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ]
+  },
+  {
+    "gov_id": "2023121113132006",
+    "name": "8. redna seja",
+    "kind": "regular",
+    "start": "2023-12-20T17:00",
+    "has_minutes_link": false,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregledi in realizacije sklepov ter potrditev zapisnikov:",
+      "Določitev in potrditev dnevnega reda",
+      "Predlog Sklepa o sprejemu Lokalnega energetskega koncepta Občine Komen",
+      "Predlog Odloka o proračunu Občine Komen za leto 2024 - druga obravnava",
+      "Letni program športa za leto 2024",
+      "Predlog Pravilnika o plačah in drugih prejemkih občinskih funkcionarjev, članov delovnih teles občinskega sveta, članov drugih občinskih organov ter o povračilih stroškov",
+      "Predlog Odloka o nadomestilu za uporabo stavbnega zemljišča na območju Občine Komen – druga obravnava",
+      "Predlog Sklepa o pristopu v članstvo Energetske zadruge Gmajna z.o.o.",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2023121113132006/8-redna-seja-obcinskega-sveta-obcine-komen-20-12-2023-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_8._redne_seje.pdf/2023121113094923/?m=1702296589",
+        "name": "Sklic 8. redne seje.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Predlog_razsiritve_dnevnega_reda_8._redna.pdf/2023121510002152/?m=1702630821",
+        "name": "Predlog razsiritve dnevnega reda 8. redna.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Osnutek_zapisnika_8._redna_20.12.2023.doc/2024031809191354/?m=1710749953",
+        "name": "Osnutek zapisnika 8. redna 20.12.2023.doc",
+        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+      },
+      {
+        "url": "https://www.komen.si/mma/ZAPISNIK_9._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_27.3.2024.pdf/2024090308574823/?m=1725346668",
+        "name": "Zapisnik 9. redne seje – potrditev zapisnika in popravek izida",
+        "note": "Poznejši uradni zapisnik; potrditev in popravek glasovanja"
+      }
+    ]
+  },
+  {
+    "gov_id": "2024031809184002",
+    "name": "9. redna seja",
+    "kind": "regular",
+    "start": "2024-03-27T17:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregledi in realizacije sklepov ter potrditev zapisnikov:",
+      "Potrditev zapisnika in pregled realizacije sklepov 8. redne seje z dne 20. 12. 2023",
+      "Določitev in potrditev dnevnega reda",
+      "Predlog Letnega programa izobraževanja odraslih v Občini Komen za leto 2024",
+      "Letno poročilo o izvedenih ukrepih iz akcijskega načrta lokalnega energetskega koncepta in njihovih učinkih za leto 2023 in plan aktivnosti za leto 2024 (seznanitev)",
+      "Predlog Sklepa o seznanitvi z Letnim poročilom o uresničevanju akcijskega načrta trajnostnih ukrepov 2023",
+      "Predlog Odloka o spremembi Odloka o turistični taksi v Občini Komen – skrajšani postopek",
+      "Predlog Odloka o spremembi Odloka o ustanovitvi javnega zavoda Zavod za gasilno in reševalno službo Sežana – skrajšani postopek",
+      "Predlog Sklepa o dopolnitvi Načrta ravnanja z nepremičnim premoženjem Občine Komen za leto 2024",
+      "Predlog Sklepa o ukinitvi statusa grajenega javnega dobra na parcelah št. 949/17 k.o. 2416 Štanjel, 6726/11, 6726/12, 6726/13 vse k.o. 2420 Štjak in 3551/23, 3551/27, 3551/28 vse k.o. 2412 Komen",
+      "Predlog Sklepa o soglasju k imenovanju direktorice ZD Sežana",
+      "Predlog Sklepa o imenovanju predstavnikov lokalne skupnosti v svet javnega vzgojno - izobraževalnega zavoda Vrtec Sežana",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2024031809184002/9-redna-seja-obcinskega-sveta-obcine-komen-27-3-2024-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_9._redne_seje.pdf/2024031809185613/?m=1710749936",
+        "name": "Sklic 9. redne seje.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/ZAPISNIK_9._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_27.3.2024.pdf/2024090308574823/?m=1725346668",
+        "name": "ZAPISNIK 9. REDNE SEJE OBCINSKEGA SVETA Z DNE 27.3.2024.pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ]
+  },
+  {
+    "gov_id": "2024041815183256",
+    "name": "1. izredna seja",
+    "kind": "irregular",
+    "start": "2024-04-24T18:00",
+    "has_minutes_link": false,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Določitev in potrditev dnevnega reda",
+      "Finančna in prostorska analiza alternativne rešitve ureditve nove športne dvorane s pomočjo postavitve balona",
+      "Predlog Sklepa o Priznanjih Občine Komen za leto 2024."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2024041815183256/1-izredna-seja-obcinskega-sveta-obcine-komen-24-4-2024-s-pricetkom-ob-18-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_1._izredne_seje_obcinskega_sveta_24.4__1_.pdf/2024041815391517/?m=1713447555",
+        "name": "Sklic 1. izredne seje obcinskega sveta 24.4 (1).pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Osnutek_zapisnika_1._izredna_24.4.2024.doc/2024060213440703/?m=1717328647",
+        "name": "Osnutek zapisnika 1. izredna 24.4.2024.doc",
+        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+      }
+    ]
+  },
+  {
+    "gov_id": "2024060213424082",
+    "name": "10. redna seja",
+    "kind": "regular",
+    "start": "2024-06-12T17:00",
+    "has_minutes_link": false,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregledi in realizacije sklepov ter potrditev zapisnikov:",
+      "Določitev in potrditev dnevnega reda",
+      "Letno poročilo koncesionarja o izvajanju gospodarske javne službe za pokopališko dejavnost v Občini Komen v letu 2023 – seznanitev",
+      "Predlog Sklepa o izdaji soglasja k številu in vrsti oddelkov ter sistemizaciji delovnih mest v javnem vzgojno-izobraževalnem zavodu Vrtec Sežana v šolskem letu 2024/2025",
+      "Predlog sklepa o sofinanciranju ločenega izvajanja pouka posameznih predmetov v kombiniranem oddelku 1. in 2. razreda ter 4. in 5. razreda v Podružnični šoli Štanjel v šolskem letu 2024/2025",
+      "Predlog sklepa o izdaji soglasja k razporeditvi dela presežka prihodkov nad odhodki javnega vzgojno-izobraževalnega zavoda Osnovna šola Antona Šibelja - Stjenka Komen",
+      "Predlog Sklepa v zvezi z ustanovitvijo Evropskega združenja za teritorialno sodelovanje Kras-Carso z omejeno odgovornostjo (EZTS Kras-Carso)",
+      "Predlog Sklepa o izdaji soglasja k razporeditvi presežka prihodkov nad odhodki javnega zavoda Zdravstveni dom Sežana",
+      "Zaključni račun proračuna Občine Komen za leto 2023",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2024060213424082/10-redna-seja-obcinskega-sveta-obcine-komen-12-6-2024-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_10._redne_seje_12.6.pdf/2024060213431293/?m=1717328592",
+        "name": "Sklic 10. redne seje 12.6.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Osnutek_zapisnika_10._redna_12.6.2024.doc/2024090214392860/?m=1725280768",
+        "name": "Osnutek zapisnika 10. redna 12.6.2024.doc",
+        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+      }
+    ]
+  },
+  {
+    "gov_id": "2024080911560071",
+    "name": "3. dopisna seja",
+    "kind": "correspondent",
+    "start": "2024-08-09T12:15",
+    "has_minutes_link": true,
+    "agenda": [
+      "Seznanitev s pričetkom priprave Občinske celostne prometne strategije Občine Komen."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2024080911560071/3-dopisna-seja-obcinskega-sveta-obcine-komen-od-9-8-2024-od-12-15-ure-do-14-8-2024-do-9-ure/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_3._dopisne_seje_9.8.2024-13.8.pdf/2024080911543498/?m=1723197274",
+        "name": "Sklic 3. dopisne seje 9.8.2024-13.8.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sprememba_sklica_3._dopisna_seje__9.8.2024-14.8.pdf/2024081211044258/?m=1723453482",
+        "name": "Sprememba sklica 3. dopisna seje (9.8.2024-14.8.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Zapisnik_3._dopisne_seje_obcinskega_sveta_14.8.2024.pdf/2024091311030798/?m=1726218187",
+        "name": "Zapisnik 3. dopisne seje obcinskega sveta 14.8.2024.pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ],
+    "end": "2024-08-14T09:00"
+  },
+  {
+    "gov_id": "2024090214383660",
+    "name": "11. redna seja",
+    "kind": "regular",
+    "start": "2024-09-11T17:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregled realizacije sklepov ter potrditev zapisnikov:",
+      "Določitev in potrditev dnevnega reda",
+      "Pričetek priprave Občinske celostne prometne strategije Občine Komen – seznanitev",
+      "Letno poročilo koncesionarja o izvajanju gospodarske javne službe 'Zbiranje in prevoz komunalnih odpadkov' v Občini Komen v letu 2023 – seznanitev",
+      "Predlog Sklepa o sprejetju novih cen storitev oskrbe s pitno vodo, odvajanje in čiščenje odpadnih vod in storitev povezanih z nepretočnimi in obstoječimi greznicami ter MKČN v Občini Komen",
+      "Poročilo o izvrševanju proračuna Občine Komen za obdobje od 1. 1. 2024 do 30. 6. 2024",
+      "Predlog Odloka o rebalansu proračuna Občine Komen za leto 2024",
+      "Predlog Sklepa o določitvi parkirnega reda in vzpostavitvi območja kratkotrajnega parkiranja v Komnu",
+      "Predlog Sklepa o spremembi sklepa o določitvi pomožnih površin za potrebe parkiranja",
+      "Predlog Sklepa o spremembi Sklepa o določitvi parkirnih površin, na katerih se uvede plačilo parkirnine",
+      "Predlog Sklepa o ugotovitvi prenehanja funkcije člana ter o imenovanju nadomestnega/e člana/ice Odbora za gospodarstvo, okolje in prostor ter gospodarske javne službe za preostanek mandata 2022 – 2026",
+      "Predlog Odloka o dopolnitvah Odloka o ustanovitvi javnega vzgojno-izobraževalnega zavoda Vrtec Sežana – skrajšani postopek",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2024090214383660/11-redna-seja-obcinskega-sveta-obcine-komen-11-9-2024-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_11._redne_seje_11.9.2024.pdf/2024090214504429/?m=1725281444",
+        "name": "Sklic 11. redne seje 11.9.2024.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Zapisnik__11._redna..pdf/2024120512495378/?m=1733399393",
+        "name": "Potrjen zapisnik 11. redne seje z dne 11.9.2024",
+        "note": "Objavljeni zapisnik"
+      }
+    ]
+  },
+  {
+    "gov_id": "2024092515174891",
+    "name": "4. dopisna seja",
+    "kind": "correspondent",
+    "start": "2024-09-26T08:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Predlog Pravilnika o ohranjanju in spodbujanju razvoja kmetijstva in podeželja v Občini Komen"
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2024092515174891/4-dopisna-seja-obcinskega-sveta-obcine-komen-od-26-9-2024-od-8-ure-do-27-9-2024-do-10-ure/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_4._dopisne_seje_obcinskega_sveta_26.9.2024.pdf/2024092515161539/?m=1727270175",
+        "name": "Sklic 4. dopisne seje obcinskega sveta 26.9.2024.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/ZApisnik_4._dopisne_seje_.pdf/2024120414040182/?m=1733317441",
+        "name": "ZApisnik 4. dopisne seje .pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ],
+    "end": "2024-09-27T10:00"
+  },
+  {
+    "gov_id": "2024100714275316",
+    "name": "5. dopisna seja",
+    "kind": "correspondent",
+    "start": "2024-10-08T08:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Predlog Odloka o dopolnitvi Odloka o kategorizaciji občinskih cest v Občini Komen – skrajšani postopek"
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2024100714275316/5-dopisna-seja-obcinskega-sveta-obcine-komen-od-8-10-2024-od-8-ure-do-9-10-2024-do-10-ure/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_5._dopisne_seje_obcinskega_sveta.pdf/2024100714285164/?m=1728304131",
+        "name": "Sklic 5. dopisne seje obcinskega sveta.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Zapisnik_5._dopisne_seje_.pdf/2024120414032299/?m=1733317402",
+        "name": "Zapisnik 5. dopisne seje .pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ],
+    "end": "2024-10-09T10:00"
+  },
+  {
+    "gov_id": "2024111811230631",
+    "name": "12. redna seja",
+    "kind": "regular",
+    "start": "2024-11-27T17:00",
+    "has_minutes_link": false,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregled realizacije sklepov ter potrditev zapisnikov:",
+      "Določitev in potrditev dnevnega reda",
+      "Predlog Strategije financiranja društev, ki delujejo v javnem interesu in celodnevno izvajajo programe na območju občin Divača, Hrpelje - Kozina, Komen in Sežana v obdobju od leta 2025 do 2029",
+      "Predlog Sklepa o ukinitvi statusa grajenega javnega dobra na parceli št. 950/49 k.o. 2416 Štanjel",
+      "Predlog Sklepa o določitvi vrednosti točke za obračun občinskih taks za leto 2025",
+      "Predlog Odloka o proračunu Občine Komen za leto 2025 - prva obravnava",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2024111811230631/12-redna-seja-obcinskega-sveta-obcine-komen-27-11-2024-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_12._redne_seje_27.11.2024.pdf/2024111811175976/?m=1731925079",
+        "name": "Sklic 12. redne seje 27.11.2024.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Predlog_raz__iritve_dnevnega_reda.pdf/2024112212434791/?m=1732275827",
+        "name": "Predlog razširitve dnevnega reda.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Osnutek_zapisnika_12._redna_27.11.2024.doc/2024120916004758/?m=1733756447",
+        "name": "Osnutek zapisnika 12. redna 27.11.2024.doc",
+        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+      }
+    ]
+  },
+  {
+    "gov_id": "2024120916022681",
+    "name": "13. redna seja",
+    "kind": "regular",
+    "start": "2024-12-18T17:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregled realizacije sklepov ter potrditev zapisnika 12. redne seje občinskega sveta z dne 27.11. 2024",
+      "Določitev in potrditev dnevnega reda",
+      "Predlog Odloka o spremembi Odloka o turistični taksi v Občini Komen – skrajšani postopek",
+      "Predlog Letnega programa športa Občine Komen za leto 2025",
+      "Predlog Pravilnika o spremembah in dopolnitvah Pravilnika o subvencijah mladim in mladim družinam za prvo reševanje stanovanjskega vprašanja v Občini Komen",
+      "Predlog Sklepa o sofinanciranju programa Hiše dobre volje Komen",
+      "Predlog Odloka o proračunu za leto 2025 – druga obravnava",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2024120916022681/13-redna-seja-obcinskega-sveta-obcine-komen-18-12-2024-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_13._redne_seje_obcinskega_sveta_18.12.2024.pdf/2024120917562366/?m=1733763383",
+        "name": "Sklic 13. redne seje obcinskega sveta 18.12.2024.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Potrjen_zapisnik__13._redna_seja.pdf/2025022615334389/?m=1740580423",
+        "name": "Potrjen zapisnik, 13. redna seja.pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ]
+  },
+  {
+    "gov_id": "2025021013080729",
+    "name": "14. redna seja",
+    "kind": "regular",
+    "start": "2025-02-19T17:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregled realizacije sklepov ter potrditev zapisnika 13. redne seje občinskega sveta z 18. 12. 2024",
+      "Določitev in potrditev dnevnega reda",
+      "Predlog Sklepa o potrditvi Elaborata o oblikovanju cen storitev javne službe ravnanja s komunalnimi odpadki v občinah Sežana, Hrpelje – Kozina, Komen, Divača",
+      "Predlog Sklepa o nakupu vozila PGD Komen oznake GCGP-1",
+      "Seznanitev z aktualnimi investicijami in projekti v Občini Komen",
+      "Predlog Sklepa o seznanitvi s pojasnilom Ministrstva za naravne vire in prostor – Geodetske uprave RS glede bonitete zemljišč",
+      "Predlog Sklepa o imenovanju predstavnikov lokalne skupnosti v svetu javnega zavoda Osnovna šola Antona Šibelja – Stjenka Komen",
+      "Predlog Sklepa o imenovanju skupnega predstavnika občin ustanoviteljic v svet javnega zavoda Kosovelova knjižnica Sežana",
+      "Predlog Sklepa o predlaganju kandidata za predstavnika delničarjev občin v Nadzorni svet Komunala Sežana d.d. za mandatno obdobje 2025 – 2029",
+      "Predlog Sklepa o predlaganju kandidatke za članico sveta območne izpostave JSKD Sežana",
+      "Predlog Sklepa o imenovanju vaškega odbora vaške skupnosti Komen",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2025021013080729/14-redna-seja-obcinskega-sveta-obcine-komen-19-2-2025-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_14._redne_seje_19.2.2025.pdf/2025021013125645/?m=1739189576",
+        "name": "Sklic 14. redne seje 19.2.2025.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Potrjen_zapisnik__14._redna.pdf/2025040107075077/?m=1743484070",
+        "name": "Potrjen zapisnik, 14. redna.pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ]
+  },
+  {
+    "gov_id": "2025031712491673",
+    "name": "15. redna seja",
+    "kind": "regular",
+    "start": "2025-03-26T17:00",
+    "has_minutes_link": false,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregled realizacije sklepov ter potrditev zapisnika 14. redne seje občinskega sveta z dne 19. 2. 2025",
+      "Določitev in potrditev dnevnega reda",
+      "Letno poročilo o izvedenih ukrepih iz akcijskega načrta lokalnega energetskega koncepta in njihovih učinkih za leto 2024 in plan aktivnosti za leto 2025 (seznanitev)",
+      "Predstavitev idejne zasnove in ocene investicije Športne dvorane v Komnu – primerjava variant",
+      "Predlog Letnega programa izobraževanja odraslih v Občini Komen za leto 2025",
+      "Predlog Odloka o razglasitvi Zadružnega doma v Komnu za kulturni spomenik lokalnega pomena – prva obravnava",
+      "Predlog Sklepa o določitvi javne infrastrukture na področju kulture",
+      "Predlog Sklepa o določitvi cene programov javnega vzgojno-izobraževalnega zavoda Vrtec Sežana od 1. 4. 2025",
+      "Predlog Sklepa o izdaji soglasja k razporeditvi dela presežka prihodkov nad odhodki javnega vzgojno-izobraževalnega zavoda Osnovna šola Antona Šibelja-Stjenka Komen",
+      "Predlog Sklepa o lokacijski preveritvi za določitev obsega stavbnega zemljišča pri posamični poselitvi v EUP KE-01/20 (ID-66: 4165)",
+      "Predlog Sklepa o dopolnitvi Načrta ravnanja z nepremičnim premoženjem Občine Komen za leto 2025",
+      "Zaključni račun proračuna Občine Komen za leto 2024",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2025031712491673/15-redna-seja-obcinskega-sveta-obcine-komen-26-3-2025-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_15._redne_seje_obcinskega_sveta_26.3.2025.pdf/2025031712515135/?m=1742212311",
+        "name": "Sklic 15. redne seje obcinskega sveta 26.3.2025.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Predlog_razsiritve_dnevnega_reda_15._redne_seje_26.3.2025.pdf/2025032510373533/?m=1742895455",
+        "name": "Predlog razsiritve dnevnega reda 15. redne seje 26.3.2025.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Osnutek_zapisnika_15._redna_26.3.2025.docx/2025051912022305/?m=1747648944",
+        "name": "Osnutek zapisnika 15. redna 26.3.2025.docx",
+        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+      }
+    ]
+  },
+  {
+    "gov_id": "2025040310493062",
+    "name": "2. izredna seja",
+    "kind": "irregular",
+    "start": "2025-04-09T17:00",
+    "has_minutes_link": false,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Določitev in potrditev dnevnega reda",
+      "Predlog Sklepa o seznanitvi s potekom priprave sprememb občinskega prostorskega načrta Občine Komen."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2025040310493062/2-izredna-seja-obcinskega-sveta-obcine-komen-9-4-2025-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_2._izredne_seje_9.4.2025.pdf/2025040313311592/?m=1743679875",
+        "name": "Sklic 2. izredne seje 9.4.2025.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Osnutek_zapisnika_2._izredna_9.4.2025.docx/2025051912024595/?m=1747648965",
+        "name": "Osnutek zapisnika 2. izredna 9.4.2025.docx",
+        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+      }
+    ]
+  },
+  {
+    "gov_id": "2025051912011347",
+    "name": "16. redna seja",
+    "kind": "regular",
+    "start": "2025-05-28T17:00",
+    "has_minutes_link": false,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregled realizacije sklepov ter potrditev zapisnikov:",
+      "Določitev in potrditev dnevnega reda",
+      "Predstavitev Akcijskega načrta ukrepov trajnostnega turizma 2025 – 2028 destinacije Kras in Brkini",
+      "Predlog Sklepa o izdaji soglasja k številu in vrsti oddelkov ter sistemizaciji delovnih mest v javnem vzgojno-izobraževalnem zavodu Vrtec Sežana v šolskem letu 2025/2026",
+      "Predlog Sklepa o potrditvi cene storitve obvezne gospodarske javne službe 24-urne dežurne pogrebne službe in Predlog Sklepa o višini grobnine za enojni grob",
+      "Letno poročilo koncesionarja o izvajanju gospodarske javne službe za pokopališko dejavnost v Občini Komen v letu 2024 – seznanitev",
+      "Letno poročilo koncesionarja o izvajanju gospodarske javne službe »Zbiranje in prevoz komunalnih odpadkov« v Občini Komen za leto 2024 – seznanitev",
+      "Predlog Sklepa o sklenitvi sporazuma o pobratenju med Občino Komen in Občino Dürnstein",
+      "Predlog Sklepa o izdaji soglasja k selitvi 6. razreda iz podružnice na centralno šolo",
+      "Predlog Sklepa o sofinanciranju ločenega izvajanja pouka posameznih predmetov v kombiniranem oddelku 2. in 3. razreda v Podružnični šoli Štanjel v šolskem letu 2025/2026",
+      "Predlog Sklepa o izdaji soglasja k razporeditvi presežka prihodkov nad odhodki javnega zavoda Kosovelova knjižnica Sežana",
+      "Predlog Sklepa o ukinitvi statusa grajenega javnega dobra na parcelah št. 26/2, 950/46 in 950/47 vse k.o. 2416 Štanjel",
+      "Predlog sklepa o dopolnitvi Načrta ravnanja z nepremičnim premoženjem Občine Komen za leto 2025",
+      "Predlog Sklepa o imenovanju občinske volilne komisije",
+      "Predlog Sklepa o podelitvi priznanj Občine Komen za leto 2025",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2025051912011347/16-redna-seja-obcinskega-sveta-obcine-komen-28-5-2025-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_16._redne_seje_28.5.2025.pdf/2025051912020945/?m=1747648929",
+        "name": "Sklic 16. redne seje 28.5.2025.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Predlog_razsiritve_dnevnega_reda_16._redne_seje_28.5.2025.pdf/2025052621134398/?m=1748286823",
+        "name": "Predlog razsiritve dnevnega reda 16. redne seje 28.5.2025.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Osnutek_zapisnika_16._redna_28.5.2025.docx/2025091517304869/?m=1757950248",
+        "name": "Osnutek zapisnika 16. redna 28.5.2025.docx",
+        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+      }
+    ]
+  },
+  {
+    "gov_id": "2025060509192152",
+    "name": "6. dopisna seja",
+    "kind": "correspondent",
+    "start": "2025-06-05T00:00",
+    "has_minutes_link": false,
+    "agenda": [
+      "Predlog Sklepa o sprejemu Občinske celostne prometne strategije Občine Komen"
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2025060509192152/6-dopisna-seja-obcinskega-sveta-obcine-komen-od-5-6-2025-do-11-6-2025/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_6._dopisne_seje__5.6.-11.6.2025_.pdf/2025060509191584/?m=1749107955",
+        "name": "Sklic 6. dopisne seje (5.6.-11.6.2025).pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Zapisnik_6._dopisne_seje.docx/2025091517313456/?m=1757950294",
+        "name": "Zapisnik 6. dopisne seje.docx",
+        "note": "Zapisnik iz gradiva poznejše seje (status potrditve ni naveden)"
+      }
+    ],
+    "end": "2025-06-11T23:59"
+  },
+  {
+    "gov_id": "2025091517301633",
+    "name": "17. redna seja",
+    "kind": "regular",
+    "start": "2025-09-24T17:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregled realizacije sklepov ter potrditev zapisnikov:",
+      "Določitev in potrditev dnevnega reda",
+      "Predlog Sklepa o sofinanciranju delovanja Hiše dobre volje Komen",
+      "Predlog Sklepa o potrditvi cenika občasne uporabe prostorov in storitev Grad Štanjel 2025/2026",
+      "Predlog Sklepa o tehnični posodobitvi Občinskega prostorskega načrta Občine Komen",
+      "Predlog Sklepa o izdaji soglasja k razporeditvi presežka prihodkov nad odhodki javnega zavoda Zdravstveni dom Sežana",
+      "Predlog Sklepa o lokacijski preveritvi za individualno odstopanje od prostorskih izvedbenih pogojev za del enote urejanja prostora KO-16 (CU)",
+      "Predlog Pravilnika o dodeljevanju proračunskih sredstev za spodbujanje zaposlovanja v Občini Komen",
+      "Predlog Odloka o spremembi odloka o koncesiji za izvajanje javne službe upravljanja s spomeniškimi območji in varstva nepremične dediščine v Občini Komen – skrajšani postopek",
+      "Predlog Pravilnika o spremembi Pravilnika o plačah in drugih prejemkih občinskih funkcionarjev, članov delovnih teles občinskega sveta, članov drugih občinskih organov ter o povračilih stroškov",
+      "Predlog Sklepa o imenovanju predstavnika Občine Komen v svet javnega zavoda Kraške lekarne Ilirska Bistrica",
+      "Predlog Sklepa o imenovanju predstavnika Občine Komen v skupščino Območne razvojne agencije Krasa in Brkinov d.o.o.",
+      "Predlog Sprememb Statuta Občine Komen – skrajšani postopek",
+      "Predlog Sprememb in dopolnitev Poslovnika občinskega sveta Občine Komen – skrajšani postopek",
+      "Poročilo o izvrševanju proračuna Občine Komen za obdobje od 1. 1. 2025 do 30. 6. 2025",
+      "Predlog Odloka o rebalansu proračuna Občine Komen za leto 2025",
+      "Končno poročilo o opravljenem izrednem nadzoru Nadzornega odbora nad postopek OPN",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2025091517301633/17-redna-seja-obcinskega-sveta-obcine-komen-24-9-2025-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_17._redne_seje_24.9.2025.pdf/2025091517493462/?m=1757951374",
+        "name": "Sklic 17. redne seje 24.9.2025.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/ZAPISNIK_17._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_24.9.2025.pdf/2025121813361624/?m=1766061376",
+        "name": "ZAPISNIK 17. REDNE SEJE OBCINSKEGA SVETA Z DNE 24.9.2025.pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ]
+  },
+  {
+    "gov_id": "2025102811520003",
+    "name": "7. dopisna seja",
+    "kind": "correspondent",
+    "start": "2025-10-28T00:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Predlog Sklepa o potrditvi cenika občasne uporabe prostorov in storitev Grad Štanjel 2025/2026"
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2025102811520003/7-dopisna-seja-obcinskega-sveta-obcine-komen-28-10-2025-29-10-2025/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_7._dopisne_seje_28.10.-29.10.2025.pdf/2025102811540474/?m=1761648844",
+        "name": "Sklic 7. dopisne seje 28.10.-29.10.2025.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Zapisnik_7._dopisne_seje.pdf/2025112107392316/?m=1763707163",
+        "name": "Zapisnik 7. dopisne seje.pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ],
+    "end": "2025-10-29T16:00",
+    "recorded_vote": {
+      "agenda_order": 1,
+      "title": "Potrditev cenika občasne uporabe prostorov in storitev Grad Štanjel 2025/2026",
+      "motion": "Občinski svet Občine Komen potrjuje Cenik občasne uporabe prostorov in storitev Grad Štanjel 2025/2026. Cenik prične veljati z dnem 1. 11. 2025.",
+      "for": 7,
+      "against": 0,
+      "passed": true,
+      "minutes": "Občinski svet Občine Komen potrjuje Cenik občasne uporabe prostorov in storitev Grad Štanjel 2025/2026. Cenik prične veljati z dnem 1. 11. 2025. Za sprejem sklepa je glasovalo 7 članov, proti ni glasoval nihče. Sklep je bil sprejet.",
+      "source": "https://www.komen.si/mma/Zapisnik_7._dopisne_seje.pdf/2025112107392316/?m=1763707163"
+    }
+  },
+  {
+    "gov_id": "2025111014443337",
+    "name": "18. redna seja",
+    "kind": "regular",
+    "start": "2025-11-19T17:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregled realizacije sklepov ter potrditev zapisnikov:",
+      "Določitev in potrditev dnevnega reda",
+      "Programa dela za leto 2026 - Izvajanje javne službe upravljanja pokopališč in 24-urne dežurne pogrebne službe Občine Komen",
+      "Navodila o urejanju pokopališča",
+      "Predlog Sklepa o imenovanju predstavnika Občine Komen v svet javnega zavoda ZD Sežana",
+      "Predlog Sklepa o imenovanju predstavnika Občine Komen v skupščino Območne razvojne agencije Krasa in Brkinov d.o.o.",
+      "Predlog Sklepa o imenovanju vaškega odbora VS Gabrovica-Coljava",
+      "Predlog Sklepa o ukinitvi statusa grajenega javnega dobra na parcelah št. 1687/34 in 1687/36 obe k.o. 2423 Gabrovica",
+      "Predlog Odloka o proračunu Občine Komen za leto 2026 - prvo branje",
+      "Napredek pri pripravi OPN",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2025111014443337/18-redna-seja-obcinskega-sveta-obcine-komen-19-11-2025-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_18._redne_seje_obcinskega_sveta.pdf/2025111014415535/?m=1762782115",
+        "name": "Sklic 18. redne seje obcinskega sveta.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/ZAPISNIK_18._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_19.11.2025.pdf/2025121813370408/?m=1766061424",
+        "name": "ZAPISNIK 18. REDNE SEJE OBCINSKEGA SVETA Z DNE 19.11.2025.pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ]
+  },
+  {
+    "gov_id": "2025120815142737",
+    "name": "19. redna seja",
+    "kind": "regular",
+    "start": "2025-12-17T17:00",
+    "has_minutes_link": false,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregled realizacije sklepov ter potrditev zapisnikov:",
+      "Določitev in potrditev dnevnega reda",
+      "Predlog sklepa o sprejetju novih cen storitev oskrbe s pitno vodo, odvajanje in čiščenje odpadnih vod in storitev povezanih z nepretočnimi in obstoječimi greznicami ter MKČN v Občini Komen",
+      "Predlog Sklepa o sofinanciranju Hiše dobre volje Komen",
+      "Predlog Strateškega načrta dostopnosti Občine Komen",
+      "Predlog Odloka o proračunu Občine Komen za leto 2026 - drugo branje",
+      "Predlog Letnega programa športa Občine Komen za leto 2026",
+      "Predlog sklepa o določitvi vrednosti točke za obračun občinskih taks za leto 2026",
+      "Napredek pri pripravi OPN",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2025120815142737/19-redna-seja-obcinskega-sveta-obcine-komen-17-12-2025-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_19._redne_seje_17.12.2025.pdf/2025120815235843/?m=1765203838",
+        "name": "Sklic 19. redne seje 17.12.2025.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Predlog_razsiritve_dnevnega_reda_19._redne_seje_17.12.2025.pdf/2025121610284050/?m=1765877320",
+        "name": "Predlog razsiritve dnevnega reda 19. redne seje 17.12.2025.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Osnutek_zapisnika_19._redna_seja_17.12.2025.docx/2026021613165540/?m=1771244215",
+        "name": "Osnutek zapisnika 19. redna seja 17.12.2025.docx",
+        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+      }
+    ]
+  },
+  {
+    "gov_id": "2026021613162437",
+    "name": "20. redna seja",
+    "kind": "regular",
+    "start": "2026-02-25T17:00",
+    "has_minutes_link": false,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregled realizacije sklepov ter potrditev zapisnikov:",
+      "Določitev in potrditev dnevnega reda",
+      "Podelitev Priznanja Častni občan Občine Komen Albertu Merlo, dr. med. (posthumno)",
+      "Predlog Odloka o ustanovitvi Javnega podjetja KRAŠKI VODOVOD SEŽANA d. o. o. - prva obravnava",
+      "Predstavitev delovanja in programov Centra za socialno delo Južna Primorska",
+      "Predlog Letnega programa izobraževanja odraslih v Občini Komen za leto 2026",
+      "Predlog Odloka o spremembi odloka o koncesiji za izvajanje javne službe upravljanja s spomeniškimi območji in varstva nepremične dediščine v Občini Komen – skrajšani postopek",
+      "Predlog Odloka o spremembah in dopolnitvah odloka o ustanovitvi Zdravstvenega doma Sežana – skrajšani postopek",
+      "Predlog Odloka o turističnem vodenju na območju občin Divača, Hrpelje - Kozina, Komen, Miren-Kostanjevica in Sežana – prva obravnava",
+      "Predlog Sklepa o soglasju k imenovanju direktorja poveljnika ZGRS",
+      "Predlog Odloka o občinskem podrobnem prostorskem načrtu Štanjel, za del urejanja prostora ŠT-13, Upe – 2 - prva obravnava",
+      "Napredek pri pripravi OPN",
+      "Predstavitev ključnih projektov v Občini Komen",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2026021613162437/20-redna-seja-obcinskega-sveta-obcine-komen-25-2-2026-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_20._redne_seje_obcinskega_sveta_25.2.2026.pdf/2026021613423582/?m=1771245755",
+        "name": "Sklic 20. redne seje obcinskega sveta 25.2.2026.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Predlog_razsiritve_dnevnega_reda_20._redne_seje.pdf/2026022414044702/?m=1771938287",
+        "name": "Predlog razsiritve dnevnega reda 20. redne seje.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Osnutek_zapisnika_20._redna_seja_25.2.2026-em.docx/2026032013332624/?m=1774010006",
+        "name": "Osnutek zapisnika 20. redna seja 25.2.2026-em.docx",
+        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+      }
+    ]
+  },
+  {
+    "gov_id": "2026030313243832",
+    "name": "3. izredna seja",
+    "kind": "irregular",
+    "start": "2026-03-12T16:30",
+    "has_minutes_link": true,
+    "agenda": [
+      "Predlog Sklepa o izdaji soglasja k imenovanju direktorja javnega zdravstvenega zavoda Zdravstveni dom Sežana za mandatno obdobje 2026 – 2030",
+      "Predlog Sklepa o odobritvi besedila predloga Konvencije o ustanovitvi Evropskega združenja za teritorialno sodelovanje Kras - Carso z omejeno odgovornostjo (EZTS Kras - Carso) in besedila predloga Statuta Evropskega združenja za teritorialno sodelovanje Kras - Carso z omejeno odgovornostjo (EZTS Kras - Carso) ter o pristopu občine v članstvo EZTS Kras – Carso."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2026030313243832/3-izredna-seja-obcinskega-sveta-obcine-komen-12-3-2026-s-pricetkom-ob-16-30-uri-v-veliki-sejni-dvorani-obcine-sezana/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_3._izredne_seje_obcinskega_sveta_12.3.2026.pdf/2026030313382637/?m=1772541506",
+        "name": "Sklic 3. izredne seje obcinskega sveta 12.3.2026.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Zapisnik_3._izredne_-_skupne_seje_OS_-12._3._2026.pdf/2026031814502765/?m=1773841827",
+        "name": "Zapisnik 3. izredne - skupne seje OS -12. 3. 2026.pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ]
+  },
+  {
+    "gov_id": "2026032013320960",
+    "name": "21. redna seja",
+    "kind": "regular",
+    "start": "2026-04-01T17:00",
+    "has_minutes_link": false,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregled realizacije sklepov ter potrditev zapisnikov:",
+      "Določitev in potrditev dnevnega reda",
+      "Predlog Sklepa o določitvi cene programov javnega vzgojno-izobraževalnega zavoda Vrtec Sežana od 1. 4. 2026",
+      "Zaključni račun proračuna Občine Komen za leto 2025",
+      "Letno poročilo o izvedenih ukrepih iz akcijskega načrta lokalnega energetskega koncepta in njihovih učinkih za leto 2025 in plan aktivnosti za leto 2026 (seznanitev)",
+      "Predlog Sklepa o dopolnitvi Načrta ravnanja z nepremičnim premoženjem Občine Komen za leto 2026",
+      "Predlog Sklepa o razporeditvi presežka prihodkov nad odhodki javnega zavoda Zavod za gasilno in reševalno službo Sežana",
+      "Predlog Sklepa o potrditvi Elaborata o oblikovanju cen storitev javne službe ravnanja s komunalnimi odpadki v občinah Sežana, Hrpelje – Kozina, Komen, Divača",
+      "Napredek pri pripravi OPN",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2026032013320960/21-redna-seja-obcinskega-sveta-obcine-komen-1-4-2026-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_21._redne_seje.pdf/2026032013331578/?m=1774009995",
+        "name": "Sklic 21. redne seje.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Osnutek_zapisnika_21._redna_seja_1._4._2026.docx/2026051112143739/?m=1778494477",
+        "name": "Osnutek zapisnika 21. redna seja 1. 4. 2026.docx",
+        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+      }
+    ]
+  },
+  {
+    "gov_id": "2026051112190650",
+    "name": "22. redna seja",
+    "kind": "regular",
+    "start": "2026-05-20T17:00",
+    "has_minutes_link": false,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregled realizacije sklepov ter potrditev zapisnika:",
+      "Določitev in potrditev dnevnega reda",
+      "Predlog Sklepa o oceni izvajanja Občinskega programa varnosti Občine Komen v letu 2025",
+      "Predlog Sklepa o delni povrnitvi stroškov volilne kampanje za lokalne volitve leta 2026 v Občini Komen",
+      "Predlog Sklepa o sofinanciranju ločenega izvajanja pouka posameznih predmetov v kombiniranem oddelku 1. in 2. razreda ter 3. in 4. razreda na Podružnični šoli Štanjel v šolskem letu 2026/2027",
+      "Predlog Sklepa o izdaji soglasja k razporeditvi dela presežka prihodkov nad odhodki javnega vzgojno-izobraževalnega zavoda Osnovna šola Antona Šibelja - Stjenka Komen",
+      "Predlog Sklepa o izdaji soglasja k razporeditvi presežka prihodkov nad odhodki javnega zavoda Zdravstveni dom Sežana",
+      "Predlog Sklepa o neobvezujočem mnenju o kandidatkah za ravnateljico Vrtca Sežana",
+      "Predlog Proračuna Občine Komen za leto 2027 - prva obravnava",
+      "Predlog Dopolnitev poslovnika občinskega sveta Občine Komen - skrajšani postopek",
+      "Predlog Sklepa o Priznanjih Občine Komen za leto 2026",
+      "Napredek pri pripravi OPN",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2026051112190650/22-redna-seja-obcinskega-sveta-obcine-komen-20-5-2026-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_22._redne_seje_20._5._2026.pdf/2026051112142499/?m=1778494464",
+        "name": "Sklic 22. redne seje 20. 5. 2026.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Predlog_raz__iritve_dnevnega_reda_22._redne_seje_18.5.2026.pdf/2026051313283088/?m=1778671710",
+        "name": "Predlog razširitve dnevnega reda 22. redne seje 18.5.2026.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Osnutek_zapisnika_22._redna_seja_20.5...docx/2026061109242730/?m=1781162667",
+        "name": "Osnutek zapisnika 22. redna seja 20.5...docx",
+        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+      }
+    ]
+  },
+  {
+    "gov_id": "2026061109220836",
+    "name": "23. redna seja",
+    "kind": "regular",
+    "start": "2026-06-22T17:00",
+    "has_minutes_link": true,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregled realizacije sklepov ter potrditev zapisnika 22. redne seje občinskega sveta z dne 20. 5. 2026",
+      "Določitev in potrditev dnevnega reda",
+      "Predlog Sklepa o razporeditvi presežka prihodkov nad odhodki javnega zavoda Zavod za gasilno in reševalno službo Sežana",
+      "Letno poročilo koncesionarja o izvajanju gospodarske javne službe za pokopališko dejavnost v Občini Komen v letu 2025 – seznanitev",
+      "Letno poročilo koncesionarja o izvajanju gospodarske javne službe »Zbiranje in prevoz komunalnih odpadkov« v Občini Komen za leto 2025 – seznanitev",
+      "Seznanitev z Letnim poročilom javnega zavoda Zdravstveni dom Sežana za leto 2025",
+      "Predlog Sklepa o potrditvi Mladinske strategije Občine Komen za obdobje 2026-2031",
+      "Predlog Sklepa o izdaji soglasja k številu in vrsti oddelkov ter sistemizaciji delovnih mest v javnem vzgojno-izobraževalnem zavodu Vrtec Sežana v šolskem letu 2026/2027",
+      "Predlog Odloka o ustanovitvi javnega vzgojno-izobraževalnega zavoda Vrtec Sežana – prva obravnava",
+      "Predlog Sklepa o seznanitvi s potekom, namenom in cilji priprave regionalne celostne prometne strategije Obalno-kraške regije",
+      "Predlog Odloka o zbiranju in obdelavi določenih vrst komunalnih odpadkov in odlaganju ostankov predelave ali odstranjevanja komunalnih odpadkov v Občini Komen – druga obravnava",
+      "Predlog Odloka o turističnem vodenju na območju občin Divača, Hrpelje - Kozina, Komen, Miren - Kostanjevica in Sežana – druga obravnava",
+      "Predlog Odloka o ustanovitvi Javnega podjetja Kraški Vodovod Sežana d. o. o. - druga obravnava",
+      "Predlog Proračuna Občine Komen za leto 2027 - druga obravnava",
+      "Napredek pri pripravi OPN",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2026061109220836/23-redna-seja-obcinskega-sveta-obcine-komen-22-6-2026-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_23._seje_ob__inskega_sveta_22.6.2026.pdf/2026061109301667/?m=1781163016",
+        "name": "Sklic 23. seje občinskega sveta 22.6.2026.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Predlog_raz__iritve_dnevnega_reda_23._redne_seje_22.6.2026.pdf/2026061819063983/?m=1781802399",
+        "name": "Predlog razširitve dnevnega reda 23. redne seje 22.6.2026.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/ZAPISNIK_23.REDNE_SEJE_Z_DNE_22.6.2026.pdf/2026080311594157/?m=1785751181",
+        "name": "ZAPISNIK 23.REDNE SEJE Z DNE 22.6.2026.pdf",
+        "note": "Objavljeni zapisnik"
+      }
+    ]
+  },
+  {
+    "gov_id": "2026072013543859",
+    "name": "24. redna seja",
+    "kind": "regular",
+    "start": "2026-07-29T17:00",
+    "has_minutes_link": false,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregled realizacije sklepov ter potrditev zapisnika 23. redne seje občinskega sveta z dne 22. 6. 2026",
+      "Določitev in potrditev dnevnega reda",
+      "Predlog Pravilnika o spremembah in dopolnitvah Pravilnika o dodeljevanju proračunskih sredstev za spodbujanje zaposlovanja v Občini Komen",
+      "Predstavitev dosedanjih postopkov priprave strokovnih podlag in drugih aktov, vezanih na spremembo občinskega prostorskega akta",
+      "Predstavitev pobud občanov in stališč pripravljavca Locus nanje",
+      "Predstavitev naslednjih korakov in časovnice",
+      "Napredek pri pripravi OPN",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2026072013543859/24-redna-seja-obcinskega-sveta-obcine-komen-29-7-2026-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_24._redne_seje.pdf/2026072013584024/?m=1784548720",
+        "name": "Sklic 24. redne seje.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      },
+      {
+        "url": "https://www.komen.si/mma/Osnutek_zapisnika__redna_seja_29.7.2026.docx/2026091813251852/?m=1789730718",
+        "name": "Osnutek zapisnika, redna seja 29.7.2026.docx",
+        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+      }
+    ]
+  },
+  {
+    "gov_id": "2026091813274865",
+    "name": "25. redna seja",
+    "kind": "regular",
+    "start": "2026-09-29T17:00",
+    "has_minutes_link": false,
+    "agenda": [
+      "Otvoritev seje in ugotovitev sklepčnosti",
+      "Pregled realizacije sklepov ter potrditev zapisnika 24. redne seje občinskega sveta z dne 29. 7. 2026",
+      "Določitev in potrditev dnevnega reda",
+      "Predlog Odloka o razglasitvi Zadružnega doma v Komnu za kulturni spomenik lokalnega pomena – druga obravnava",
+      "Predlog Odloka o spremembah in dopolnitvah Odloka o kategorizaciji občinskih cest v Občini Komen -skrajšani postopek",
+      "Predlog sklepa o ukinitvi statusa grajenega javnega dobra na parceli št. 949/13 k.o. 2416 Štanjel",
+      "Predlog Sklepa o imenovanju namestnika člana občinske volilne komisije Občine Komen",
+      "Poročilo o izvrševanju proračuna Občine Komen za obdobje od 1. 1. 2026 do 30. 6. 2026",
+      "Napredek pri pripravi OPN",
+      "Vprašanja, pobude, odgovori."
+    ],
+    "sources": [
+      {
+        "url": "https://www.komen.si/novice/seje-obcinskega-sveta/2026091813274865/25-redna-seja-obcinskega-sveta-obcine-komen-29-9-2026-s-pricetkom-ob-17-uri/",
+        "name": "Uradna objava seje",
+        "note": "Sklic, dnevni red in gradivo"
+      },
+      {
+        "url": "https://www.komen.si/mma/Sklic_25._redne_seje_29.9.2026.pdf/2026091813255737/?m=1789730757",
+        "name": "Sklic 25. redne seje 29.9.2026.pdf",
+        "note": "Sklic oziroma sprememba dnevnega reda"
+      }
+    ]
+  }
+]
