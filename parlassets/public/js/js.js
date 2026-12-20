@@ -29,7 +29,15 @@ $(function () {
 
   // mandate selector
   $("select.mandate-select").on("change", function () {
-    window.location.href = $(this).val();
+    const url = new URL(window.location.href);
+    const mandateUrl = new URL(this.value, url.origin);
+    const mandate = mandateUrl.searchParams.get("mandat");
+    if (mandate === null) {
+      url.searchParams.delete("mandat");
+    } else {
+      url.searchParams.set("mandat", mandate);
+    }
+    window.location.href = url.href;
   });
 
   // search info modal
