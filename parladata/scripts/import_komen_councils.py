@@ -12,10 +12,14 @@ from zoneinfo import ZoneInfo
 
 from django.db import transaction
 
-from parladata.models import Organization
+from parladata.models import Link, Organization
 from parladata.models.common import Mandate
 from parladata.models.memberships import OrganizationMembership, PersonMembership
-from parladata.models.versionable_properties import OrganizationName, PersonName
+from parladata.models.versionable_properties import (
+    OrganizationEmail,
+    OrganizationName,
+    PersonName,
+)
 
 ZONE = ZoneInfo("Europe/Ljubljana")
 
@@ -51,6 +55,24 @@ def named_record(name_model, name, **defaults):
     return owner
 
 
+def seed_municipality_information(municipality):
+    if not OrganizationEmail.objects.filter(
+        owner=municipality, valid_to__isnull=True
+    ).exists():
+        OrganizationEmail.objects.create(owner=municipality, value="obcina@komen.si")
+
+    for tag, name, url in (
+        ("website", "Uradno spletno mesto Občine Komen", "https://www.komen.si/"),
+        ("budget", "Proračun Občine Komen", "https://www.komen.si/obcina/proracun/"),
+    ):
+        if Link.objects.filter(organization=municipality, tags__name=tag).exists():
+            continue
+        link, _ = Link.objects.get_or_create(
+            organization=municipality, url=url, defaults={"name": name}
+        )
+        link.tags.add(tag)
+
+
 @transaction.atomic
 def import_councils(terms):
     council = Organization.objects.get(
@@ -59,6 +81,8 @@ def import_councils(terms):
     municipality = council.parent
     if not municipality or municipality.classification != "root":
         raise ValueError("Občinski svet Občine Komen needs a root parent")
+
+    seed_municipality_information(municipality)
 
     dropdown = []
     for term in terms:

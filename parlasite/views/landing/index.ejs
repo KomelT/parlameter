@@ -2,37 +2,26 @@
 
 <%# await include('../_partials/infopush-cta.ejs') %>
 
-<%
-  var showInfoCard = false; // TODO: get from config
-  var showSeats = false; // TODO: get from config
-%>
-
 <div class="row about-wrapper">
-  <div class="<%- showInfoCard || showSeats ? 'col-md-6' : 'col-md-10 col-md-offset-1' %>" id="about">
-    <div class="lead-text-container <%- showInfoCard ? '' : 'text-center' %>">
-      <a href="<%- sm.landing.about %>" target="_blank">
+  <div class="col-md-6" id="about">
+    <div class="lead-text-container">
+      <a href="<%- sm.landing.about %>" target="_blank" rel="noopener noreferrer">
         <span class="lead-text">
         <%- i18n('landing.lead') %>
         </span>
       </a>
     </div>
     <% if (i18n.exists('landing.description')) { %>
-    <div class="text-container <%- showInfoCard ? '' : 'text-center' %>">
+    <div class="text-container">
       <span class="text">
       <%- i18n('landing.description') %>
       </span>
     </div>
     <% } %>
   </div>
-  <% if (showInfoCard) { %>
   <div class="col-md-6">
-    <%- fetchCard('/misc/basic-information/', mandateId); %>
+    <%- fetchCard('/misc/basic-information/', mandateId) %>
   </div>
-  <% } else if (showSeats) { %>
-  <div class="col-md-6">
-    <%- fetchCard('/misc/seats/', rootOrgId); %>
-  </div>
-  <% } %>
 </div>
 
 <div class="divider"><hr/></div>

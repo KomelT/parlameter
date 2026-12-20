@@ -4,7 +4,11 @@
       <slot name="generator" />
     </template>
     <div :class="['card-container', transitionClass]">
-      <card-header :config="headerConfig" :current-back="currentBack" />
+      <card-header :config="headerConfig" :current-back="currentBack">
+        <template #action>
+          <slot name="header-action" />
+        </template>
+      </card-header>
 
       <div
         :class="[

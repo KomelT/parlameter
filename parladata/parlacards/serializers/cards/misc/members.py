@@ -1,6 +1,7 @@
 from importlib import import_module
 
-from django.db.models import OuterRef, Q, Subquery
+from django.db.models import Count, F, OuterRef, Q, Subquery
+from django.db.models.functions import Coalesce
 from rest_framework import serializers
 
 from parlacards.pagination import create_paginator
@@ -18,6 +19,7 @@ from parladata.models.organization import Organization
 from parladata.models.versionable_properties import (
     OrganizationName,
     PersonName,
+    PersonNumberOfMandates,
     PersonPreferredPronoun,
 )
 
@@ -52,7 +54,11 @@ class PersonAnalysesSerializer(CommonPersonSerializer):
             ):
                 timestamp = max([timestamp, analysis_object.timestamp])
 
-        return f"PersonAnalysesSerializer_{person.id}_{playing_field.id}_{current_analysis}_{timestamp.isoformat()}"
+        key = f"PersonAnalysesSerializer_{person.id}_{playing_field.id}_{current_analysis}_{timestamp.isoformat()}"
+        if playing_field.classification == "house":
+            date = self.context["request_date"].isoformat()
+            return f"{key}_house_demographics_v4_{date}"
+        return key
 
     def _get_person_value(self, person, property_model_name):
         scores_module = import_module("parlacards.models")
@@ -102,8 +108,10 @@ class PersonAnalysesSerializer(CommonPersonSerializer):
         return districts_serializer.data
 
     def get_results(self, person):
+        playing_field = self.context["playing_field"]
+        is_house = playing_field.classification == "house"
         results_obj = {
-            "mandates": person.number_of_mandates,
+            "mandates": person.house_mandates if is_house else person.number_of_mandates,
             "birth_date": (
                 person.date_of_birth.isoformat() if person.date_of_birth else None
             ),
@@ -212,6 +220,30 @@ class MiscMembersCardSerializer(CardSerializer):
 
         return score_maximum_values
 
+    @staticmethod
+    def _annotate_house_demographics(people, house, timestamp):
+        def active_value(model, field="value"):
+            return Subquery(
+                model.objects.valid_at(timestamp)
+                .filter(owner_id=OuterRef("pk"))
+                .order_by("-valid_from", "-id")
+                .values(field)[:1]
+            )
+
+        recorded_mandates = Subquery(
+            PersonMembership.valid_before(timestamp)
+            .filter(member_id=OuterRef("pk"), organization=house, role="voter")
+            .order_by()
+            .values("member_id")
+            .annotate(total=Count("mandate_id", distinct=True))
+            .values("total")
+        )
+        return people.annotate(
+            house_mandates=Coalesce(
+                recorded_mandates, active_value(PersonNumberOfMandates)
+            ),
+        )
+
     def _filtered_and_ordered_people(self, playing_field, timestamp):
         group_ids = list(
             filter(
@@ -234,6 +266,10 @@ class MiscMembersCardSerializer(CardSerializer):
         preferred_pronoun = self.context.get("GET", {}).get("preferred_pronoun", None)
 
         people = playing_field.query_voters(timestamp)
+
+        is_house = playing_field.classification == "house"
+        if is_house:
+            people = self._annotate_house_demographics(people, playing_field, timestamp)
 
         # filter by preferred pronouns
         if preferred_pronoun is not None:
@@ -296,6 +332,15 @@ class MiscMembersCardSerializer(CardSerializer):
         if order_by.startswith("-"):
             order_by = order_by[1:]
             order_reverse = True
+
+        if is_house and order_by == "mandates":
+            count = F("house_mandates")
+            order = (
+                count.desc(nulls_last=True)
+                if order_reverse
+                else count.asc(nulls_last=True)
+            )
+            return people.order_by(order, "id")
 
         # order by active membership organization name
         if order_by == "group":

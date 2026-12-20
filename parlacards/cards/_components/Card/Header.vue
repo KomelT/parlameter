@@ -39,7 +39,10 @@
       <h1 v-else-if="currentBack === 'share'" v-t="'share.title'"></h1>
       <h1 v-else-if="currentBack === 'previous'" v-t="'previous.title'"></h1>
       <h1 v-else-if="currentBack === 'export'" v-t="'export.title'"></h1>
-      <h1 v-else>{{ config.title }}</h1>
+      <template v-else>
+        <h1>{{ config.title }}</h1>
+        <slot name="action" />
+      </template>
     </template>
   </div>
 </template>

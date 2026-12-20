@@ -1,5 +1,16 @@
 <template>
   <card-wrapper :header-config="headerConfig" max-height>
+    <template #header-action>
+      <a
+        v-if="officialNotice"
+        :href="officialNotice.url"
+        class="official-notice"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        {{ $t('card.official-notice') }}
+      </a>
+    </template>
     <div class="agenda-items">
       <div class="agenda-item-headers">
         <div>{{ $t('agenda-items') }}</div>
@@ -11,7 +22,7 @@
         :key="agendaItem.id"
         class="agenda-item"
       >
-        <div class="name">{{ agendaItem.name }}</div>
+        <div class="name">{{ agendaItemTitle(agendaItem) }}</div>
         <div class="material">
           <div v-for="link in agendaItem.documents" :key="link.id" class="link">
             <a :href="link.url" class="funblue-light-hover" target="_blank">
@@ -21,7 +32,7 @@
         </div>
       </div>
     </div>
-    <div class="agenda-links">
+    <div v-if="documents.length" class="agenda-links">
       <div v-for="link in documents" :key="link.id" class="link">
         <a
           :href="link.url"
@@ -62,12 +73,17 @@ export default {
     return {
       session: cardData?.data?.session || {},
       agendaItems: cardData?.data?.results?.agenda_items || [],
-      documents: isKomen
-        ? officialNotice
-          ? [{ ...officialNotice, name: this.$t('card.official-notice') }]
-          : []
-        : sessionDocuments,
+      officialNotice,
+      documents: isKomen ? [] : sessionDocuments,
     };
+  },
+  methods: {
+    agendaItemTitle({ name, order }) {
+      if (this.$i18n.locale !== 'sl-obcina-komen' || !(order > 0)) {
+        return name;
+      }
+      return /^\d+\.\s/.test(name?.trimStart()) ? name : `${order}. ${name}`;
+    },
   },
 };
 </script>
@@ -127,6 +143,21 @@ export default {
         }
       }
     }
+  }
+}
+
+.official-notice {
+  margin-inline: auto 20px;
+  padding: 8px 12px;
+  background-color: colors.$tab-passive;
+  color: colors.$white;
+  text-align: center;
+
+  &:hover,
+  &:focus-visible {
+    background-color: colors.$tab-hover;
+    color: colors.$white;
+    text-decoration: none;
   }
 }
 

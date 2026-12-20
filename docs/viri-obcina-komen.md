@@ -32,6 +32,9 @@ zanesljivejši vir od sklica.
   Za vsako uvoženo sejo shrani URL objave in preveri datum v besedilu ali
   zapisniku. Če objava govori o predvideni ali odpovedani seji, je ne obravnavaj
   kot izvedeno brez dodatne potrditve.
+- Številko točke dnevnega reda hrani v polju `order`, ločeno od naslova.
+  Kartica za Komen jo prikaže pred naslovom (npr. »1. Ugotovitev števila
+  navzočih novoizvoljenih članov«). Če je številka že v naslovu, je ne podvoji.
 - Za mandate pred letom 2022 še nismo uvozili sej; za zdaj je uvožena samo
   sestava sveta.
 
@@ -376,3 +379,12 @@ skupnih izidov in 20 evidenc udeležbe**. Delni izidi, potrjeni popravki in
 nesklepčnost so zapisani v povzetkih in niso dodatna strukturirana glasovanja.
 V uvoženih virih ni bilo poimenskih izidov. Za druge seje ostanejo sklici,
 gradivo in stanje zapisnika v tabeli; iz osnutkov nismo privzeli končnih izidov.
+
+### Osnovne informacije na prvi strani
+
+Kartica uporablja podatke krovne organizacije Občina Komen: župana iz
+Parladata (preverljiv na [občinski strani župana](https://www.komen.si/organi-obcine/zupan/)),
+[uradno spletno mesto](https://www.komen.si/), splošni kontakt `obcina@komen.si`
+([občinske vloge in obrazci](https://www.komen.si/za-obcane/vloge-in-obrazci/))
+in [stran s proračuni](https://www.komen.si/obcina/proracun/). Uvoznik sestave sveta
+doda kontakt in povezavi samo, če še niso nastavljeni.
