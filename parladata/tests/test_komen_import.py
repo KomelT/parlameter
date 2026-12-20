@@ -172,6 +172,8 @@ class KomenImportTest(TestCase):
             "Ivo Kobal", "David Zega", "Bojan Žlebnik",
         ]
         expected = {
+            "2023051114250550": (9, 1, 3, {"Stojan Kosmina": "partial"}),
+            "2024031809184002": (12, 0, 1, {"Ivo Kobal": "absent"}),
             "2023092213022608": (10, 1, 2, {"Alenka Tavčar": "partial"}),
             "2023121113132006": (11, 1, 1, {"Alenka Tavčar": "absent", "Urban Grmek Masič": "partial"}),
             "2024041815183256": (12, 1, 0, {"Marko Bandelli": "partial"}),
@@ -182,6 +184,7 @@ class KomenImportTest(TestCase):
             "2026021613162437": (11, 1, 1, {"Bojan Žlebnik": "present", "Goran Živec": "absent", "Ivo Kobal": "partial"}),
         }
         reasons = {
+            "2023051114250550": ("Stojan Kosmina", "V zapisniku je navedeno: »Kosmina Stojan ob 8.45 uri zapusti sejo.«"),
             "2023092213022608": ("Alenka Tavčar", "Ob 19.00 je zapustila sejo."),
             "2023121113132006": ("Urban Grmek Masič", "Tik pred obravnavo 2. točke se je pridružil seji."),
             "2024041815183256": ("Marko Bandelli", "Ob 18.10 se je pri 3. točki pridružil seji."),
@@ -200,6 +203,11 @@ class KomenImportTest(TestCase):
                 self.assertEqual(list(statuses.values()).count("unknown"), 0)
                 for name, status in key_statuses.items():
                     self.assertEqual(statuses[name], status)
+                if gov_id == "2024031809184002":
+                    self.assertEqual(record["opening_count"], 12)
+                    self.assertEqual(record["absent"], ["Ivo Kobal"])
+                if gov_id == "2023051114250550":
+                    self.assertEqual(record["left_early"], ["Stojan Kosmina"])
                 if gov_id in reasons:
                     name, reason = reasons[gov_id]
                     self.assertEqual(record["partial_reasons"][name], reason)

@@ -179,7 +179,24 @@
   "2024031809184002": {
     "source": "https://www.komen.si/mma/ZAPISNIK_9._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_27.3.2024.pdf/2024090308574823/?m=1725346668",
     "opening_count": 12,
-    "note": "Imenska seznama prisotnih in odsotnih si nasprotujeta, zato je prikazano samo potrjeno število ob odprtju."
+    "opening_present": [
+      "Alenka Tavčar",
+      "Marko Bandelli",
+      "Damjan Grmek",
+      "Adrijana Konjedič",
+      "Urban Grmek Masič",
+      "Stojan Kosmina",
+      "Dunja Peric",
+      "Jožef Strnad",
+      "Goran Živec",
+      "Metka Zver",
+      "David Zega",
+      "Bojan Žlebnik"
+    ],
+    "absent": [
+      "Ivo Kobal"
+    ],
+    "note": "Tiskani seznam PRISOTNI pomotoma vsebuje tudi Iva Kobala, vendar ga seznam ODSOTNI izrecno navaja kot odsotnega, opening count pa je 12."
   },
   "2024080911560071": {
     "source": "https://www.komen.si/mma/Zapisnik_3._dopisne_seje_obcinskega_sveta_14.8.2024.pdf/2024091311030798/?m=1726218187",
@@ -257,7 +274,17 @@
       "Ivo Kobal",
       "David Zega",
       "Metka Zver"
-    ]
+    ],
+    "left_early": [
+      "Stojan Kosmina"
+    ],
+    "partial_reasons": {
+      "Stojan Kosmina": "V zapisniku je navedeno: »Kosmina Stojan ob 8.45 uri zapusti sejo.«"
+    },
+    "changes": [
+      "Kosmina Stojan ob 8.45 uri zapusti sejo."
+    ],
+    "note": "Navedeni čas 8.45 je v uradnem zapisniku očitno časovno nekonsistenten z večerno sejo, vendar ga brez drugega vira ni dopustno popravljati."
   },
   "2023022217001161": {
     "source": "https://www.komen.si/mma/Zapisnik_3._redne_seje_OS.pdf/2023070608210360/?m=1688624463",
