@@ -39,7 +39,7 @@
   position: relative;
 }
 
-.tool-content:hover {
+.tool-content:not(.tool-content--disabled):hover {
   background-color: colors.$tools-background-hover;
   transition: all linear 0.3s;
 }
@@ -58,6 +58,16 @@
   max-width: 238px;
   margin: 0 auto;
   padding-bottom: 17px;
+}
+
+.tool-content--disabled .circle {
+  filter: grayscale(1);
+  opacity: 0.6;
+}
+
+.tool-disabled-reason {
+  font-weight: 500;
+  padding-bottom: 0;
 }
 
 .tool-arrow {

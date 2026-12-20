@@ -187,7 +187,11 @@
     },
     "wordGroups": {
       "title": "Skupine besed",
-      "text": "Razišči, kdo največ govori o določenih tematikah oziroma kdo največkrat izgovori določene skupine besed.<br><br>"
+      "text": "Razišči, kdo največ govori o določenih tematikah oziroma kdo največkrat izgovori določene skupine besed."
+    },
+    "unavailable": {
+      "noRollCallVotes": "Orodje ni na voljo, ker Občina Komen ne beleži poimenskega glasovanja.",
+      "noVerbatimTranscript": "Orodje ni na voljo, ker Občina Komen ne beleži dobesednega transkripta sej."
     }
   },
   "general": {
