@@ -2,7 +2,30 @@
   "2026061109220836": {
     "source": "https://www.komen.si/mma/ZAPISNIK_23.REDNE_SEJE_Z_DNE_22.6.2026.pdf/2026080311594157/?m=1785751181",
     "opening_count": 12,
-    "note": "Imenska seznama prisotnih in odsotnih si nasprotujeta, zato je prikazano samo potrjeno število ob odprtju.",
+    "opening_present": [
+      "Alenka Tavčar",
+      "Marko Bandelli",
+      "Damjan Grmek",
+      "Adrijana Konjedič",
+      "Urban Grmek Masič",
+      "Stojan Kosmina",
+      "Jožef Strnad",
+      "Goran Živec",
+      "David Zega",
+      "Dunja Peric",
+      "Bojan Žlebnik",
+      "Metka Zver"
+    ],
+    "absent": [
+      "Ivo Kobal"
+    ],
+    "note": "Zapisnikovo tiskano PRISOTNI vsebuje vseh 13 članov in tudi Iva Kobala, čeprav ga seznam ODSOTNI izrecno navaja kot odsotnega. Protislovje je razrešeno v korist izrecnega seznama ODSOTNI in večkrat navedenega števila 12 ob odprtju: Ivo Kobal je odsoten, ostalih 12 članov je navedenih kot prisotnih.",
+    "left_early": [
+      "Stojan Kosmina"
+    ],
+    "partial_reasons": {
+      "Stojan Kosmina": "Ob 21.00 je med 18. točko sejo zapustil Stojan Kosmina."
+    },
     "changes": [
       "Ob 21.00 je med 18. točko (napredek pri pripravi OPN) sejo zapustil Stojan Kosmina."
     ]
@@ -33,6 +56,12 @@
       "David Zega"
     ],
     "absent": [],
+    "late": [
+      "Bojan Žlebnik"
+    ],
+    "partial_reasons": {
+      "Bojan Žlebnik": "Ob 17.40 se je pri 8. točki seji pridružil Bojan Žlebnik."
+    },
     "changes": [
       "Marko Bandelli se je pri 6. točki izločil iz glasovanja.",
       "Ob 17.40 se je pri 8. točki seji pridružil Bojan Žlebnik."
@@ -136,9 +165,16 @@
       "David Zega",
       "Bojan Žlebnik"
     ],
+    "left_early": [],
     "changes": [
       "Ob 19.40 se je pri 8. točki seji pridružila Dunja Peric."
-    ]
+    ],
+    "late": [
+      "Dunja Peric"
+    ],
+    "partial_reasons": {
+      "Dunja Peric": "Ob 19.40 se je pri 8. točki seji pridružila Dunja Peric."
+    }
   },
   "2024031809184002": {
     "source": "https://www.komen.si/mma/ZAPISNIK_9._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_27.3.2024.pdf/2024090308574823/?m=1725346668",
@@ -263,7 +299,13 @@
     ],
     "changes": [
       "Ob 17.15 se je pred 4. točko seji pridružil Marko Bandelli."
-    ]
+    ],
+    "late": [
+      "Marko Bandelli"
+    ],
+    "partial_reasons": {
+      "Marko Bandelli": "Ob 17.15 se je pred 4. točko seji pridružil Marko Bandelli."
+    }
   },
   "2022120210461092": {
     "source": "https://www.komen.si/mma/Zapisnik_1._redne_seje_14.12.2022.pdf/2023021517233161/?m=1676478211",
@@ -283,5 +325,359 @@
       "Adrijana Konjedič",
       "Dunja Peric"
     ]
+  },
+  "2026072013543859": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika__redna_seja_29.7.2026.docx/2026091813251852/?m=1789730718",
+    "opening_count": 10,
+    "opening_present": [
+      "Marko Bandelli",
+      "Damjan Grmek",
+      "Adrijana Konjedič",
+      "Urban Grmek Masič",
+      "Stojan Kosmina",
+      "Jožef Strnad",
+      "Goran Živec",
+      "David Zega",
+      "Dunja Peric",
+      "Bojan Žlebnik"
+    ],
+    "absent": [
+      "Alenka Tavčar"
+    ],
+    "changes": [
+      "Metka Zver se je seji pridružila ob 17.04.",
+      "Ivo Kobal se je seji pridružil ob 17.07."
+    ],
+    "late": [
+      "Metka Zver",
+      "Ivo Kobal"
+    ],
+    "partial_reasons": {
+      "Metka Zver": "Seji se je pridružila ob 17.04.",
+      "Ivo Kobal": "Seji se je pridružil ob 17.07."
+    }
+  },
+  "2023092213022608": {
+    "source": "https://www.komen.si/mma/19.12.2023_Osnutek_zapisnika_6_redna_04102023-dopolnjena_18122023-koncna_verzija.docx/2023121910494059/?m=1702979380",
+    "opening_count": 11,
+    "opening_present": [
+      "Damjan Grmek",
+      "Adrijana Konjedič",
+      "Urban Grmek Masič",
+      "Stojan Kosmina",
+      "Dunja Peric",
+      "Alenka Tavčar",
+      "Goran Živec",
+      "Bojan Žlebnik",
+      "Ivo Kobal",
+      "Metka Zver",
+      "David Zega"
+    ],
+    "absent": [
+      "Marko Bandelli",
+      "Jožef Strnad"
+    ],
+    "left_early": [
+      "Alenka Tavčar"
+    ],
+    "partial_reasons": {
+      "Alenka Tavčar": "Ob 19.00 je zapustila sejo."
+    },
+    "changes": [
+      "Ob 19.00 je zapustila sejo."
+    ]
+  },
+  "2025031712491673": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_15._redna_26.3.2025.docx/2025051912022305/?m=1747648944",
+    "opening_count": 12,
+    "opening_present": [
+      "Alenka Tavčar",
+      "Marko Bandelli",
+      "Damjan Grmek",
+      "Adrijana Konjedič",
+      "Urban Grmek Masič",
+      "Stojan Kosmina",
+      "Dunja Peric",
+      "Ivo Kobal",
+      "Jožef Strnad",
+      "Goran Živec",
+      "Metka Zver",
+      "David Zega"
+    ],
+    "absent": [
+      "Bojan Žlebnik"
+    ]
+  },
+  "2025051912011347": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_16._redna_28.5.2025.docx/2025091517304869/?m=1757950248",
+    "opening_count": 11,
+    "opening_present": [
+      "Alenka Tavčar",
+      "Damjan Grmek",
+      "Adrijana Konjedič",
+      "Urban Grmek Masič",
+      "Stojan Kosmina",
+      "Dunja Peric",
+      "Jožef Strnad",
+      "Goran Živec",
+      "Metka Zver",
+      "David Zega",
+      "Bojan Žlebnik"
+    ],
+    "absent": [
+      "Ivo Kobal"
+    ],
+    "late": [
+      "Marko Bandelli"
+    ],
+    "partial_reasons": {
+      "Marko Bandelli": "Ob 17.12 se je pridružil seji."
+    },
+    "changes": [
+      "Ob 17.12 se je Marko Bandelli pridružil seji.",
+      "Dunja Peric je med glasovanjem začasno zapustila sejo in se vrnila."
+    ]
+  },
+  "2025120815142737": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_19._redna_seja_17.12.2025.docx/2026021613165540/?m=1771244215",
+    "opening_count": 10,
+    "opening_present": [
+      "Alenka Tavčar",
+      "Marko Bandelli",
+      "Urban Grmek Masič",
+      "Stojan Kosmina",
+      "Jožef Strnad",
+      "Goran Živec",
+      "David Zega",
+      "Ivo Kobal",
+      "Bojan Žlebnik",
+      "Dunja Peric"
+    ],
+    "absent": [
+      "Damjan Grmek",
+      "Adrijana Konjedič",
+      "Metka Zver"
+    ],
+    "changes": [
+      "Dunja Peric je med glasovanjem začasno zapustila sejo in se vrnila."
+    ]
+  },
+  "2025040310493062": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_2._izredna_9.4.2025.docx/2025051912024595/?m=1747648965",
+    "opening_count": 12,
+    "opening_present": [
+      "Alenka Tavčar",
+      "Marko Bandelli",
+      "Damjan Grmek",
+      "Adrijana Konjedič",
+      "Urban Grmek Masič",
+      "Stojan Kosmina",
+      "Goran Živec",
+      "Jožef Strnad",
+      "Metka Zver",
+      "Ivo Kobal",
+      "David Zega",
+      "Bojan Žlebnik"
+    ],
+    "absent": [
+      "Dunja Peric"
+    ]
+  },
+  "2026021613162437": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_20._redna_seja_25.2.2026-em.docx/2026032013332624/?m=1774010006",
+    "opening_count": 12,
+    "opening_present": [
+      "Alenka Tavčar",
+      "Marko Bandelli",
+      "Damjan Grmek",
+      "Adrijana Konjedič",
+      "Urban Grmek Masič",
+      "Stojan Kosmina",
+      "Jožef Strnad",
+      "Bojan Žlebnik",
+      "Metka Zver",
+      "David Zega",
+      "Ivo Kobal",
+      "Dunja Peric"
+    ],
+    "absent": [
+      "Goran Živec"
+    ],
+    "note": "Zapisnik vsebuje zapis o odhodu Iva Kobala pred glasovanjem pri 13. točki.",
+    "left_early": [
+      "Ivo Kobal"
+    ],
+    "partial_reasons": {
+      "Ivo Kobal": "Ob 18.50 je odšel iz sejne sobe."
+    },
+    "changes": [
+      "Ivo Kobal je ob 18.50 odšel iz sejne sobe.",
+      "Ivo Kobal se je pozneje vrnil in sodeloval v razpravi."
+    ]
+  },
+  "2026032013320960": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_21._redna_seja_1._4._2026.docx/2026051112143739/?m=1778494477",
+    "opening_count": 12,
+    "opening_present": [
+      "Alenka Tavčar",
+      "Marko Bandelli",
+      "Damjan Grmek",
+      "Adrijana Konjedič",
+      "Urban Grmek Masič",
+      "Stojan Kosmina",
+      "Jožef Strnad",
+      "Goran Živec",
+      "Metka Zver",
+      "David Zega",
+      "Ivo Kobal",
+      "Bojan Žlebnik"
+    ],
+    "absent": [
+      "Dunja Peric"
+    ],
+    "changes": [
+      "Stojan Kosmina in Ivo Kobal sta se izločila iz glasovanja. Stojan Kosmina je ob 19.01, Ivo Kobal pa ob 19.05 zapustil sejno sobo; po glasovanju sta ponovno zasedla mesti."
+    ]
+  },
+  "2026051112190650": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_22._redna_seja_20.5...docx/2026061109242730/?m=1781162667",
+    "opening_count": 12,
+    "opening_present": [
+      "Alenka Tavčar",
+      "Marko Bandelli",
+      "Damjan Grmek",
+      "Adrijana Konjedič",
+      "Urban Grmek Masič",
+      "Stojan Kosmina",
+      "Jožef Strnad",
+      "Goran Živec",
+      "David Zega",
+      "Ivo Kobal",
+      "Dunja Peric",
+      "Bojan Žlebnik"
+    ],
+    "absent": [
+      "Metka Zver"
+    ],
+    "changes": [
+      "Dunja Peric se je pred dvema glasovanjema izločila; pri vsakem glasovanju je bilo prisotnih 11 svetnikov.",
+      "Stojan Kosmina je ob 19.05 začasno zapustil sejo in se ob 19.10 vrnil."
+    ]
+  },
+  "2025060509192152": {
+    "source": "https://www.komen.si/mma/Zapisnik_6._dopisne_seje.docx/2025091517313456/?m=1757950294",
+    "participation_count": 8,
+    "note": "Dopisna seja: zapisnik navaja 8 pravočasnih glasovalcev, ne njihovih imen."
+  },
+  "2023121113132006": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_8._redna_20.12.2023.doc/2024031809191354/?m=1710749953",
+    "opening_count": 11,
+    "note": "Zapisnik ob odprtju navaja 11 prisotnih, Alenko kot odsotno; Urban se tik pred 2. točko pridruži in nato je 12 prisotnih.",
+    "opening_present": [
+      "Marko Bandelli",
+      "Damjan Grmek",
+      "Adrijana Konjedič",
+      "Stojan Kosmina",
+      "Dunja Peric",
+      "Jožef Strnad",
+      "Goran Živec",
+      "Metka Zver",
+      "David Zega",
+      "Ivo Kobal",
+      "Bojan Žlebnik"
+    ],
+    "absent": [
+      "Alenka Tavčar"
+    ],
+    "late": [
+      "Urban Grmek Masič"
+    ],
+    "partial_reasons": {
+      "Urban Grmek Masič": "Tik pred obravnavo 2. točke se je pridružil seji."
+    },
+    "changes": [
+      "Tik pred obravnavo 2. točke se je pridružil seji."
+    ]
+  },
+  "2024041815183256": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_1._izredna_24.4.2024.doc/2024060213440703/?m=1717328647",
+    "opening_count": 12,
+    "note": "Ob odprtju je bilo 12 prisotnih; pozneje se je pridružil še en svetnik.",
+    "opening_present": [
+      "Alenka Tavčar",
+      "Damjan Grmek",
+      "Adrijana Konjedič",
+      "Urban Grmek Masič",
+      "Stojan Kosmina",
+      "Dunja Peric",
+      "Jožef Strnad",
+      "Goran Živec",
+      "Metka Zver",
+      "David Zega",
+      "Ivo Kobal",
+      "Bojan Žlebnik"
+    ],
+    "absent": [],
+    "late": [
+      "Marko Bandelli"
+    ],
+    "partial_reasons": {
+      "Marko Bandelli": "Ob 18.10 se je pri 3. točki pridružil seji."
+    },
+    "changes": [
+      "Ob 18.10 se je pri 3. točki pridružil seji."
+    ]
+  },
+  "2024060213424082": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_10._redna_12.6.2024.doc/2024090214392860/?m=1725280768",
+    "opening_count": 11,
+    "note": "Zapisnik je protisloven glede domnevnega prihoda Urbana Grmeka Masiča, vendar število prisotnih ob odprtju in po njem ostane 11. Prihod Iva Kobala ob 17.07 je nedvoumen.",
+    "opening_present": [
+      "Alenka Tavčar",
+      "Marko Bandelli",
+      "Damjan Grmek",
+      "Adrijana Konjedič",
+      "Urban Grmek Masič",
+      "Stojan Kosmina",
+      "Jožef Strnad",
+      "Goran Živec",
+      "Metka Zver",
+      "David Zega",
+      "Bojan Žlebnik"
+    ],
+    "absent": [
+      "Dunja Peric"
+    ],
+    "late": [
+      "Ivo Kobal"
+    ],
+    "partial_reasons": {
+      "Ivo Kobal": "Ob 17.07 se je pridružil seji."
+    },
+    "changes": [
+      "Ob 17.07 se je pridružil seji."
+    ]
+  },
+  "2024111811230631": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_12._redna_27.11.2024.doc/2024120916004758/?m=1733756447",
+    "opening_count": 12,
+    "opening_present": [
+      "Alenka Tavčar",
+      "Marko Bandelli",
+      "Damjan Grmek",
+      "Adrijana Konjedič",
+      "Urban Grmek Masič",
+      "Stojan Kosmina",
+      "Dunja Peric",
+      "Jožef Strnad",
+      "Goran Živec",
+      "Metka Zver",
+      "David Zega",
+      "Bojan Žlebnik"
+    ],
+    "absent": [
+      "Ivo Kobal"
+    ],
+    "note": "Zapisnik izrecno našteva 12 prisotnih in Iva Kobala kot odsotnega."
   }
 }

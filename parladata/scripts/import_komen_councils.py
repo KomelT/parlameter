@@ -215,7 +215,109 @@ def import_councils(terms):
 def main():
     path = Path(__file__).with_name("komen_councils.json")
     terms = json.loads(path.read_text(encoding="utf-8"))
+    dropdown = import_councils(terms)
+    bodies_path = Path(__file__).with_name("komen_working_bodies_2022_2026.json")
+    bodies = json.loads(bodies_path.read_text(encoding="utf-8"))
+    import_working_bodies(bodies)
     print(
         "PARLASITE_ARCHIVED_COUNCIL_TERMS="
-        + json.dumps(import_councils(terms), ensure_ascii=False)
+        + json.dumps(dropdown, ensure_ascii=False)
     )
+
+
+@transaction.atomic
+def import_working_bodies(bodies):
+    council = Organization.objects.get(
+        latest_name="Občinski svet Občine Komen", classification="house"
+    )
+    mandate = Mandate.objects.get(description="Občina Komen 2022–2026")
+    end = mandate.ending
+    if end is None:
+        raise ValueError("Mandate ending is required to import working bodies")
+    for body in bodies:
+        start = local_midnight(body["appointed"])
+        replacements = body.get("replacements", [])
+        initial_members = set(body["members"])
+        for replacement in replacements:
+            outgoing_name = replacement["outgoing"]
+            incoming_name = replacement["incoming"]
+            last_day = local_midnight(replacement["last_day"])
+            confirmed = local_midnight(replacement["confirmed"])
+            if (
+                outgoing_name not in initial_members
+                or incoming_name in initial_members
+                or not start <= last_day < confirmed
+                or confirmed.date() > end.date()
+            ):
+                raise ValueError(f"Invalid replacement in {body['name']}")
+        organization = named_record(
+            OrganizationName,
+            body["name"],
+            classification=body["classification"],
+            parent=council,
+        )
+        OrganizationMembership.objects.update_or_create(
+            organization=council,
+            member=organization,
+            mandate=mandate,
+            defaults={"start_time": start, "end_time": end},
+        )
+        Link.objects.get_or_create(
+            organization=organization,
+            url=body["url"],
+            defaults={"name": "Uradna stran delovnega telesa"},
+        )
+        people = [
+            (body["president"], "president", start, end),
+            *[(name, "member", start, end) for name in body["members"]],
+        ]
+        desired_membership_ids = set()
+        for person_name, role, person_start, person_end in people:
+            membership, _ = PersonMembership.objects.update_or_create(
+                organization=organization,
+                mandate=mandate,
+                member=named_record(PersonName, person_name),
+                role=role,
+                defaults={
+                    "start_time": person_start,
+                    "end_time": person_end,
+                },
+            )
+            desired_membership_ids.add(membership.pk)
+        for replacement in replacements:
+            last_end = local_midnight(replacement["last_day"]) + timedelta(
+                days=1, microseconds=-1
+            )
+            incoming_start = local_midnight(replacement["confirmed"])
+            outgoing = named_record(PersonName, replacement["outgoing"])
+            incoming = named_record(PersonName, replacement["incoming"])
+            outgoing_membership, _ = PersonMembership.objects.update_or_create(
+                organization=organization,
+                mandate=mandate,
+                member=outgoing,
+                role="member",
+                defaults={"start_time": start, "end_time": last_end},
+            )
+            incoming_membership, _ = PersonMembership.objects.update_or_create(
+                organization=organization,
+                mandate=mandate,
+                member=incoming,
+                role="member",
+                defaults={"start_time": incoming_start, "end_time": end},
+            )
+            desired_membership_ids.update(
+                (outgoing_membership.pk, incoming_membership.pk)
+            )
+            Link.objects.get_or_create(
+                organization=organization,
+                url=replacement["source"],
+                defaults={"name": "Sklep o zamenjavi članstva"},
+            )
+        PersonMembership.objects.filter(
+            organization=organization, mandate=mandate
+        ).exclude(pk__in=desired_membership_ids).delete()
+        Link.objects.get_or_create(
+            organization=organization,
+            url=body["source"],
+            defaults={"name": "Sklep o imenovanju"},
+        )

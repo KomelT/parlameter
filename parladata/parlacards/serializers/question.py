@@ -9,6 +9,12 @@ from parladata.models import Answer
 
 
 class AnswerSerializer(CommonSerializer):
+    url = serializers.SerializerMethodField()
+
+    def get_url(self, obj):
+        link = obj.links.order_by("pk").first()
+        return link.url if link else None
+
     person_authors = serializers.SerializerMethodField()
     organization_authors = serializers.SerializerMethodField()
     text = serializers.CharField()

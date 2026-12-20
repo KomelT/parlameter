@@ -1518,11 +1518,131 @@
     }
   },
   "2023121113132006": {
-    "source": "https://www.komen.si/mma/ZAPISNIK_9._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_27.3.2024.pdf/2024090308574823/?m=1725346668",
-    "source_session_gov_id": "2024031809184002",
-    "decisions": [],
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_8._redna_20.12.2023.doc/2024031809191354/?m=1710749953",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 1,
+        "title": "Sklep št. 1 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 1 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 2,
+        "title": "Sklep št. 2 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 2 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 4,
+        "minutes_order": 3,
+        "title": "Sklep št. 3 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 3 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 5,
+        "minutes_order": 4,
+        "title": "Sklep št. 4 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 4 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 6,
+        "minutes_order": 5,
+        "title": "Sklep št. 5 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 5 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 7,
+        "minutes_order": 6,
+        "title": "Sklep št. 6 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 6 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 7,
+        "agenda_order": 8,
+        "minutes_order": 7,
+        "title": "Sklep št. 7 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 7 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 9,
+        "minutes_order": 8,
+        "title": "Pristop v članstvo Energetske zadruge Gmajna",
+        "summary": "Izid je bil v poznejšem zapisniku popravljen na 9 glasov ZA ob 12 prisotnih; drugi glasovi niso opredeljeni.",
+        "passed": true,
+        "tally": {
+          "for": 9
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 9,
+        "agenda_order": 10,
+        "minutes_order": 9,
+        "title": "Sklep št. 9 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 9 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 10,
+        "agenda_order": 10,
+        "minutes_order": 10,
+        "title": "Sklep št. 10 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 10 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      }
+    ],
     "agenda_notes": {
-      "9": "**Popravek, potrjen na 9. redni seji:** sklep o pristopu v članstvo Energetske zadruge Gmajna je bil sprejet z 9 glasovi za ob 12 prisotnih. Drugi glasovi niso opredeljeni."
+      "9": "**Popravek, potrjen na 9. redni seji:** sklep o pristopu v članstvo Energetske zadruge Gmajna je bil sprejet z 9 glasovi ZA ob 12 prisotnih; drugi glasovi niso opredeljeni."
     }
   },
   "2023082808110472": {
@@ -2426,6 +2546,1881 @@
         "tally": {
           "for": 13,
           "against": 0
+        }
+      }
+    ]
+  },
+  "2026072013543859": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika__redna_seja_29.7.2026.docx/2026091813251852/?m=1789730718",
+    "source_session_gov_id": "2026072013543859",
+    "agenda_notes": {
+      "6": "Obravnava pobud občanov je bila zaprta za javnost. Ločeni zapisnik te obravnave ni javno dostopen.",
+      "8": "Svetniki so soglašali, da posebna obravnava ni potrebna, ker je bila tematika obravnavana pri 5. in 6. točki."
+    },
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 2,
+        "title": "Potrditev zapisnika 23. redne seje",
+        "summary": "Svet je zapisnik 23. redne seje potrdil z dopolnitvijo pripombe Adrijane Konjedič o predlogu skupnega sestanka predstavnikov vaških odborov.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Potrditev dnevnega reda",
+        "summary": "Svet je potrdil dnevni red 24. redne seje.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 4,
+        "minutes_order": 4,
+        "title": "Spremembe pravilnika o spodbujanju zaposlovanja",
+        "summary": "Svet je sprejel spremembe in dopolnitve pravilnika o dodeljevanju proračunskih sredstev za spodbujanje zaposlovanja.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 6,
+        "minutes_order": 6,
+        "title": "Zaprtje obravnave za javnost",
+        "summary": "Svet je obravnavo pobud občanov in stališč pripravljavca Locus zaprl za javnost; obravnava se ni zvočno snemala, ločeni zapisnik pa ni javno dostopen.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 6,
+        "minutes_order": 6,
+        "title": "Upoštevanje stališč odbora pri pripravi OPN-1",
+        "summary": "Svet je zahteval, da Locus pri osnutku OPN-1 poleg svojih strokovnih stališč upošteva tudi stališča pristojnega odbora občinskega sveta in vključi pobude, ki so z njimi skladne.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 9,
+        "minutes_order": 9,
+        "title": "Podpora pripombam na regionalni prostorski plan",
+        "summary": "Svet je podprl pripombe Gorana Živca z dne 27. 7. 2026 na osnutek regionalnega prostorskega plana Obalno-kraške razvojne regije.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      }
+    ]
+  },
+  "2023092213022608": {
+    "source": "https://www.komen.si/mma/19.12.2023_Osnutek_zapisnika_6_redna_04102023-dopolnjena_18122023-koncna_verzija.docx/2023121910494059/?m=1702979380",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 1,
+        "title": "Sklep št. 1 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 1 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 2,
+        "title": "Sklep št. 2 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 2 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 4,
+        "minutes_order": 3,
+        "title": "Sklep št. 3 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 3 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 5,
+        "minutes_order": 4,
+        "title": "Sklep št. 4 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 4 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 6,
+        "minutes_order": 5,
+        "title": "Sklep št. 5 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 5 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 7,
+        "minutes_order": 6,
+        "title": "Sklep št. 6 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 6 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 7,
+        "agenda_order": 8,
+        "minutes_order": 7,
+        "title": "Sklep št. 7 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 7 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 9,
+        "minutes_order": 8,
+        "title": "Sklep št. 8 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 8 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 9,
+        "agenda_order": 10,
+        "minutes_order": 9,
+        "title": "Sklep št. 9 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 9 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 10,
+        "agenda_order": 11,
+        "minutes_order": 10,
+        "title": "Sklep št. 10 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 10 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 11,
+        "agenda_order": 12,
+        "minutes_order": 11,
+        "title": "Sklep št. 11 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 11 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 12,
+        "agenda_order": 13,
+        "minutes_order": 12,
+        "title": "Sklep št. 12 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 12 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 14,
+        "agenda_order": 13,
+        "minutes_order": 14,
+        "title": "Sklep št. 14 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 14 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 15,
+        "agenda_order": 13,
+        "minutes_order": 15,
+        "title": "Sklep št. 15 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 15 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 0
+        }
+      },
+      {
+        "number": 13,
+        "agenda_order": 13,
+        "minutes_order": 13,
+        "title": "Sklep št. 13 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 13 z 10 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 10
+        },
+        "partial_tally": true
+      }
+    ]
+  },
+  "2024041815183256": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_1._izredna_24.4.2024.doc/2024060213440703/?m=1717328647",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 1,
+        "title": "Sklep št. 1 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 1 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 2,
+        "title": "Sklep št. 2 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 2 z 13 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 4,
+        "minutes_order": 3,
+        "title": "Sklep št. 3 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 3 z 13 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 4,
+        "minutes_order": 4,
+        "title": "Sklep št. 4 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 4 z 13 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 4,
+        "minutes_order": 5,
+        "title": "Sklep št. 5 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 5 z 13 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 4,
+        "minutes_order": 6,
+        "title": "Sklep št. 6 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 6 z 13 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 13,
+          "against": 0
+        }
+      }
+    ]
+  },
+  "2024060213424082": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_10._redna_12.6.2024.doc/2024090214392860/?m=1725280768",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 1,
+        "title": "Sklep št. 1 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 1 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 2,
+        "title": "Sklep št. 2 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 2 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 3,
+        "agenda_order": 4,
+        "minutes_order": 3,
+        "title": "Sklep št. 3 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 3 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 4,
+        "agenda_order": 5,
+        "minutes_order": 4,
+        "title": "Sklep št. 4 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 4 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 5,
+        "agenda_order": 6,
+        "minutes_order": 5,
+        "title": "Sklep št. 5 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 5 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 7,
+        "minutes_order": 6,
+        "title": "Sklep št. 6 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 6 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 7,
+        "agenda_order": 8,
+        "minutes_order": 7,
+        "title": "Sklep št. 7 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 7 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 9,
+        "minutes_order": 8,
+        "title": "Sklep št. 8 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 8 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 9,
+        "agenda_order": 10,
+        "minutes_order": 9,
+        "title": "Sklep št. 9 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 9 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 10,
+        "agenda_order": 11,
+        "minutes_order": 10,
+        "title": "Sklep št. 10 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 10 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 11,
+        "agenda_order": 11,
+        "minutes_order": 11,
+        "title": "Sklep št. 11 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 11 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      }
+    ]
+  },
+  "2024111811230631": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_12._redna_27.11.2024.doc/2024120916004758/?m=1733756447",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 1,
+        "title": "Sklep št. 1 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 1 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 2,
+        "title": "Sklep št. 2 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 2 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 4,
+        "minutes_order": 3,
+        "title": "Sklep št. 3 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 3 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 5,
+        "minutes_order": 4,
+        "title": "Sklep št. 4 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 4 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 6,
+        "minutes_order": 5,
+        "title": "Sklep št. 5 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 5 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 7,
+        "minutes_order": 6,
+        "title": "Sklep št. 6 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 6 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 7,
+        "agenda_order": 8,
+        "minutes_order": 7,
+        "title": "Sklep št. 7 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 7 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 8,
+        "minutes_order": 8,
+        "title": "Sklep št. 8 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 8 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      }
+    ]
+  },
+  "2025031712491673": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_15._redna_26.3.2025.docx/2025051912022305/?m=1747648944",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 1,
+        "title": "Sklep št. 1 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 1 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 2,
+        "title": "Sklep št. 2 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 2 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 4,
+        "minutes_order": 3,
+        "title": "Sklep št. 3 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 3 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 5,
+        "minutes_order": 4,
+        "title": "Sklep št. 4 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 4 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 6,
+        "minutes_order": 5,
+        "title": "Sklep št. 5 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 5 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 7,
+        "minutes_order": 6,
+        "title": "Sklep št. 6 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 6 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 7,
+        "agenda_order": 8,
+        "minutes_order": 7,
+        "title": "Sklep št. 7 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 7 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 9,
+        "minutes_order": 8,
+        "title": "Sklep št. 8 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 8 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 9,
+        "agenda_order": 10,
+        "minutes_order": 9,
+        "title": "Sklep št. 9 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 9 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 10,
+        "agenda_order": 11,
+        "minutes_order": 10,
+        "title": "Sklep št. 10 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 10 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 11,
+        "agenda_order": 12,
+        "minutes_order": 11,
+        "title": "Sklep št. 11 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 11 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 12,
+        "agenda_order": 13,
+        "minutes_order": 12,
+        "title": "Sklep št. 12 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 12 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 13,
+        "agenda_order": 14,
+        "minutes_order": 13,
+        "title": "Sklep št. 13 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 13 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 14,
+        "agenda_order": 14,
+        "minutes_order": 14,
+        "title": "Sklep št. 14 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 14 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 15,
+        "agenda_order": 14,
+        "minutes_order": 15,
+        "title": "Sklep št. 15 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 15 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 16,
+        "agenda_order": 14,
+        "minutes_order": 16,
+        "title": "Sklep št. 16 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 16 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 17,
+        "agenda_order": 14,
+        "minutes_order": 17,
+        "title": "Sklep št. 17 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 17 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      }
+    ],
+    "agenda_notes": {
+      "5": "Upoštevana je pripomba Davida Zege; napačno pripisana izjava glede umirjanja prometa oziroma cone 30 ni pripisana njemu."
+    }
+  },
+  "2025040310493062": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_2._izredna_9.4.2025.docx/2025051912024595/?m=1747648965",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 1,
+        "title": "Sklep št. 1 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 1 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 2,
+        "title": "Sklep št. 2 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 2 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 3,
+        "minutes_order": 3,
+        "title": "Sklep št. 3 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 3 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 3,
+        "minutes_order": 4,
+        "title": "Sklep št. 4 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 4 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 3,
+        "minutes_order": 5,
+        "title": "Sklep št. 5 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 5 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 6,
+        "agenda_order": 3,
+        "minutes_order": 6,
+        "title": "Sklep št. 6 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 6 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      }
+    ],
+    "agenda_notes": {
+      "3": "Sklep 4 se nanaša samo na zadržanje 2. točke sklepa 17 s 15. redne seje."
+    }
+  },
+  "2025051912011347": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_16._redna_28.5.2025.docx/2025091517304869/?m=1757950248",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 1,
+        "title": "Sklep št. 1 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 1 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 2,
+        "title": "Sklep št. 2 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 2 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 3,
+        "agenda_order": 4,
+        "minutes_order": 3,
+        "title": "Sklep št. 3 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 3 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 4,
+        "agenda_order": 5,
+        "minutes_order": 4,
+        "title": "Sklep št. 4 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 4 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 5,
+        "agenda_order": 6,
+        "minutes_order": 5,
+        "title": "Sklep št. 5 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 5 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 7,
+        "minutes_order": 6,
+        "title": "Sklep št. 6 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 6 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 9,
+        "minutes_order": 8,
+        "title": "Sklep št. 8 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 8 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 9,
+        "agenda_order": 10,
+        "minutes_order": 9,
+        "title": "Sklep št. 9 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 9 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 10,
+        "agenda_order": 11,
+        "minutes_order": 10,
+        "title": "Sklep št. 10 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 10 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 11,
+        "agenda_order": 12,
+        "minutes_order": 11,
+        "title": "Sklep št. 11 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 11 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 12,
+        "agenda_order": 13,
+        "minutes_order": 12,
+        "title": "Sklep št. 12 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 12 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 14,
+        "agenda_order": 15,
+        "minutes_order": 14,
+        "title": "Sklep št. 14 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 14 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 15,
+        "agenda_order": 16,
+        "minutes_order": 15,
+        "title": "Sklep št. 15 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 15 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 17,
+        "agenda_order": 17,
+        "minutes_order": 17,
+        "title": "Sklep št. 17 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 17 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 18,
+        "agenda_order": 17,
+        "minutes_order": 18,
+        "title": "Sklep št. 18 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 18 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 19,
+        "agenda_order": 17,
+        "minutes_order": 19,
+        "title": "Sklep št. 19 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 19 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 20,
+        "agenda_order": 17,
+        "minutes_order": 20,
+        "title": "Sklep št. 20 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 20 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 21,
+        "agenda_order": 17,
+        "minutes_order": 21,
+        "title": "Sklep št. 21 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 21 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 22,
+        "agenda_order": 17,
+        "minutes_order": 22,
+        "title": "Sklep št. 22 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 22 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 13,
+        "agenda_order": 14,
+        "minutes_order": 13,
+        "title": "Sklep št. 13 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 13 z 7 glasovi ZA in 2 glasom(a) PROTI.",
+        "passed": true,
+        "tally": {
+          "for": 7,
+          "against": 2
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 16,
+        "agenda_order": 17,
+        "minutes_order": 16,
+        "title": "Sklep št. 16 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 16 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      }
+    ],
+    "agenda_notes": {
+      "2": "Zapisnik je bil potrjen na 17. redni seji s pripombo; uporabljena je popravljena vsebina."
+    }
+  },
+  "2025060509192152": {
+    "source": "https://www.komen.si/mma/Zapisnik_6._dopisne_seje.docx/2025091517313456/?m=1757950294",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 1,
+        "minutes_order": 1,
+        "title": "Sklep št. 1 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 1 z 8 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 8,
+          "against": 0
+        }
+      }
+    ]
+  },
+  "2025120815142737": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_19._redna_seja_17.12.2025.docx/2026021613165540/?m=1771244215",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 1,
+        "title": "Sklep št. 1 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 1 z 10 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 2,
+        "title": "Sklep št. 2 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 2 z 10 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 4,
+        "minutes_order": 3,
+        "title": "Sklep št. 3 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 3 z 10 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 6,
+        "minutes_order": 5,
+        "title": "Sklep št. 5 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 5 z 10 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 7,
+        "minutes_order": 6,
+        "title": "Sklep št. 6 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 6 z 10 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 7,
+        "agenda_order": 8,
+        "minutes_order": 7,
+        "title": "Sklep št. 7 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 7 z 10 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 9,
+        "minutes_order": 8,
+        "title": "Sklep št. 8 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 8 z 10 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 9,
+        "agenda_order": 10,
+        "minutes_order": 9,
+        "title": "Sklep št. 9 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 9 z 10 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 10,
+        "agenda_order": 11,
+        "minutes_order": 10,
+        "title": "Sklep št. 10 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 10 z 10 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 11,
+        "agenda_order": 11,
+        "minutes_order": 11,
+        "title": "Sklep št. 11 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 11 z 10 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 12,
+        "agenda_order": 11,
+        "minutes_order": 12,
+        "title": "Sklep št. 12 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 12 z 10 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 13,
+        "agenda_order": 11,
+        "minutes_order": 13,
+        "title": "Sklep št. 13 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 13 z 10 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 15,
+        "agenda_order": 11,
+        "minutes_order": 15,
+        "title": "Sklep št. 15 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 15 z 10 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 10,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 5,
+        "minutes_order": 4,
+        "title": "Sklep št. 4 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 4 z 6 glasovi ZA in 1 glasom(a) PROTI.",
+        "passed": true,
+        "tally": {
+          "for": 6,
+          "against": 1
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 14,
+        "agenda_order": 11,
+        "minutes_order": 14,
+        "title": "Sklep št. 14 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 14 z 9 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 9
+        },
+        "partial_tally": true
+      }
+    ]
+  },
+  "2026021613162437": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_20._redna_seja_25.2.2026-em.docx/2026032013332624/?m=1774010006",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 1,
+        "title": "Sklep št. 1 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 1 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 2,
+        "title": "Sklep št. 2 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 2 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 4,
+        "minutes_order": 3,
+        "title": "Sklep št. 3 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 3 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 5,
+        "minutes_order": 4,
+        "title": "Sklep št. 4 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 4 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 6,
+        "minutes_order": 5,
+        "title": "Sklep št. 5 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 5 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 7,
+        "minutes_order": 6,
+        "title": "Sklep št. 6 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 6 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 7,
+        "agenda_order": 8,
+        "minutes_order": 7,
+        "title": "Sklep št. 7 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 7 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 10,
+        "agenda_order": 11,
+        "minutes_order": 10,
+        "title": "Sklep št. 10 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 10 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 12,
+        "agenda_order": 13,
+        "minutes_order": 12,
+        "title": "Sklep št. 12 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 12 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 14,
+        "agenda_order": 15,
+        "minutes_order": 14,
+        "title": "Sklep št. 14 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 14 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 9,
+        "minutes_order": 8,
+        "title": "Sklep št. 8 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 8 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 9,
+        "agenda_order": 10,
+        "minutes_order": 9,
+        "title": "Sklep št. 9 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 9 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 11,
+        "agenda_order": 12,
+        "minutes_order": 11,
+        "title": "Sklep št. 11 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 11 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 13,
+        "agenda_order": 14,
+        "minutes_order": 13,
+        "title": "Sklep št. 13 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 13 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      }
+    ],
+    "agenda_notes": {
+      "2": "Dokument potrditve ima očitno napačno številko seje; datum in vsebina potrjujeta, da gre za zapisnik 20. redne seje."
+    }
+  },
+  "2026032013320960": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_21._redna_seja_1._4._2026.docx/2026051112143739/?m=1778494477",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 1,
+        "title": "Sklep št. 1 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 1 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 2,
+        "title": "Sklep št. 2 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 2 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 4,
+        "minutes_order": 3,
+        "title": "Sklep št. 3 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 3 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 5,
+        "minutes_order": 4,
+        "title": "Sklep št. 4 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 4 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 6,
+        "minutes_order": 5,
+        "title": "Sklep št. 5 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 5 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 7,
+        "minutes_order": 6,
+        "title": "Sklep št. 6 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 6 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 7,
+        "agenda_order": 8,
+        "minutes_order": 7,
+        "title": "Sklep št. 7 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 7 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 11,
+        "agenda_order": 11,
+        "minutes_order": 11,
+        "title": "Sklep št. 11 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 11 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 12,
+        "agenda_order": 11,
+        "minutes_order": 12,
+        "title": "Sklep št. 12 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 12 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 8,
+        "agenda_order": 9,
+        "minutes_order": 8,
+        "title": "Sklep št. 8 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 8 z 8 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 8
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 9,
+        "agenda_order": 10,
+        "minutes_order": 9,
+        "title": "Sklep št. 9 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 9 z 8 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 8
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 10,
+        "agenda_order": 11,
+        "minutes_order": 10,
+        "title": "Sklep št. 10 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 10 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      }
+    ],
+    "agenda_notes": {
+      "10": "Upoštevana je pripomba Stojana Kosmine glede točke 10."
+    }
+  },
+  "2026051112190650": {
+    "source": "https://www.komen.si/mma/Osnutek_zapisnika_22._redna_seja_20.5...docx/2026061109242730/?m=1781162667",
+    "decisions": [
+      {
+        "number": 1,
+        "agenda_order": 2,
+        "minutes_order": 1,
+        "title": "Sklep št. 1 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 1 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 2,
+        "agenda_order": 3,
+        "minutes_order": 2,
+        "title": "Sklep št. 2 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 2 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 3,
+        "agenda_order": 4,
+        "minutes_order": 3,
+        "title": "Sklep št. 3 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 3 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 4,
+        "agenda_order": 5,
+        "minutes_order": 4,
+        "title": "Sklep št. 4 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 4 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 5,
+        "agenda_order": 6,
+        "minutes_order": 5,
+        "title": "Sklep št. 5 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 5 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 6,
+        "agenda_order": 7,
+        "minutes_order": 6,
+        "title": "Sklep št. 6 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 6 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 9,
+        "agenda_order": 10,
+        "minutes_order": 9,
+        "title": "Sklep št. 9 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 9 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 12,
+        "agenda_order": 13,
+        "minutes_order": 12,
+        "title": "Sklep št. 12 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 12 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 13,
+        "agenda_order": 14,
+        "minutes_order": 13,
+        "title": "Sklep št. 13 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 13 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 15,
+        "agenda_order": 14,
+        "minutes_order": 15,
+        "title": "Sklep št. 15 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 15 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 16,
+        "agenda_order": 14,
+        "minutes_order": 16,
+        "title": "Sklep št. 16 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 16 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 17,
+        "agenda_order": 14,
+        "minutes_order": 17,
+        "title": "Sklep št. 17 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 17 z 12 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 12,
+          "against": 0
+        }
+      },
+      {
+        "number": 7,
+        "agenda_order": 8,
+        "minutes_order": 7,
+        "title": "Sklep št. 7 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 7 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 8,
+        "agenda_order": 9,
+        "minutes_order": 8,
+        "title": "Sklep št. 8 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 8 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 10,
+        "agenda_order": 11,
+        "minutes_order": 10,
+        "title": "Sklep št. 10 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 10 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 11,
+        "agenda_order": 12,
+        "minutes_order": 11,
+        "title": "Sklep št. 11 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 11 z 11 glasovi ZA.",
+        "passed": true,
+        "tally": {
+          "for": 11
+        },
+        "partial_tally": true
+      },
+      {
+        "number": 14,
+        "agenda_order": 14,
+        "minutes_order": 14,
+        "title": "Sklep št. 14 (zapisnik seje)",
+        "summary": "Zapisnik izrecno navaja sprejetje sklepa št. 14 z 11 glasovi ZA in 1 glasom(a) PROTI.",
+        "passed": true,
+        "tally": {
+          "for": 11,
+          "against": 1
         }
       }
     ]

@@ -252,7 +252,7 @@
     "name": "6. redna seja",
     "kind": "regular",
     "start": "2023-10-04T17:00",
-    "has_minutes_link": false,
+    "has_minutes_link": true,
     "agenda": [
       "Otvoritev seje in ugotovitev sklepčnosti",
       "Pregledi in realizacije sklepov ter potrditev zapisnikov:",
@@ -281,8 +281,8 @@
       },
       {
         "url": "https://www.komen.si/mma/19.12.2023_Osnutek_zapisnika_6_redna_04102023-dopolnjena_18122023-koncna_verzija.docx/2023121910494059/?m=1702979380",
-        "name": "19.12.2023 Osnutek zapisnika 6_redna 04102023-dopolnjena_18122023-koncna verzija.docx",
-        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+        "name": "Uradni zapisnik seje",
+        "note": "Objavljeni zapisnik"
       }
     ]
   },
@@ -330,7 +330,7 @@
     "name": "8. redna seja",
     "kind": "regular",
     "start": "2023-12-20T17:00",
-    "has_minutes_link": false,
+    "has_minutes_link": true,
     "agenda": [
       "Otvoritev seje in ugotovitev sklepčnosti",
       "Pregledi in realizacije sklepov ter potrditev zapisnikov:",
@@ -361,8 +361,8 @@
       },
       {
         "url": "https://www.komen.si/mma/Osnutek_zapisnika_8._redna_20.12.2023.doc/2024031809191354/?m=1710749953",
-        "name": "Osnutek zapisnika 8. redna 20.12.2023.doc",
-        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+        "name": "Uradni zapisnik seje",
+        "note": "Objavljeni zapisnik"
       },
       {
         "url": "https://www.komen.si/mma/ZAPISNIK_9._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_27.3.2024.pdf/2024090308574823/?m=1725346668",
@@ -416,7 +416,7 @@
     "name": "1. izredna seja",
     "kind": "irregular",
     "start": "2024-04-24T18:00",
-    "has_minutes_link": false,
+    "has_minutes_link": true,
     "agenda": [
       "Otvoritev seje in ugotovitev sklepčnosti",
       "Določitev in potrditev dnevnega reda",
@@ -436,8 +436,8 @@
       },
       {
         "url": "https://www.komen.si/mma/Osnutek_zapisnika_1._izredna_24.4.2024.doc/2024060213440703/?m=1717328647",
-        "name": "Osnutek zapisnika 1. izredna 24.4.2024.doc",
-        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+        "name": "Uradni zapisnik seje",
+        "note": "Objavljeni zapisnik"
       }
     ]
   },
@@ -446,7 +446,7 @@
     "name": "10. redna seja",
     "kind": "regular",
     "start": "2024-06-12T17:00",
-    "has_minutes_link": false,
+    "has_minutes_link": true,
     "agenda": [
       "Otvoritev seje in ugotovitev sklepčnosti",
       "Pregledi in realizacije sklepov ter potrditev zapisnikov:",
@@ -473,8 +473,8 @@
       },
       {
         "url": "https://www.komen.si/mma/Osnutek_zapisnika_10._redna_12.6.2024.doc/2024090214392860/?m=1725280768",
-        "name": "Osnutek zapisnika 10. redna 12.6.2024.doc",
-        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+        "name": "Uradni zapisnik seje",
+        "note": "Objavljeni zapisnik"
       }
     ]
   },
@@ -612,7 +612,7 @@
     "name": "12. redna seja",
     "kind": "regular",
     "start": "2024-11-27T17:00",
-    "has_minutes_link": false,
+    "has_minutes_link": true,
     "agenda": [
       "Otvoritev seje in ugotovitev sklepčnosti",
       "Pregled realizacije sklepov ter potrditev zapisnikov:",
@@ -641,8 +641,8 @@
       },
       {
         "url": "https://www.komen.si/mma/Osnutek_zapisnika_12._redna_27.11.2024.doc/2024120916004758/?m=1733756447",
-        "name": "Osnutek zapisnika 12. redna 27.11.2024.doc",
-        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+        "name": "Uradni zapisnik seje",
+        "note": "Objavljeni zapisnik"
       }
     ]
   },
@@ -725,7 +725,7 @@
     "name": "15. redna seja",
     "kind": "regular",
     "start": "2025-03-26T17:00",
-    "has_minutes_link": false,
+    "has_minutes_link": true,
     "agenda": [
       "Otvoritev seje in ugotovitev sklepčnosti",
       "Pregled realizacije sklepov ter potrditev zapisnika 14. redne seje občinskega sveta z dne 19. 2. 2025",
@@ -760,8 +760,8 @@
       },
       {
         "url": "https://www.komen.si/mma/Osnutek_zapisnika_15._redna_26.3.2025.docx/2025051912022305/?m=1747648944",
-        "name": "Osnutek zapisnika 15. redna 26.3.2025.docx",
-        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+        "name": "Uradni zapisnik seje",
+        "note": "Objavljeni zapisnik"
       }
     ]
   },
@@ -770,7 +770,7 @@
     "name": "2. izredna seja",
     "kind": "irregular",
     "start": "2025-04-09T17:00",
-    "has_minutes_link": false,
+    "has_minutes_link": true,
     "agenda": [
       "Otvoritev seje in ugotovitev sklepčnosti",
       "Določitev in potrditev dnevnega reda",
@@ -789,8 +789,8 @@
       },
       {
         "url": "https://www.komen.si/mma/Osnutek_zapisnika_2._izredna_9.4.2025.docx/2025051912024595/?m=1747648965",
-        "name": "Osnutek zapisnika 2. izredna 9.4.2025.docx",
-        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+        "name": "Uradni zapisnik seje",
+        "note": "Objavljeni zapisnik"
       }
     ]
   },
@@ -799,7 +799,7 @@
     "name": "16. redna seja",
     "kind": "regular",
     "start": "2025-05-28T17:00",
-    "has_minutes_link": false,
+    "has_minutes_link": true,
     "agenda": [
       "Otvoritev seje in ugotovitev sklepčnosti",
       "Pregled realizacije sklepov ter potrditev zapisnikov:",
@@ -837,8 +837,8 @@
       },
       {
         "url": "https://www.komen.si/mma/Osnutek_zapisnika_16._redna_28.5.2025.docx/2025091517304869/?m=1757950248",
-        "name": "Osnutek zapisnika 16. redna 28.5.2025.docx",
-        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+        "name": "Uradni zapisnik seje",
+        "note": "Objavljeni zapisnik"
       }
     ]
   },
@@ -847,7 +847,7 @@
     "name": "6. dopisna seja",
     "kind": "correspondent",
     "start": "2025-06-05T00:00",
-    "has_minutes_link": false,
+    "has_minutes_link": true,
     "agenda": [
       "Predlog Sklepa o sprejemu Občinske celostne prometne strategije Občine Komen"
     ],
@@ -864,8 +864,8 @@
       },
       {
         "url": "https://www.komen.si/mma/Zapisnik_6._dopisne_seje.docx/2025091517313456/?m=1757950294",
-        "name": "Zapisnik 6. dopisne seje.docx",
-        "note": "Zapisnik iz gradiva poznejše seje (status potrditve ni naveden)"
+        "name": "Uradni zapisnik seje",
+        "note": "Objavljeni zapisnik"
       }
     ],
     "end": "2025-06-11T23:59"
@@ -996,7 +996,7 @@
     "name": "19. redna seja",
     "kind": "regular",
     "start": "2025-12-17T17:00",
-    "has_minutes_link": false,
+    "has_minutes_link": true,
     "agenda": [
       "Otvoritev seje in ugotovitev sklepčnosti",
       "Pregled realizacije sklepov ter potrditev zapisnikov:",
@@ -1028,8 +1028,8 @@
       },
       {
         "url": "https://www.komen.si/mma/Osnutek_zapisnika_19._redna_seja_17.12.2025.docx/2026021613165540/?m=1771244215",
-        "name": "Osnutek zapisnika 19. redna seja 17.12.2025.docx",
-        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+        "name": "Uradni zapisnik seje",
+        "note": "Objavljeni zapisnik"
       }
     ]
   },
@@ -1038,7 +1038,7 @@
     "name": "20. redna seja",
     "kind": "regular",
     "start": "2026-02-25T17:00",
-    "has_minutes_link": false,
+    "has_minutes_link": true,
     "agenda": [
       "Otvoritev seje in ugotovitev sklepčnosti",
       "Pregled realizacije sklepov ter potrditev zapisnikov:",
@@ -1074,8 +1074,8 @@
       },
       {
         "url": "https://www.komen.si/mma/Osnutek_zapisnika_20._redna_seja_25.2.2026-em.docx/2026032013332624/?m=1774010006",
-        "name": "Osnutek zapisnika 20. redna seja 25.2.2026-em.docx",
-        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+        "name": "Uradni zapisnik seje",
+        "note": "Objavljeni zapisnik"
       }
     ]
   },
@@ -1112,7 +1112,7 @@
     "name": "21. redna seja",
     "kind": "regular",
     "start": "2026-04-01T17:00",
-    "has_minutes_link": false,
+    "has_minutes_link": true,
     "agenda": [
       "Otvoritev seje in ugotovitev sklepčnosti",
       "Pregled realizacije sklepov ter potrditev zapisnikov:",
@@ -1139,8 +1139,8 @@
       },
       {
         "url": "https://www.komen.si/mma/Osnutek_zapisnika_21._redna_seja_1._4._2026.docx/2026051112143739/?m=1778494477",
-        "name": "Osnutek zapisnika 21. redna seja 1. 4. 2026.docx",
-        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+        "name": "Uradni zapisnik seje",
+        "note": "Objavljeni zapisnik"
       }
     ]
   },
@@ -1149,7 +1149,7 @@
     "name": "22. redna seja",
     "kind": "regular",
     "start": "2026-05-20T17:00",
-    "has_minutes_link": false,
+    "has_minutes_link": true,
     "agenda": [
       "Otvoritev seje in ugotovitev sklepčnosti",
       "Pregled realizacije sklepov ter potrditev zapisnika:",
@@ -1184,8 +1184,8 @@
       },
       {
         "url": "https://www.komen.si/mma/Osnutek_zapisnika_22._redna_seja_20.5...docx/2026061109242730/?m=1781162667",
-        "name": "Osnutek zapisnika 22. redna seja 20.5...docx",
-        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+        "name": "Uradni zapisnik seje",
+        "note": "Objavljeni zapisnik"
       }
     ]
   },
@@ -1242,7 +1242,8 @@
     "name": "24. redna seja",
     "kind": "regular",
     "start": "2026-07-29T17:00",
-    "has_minutes_link": false,
+    "has_minutes_link": true,
+    "minutes_status": "draft",
     "agenda": [
       "Otvoritev seje in ugotovitev sklepčnosti",
       "Pregled realizacije sklepov ter potrditev zapisnika 23. redne seje občinskega sveta z dne 22. 6. 2026",
@@ -1267,8 +1268,8 @@
       },
       {
         "url": "https://www.komen.si/mma/Osnutek_zapisnika__redna_seja_29.7.2026.docx/2026091813251852/?m=1789730718",
-        "name": "Osnutek zapisnika, redna seja 29.7.2026.docx",
-        "note": "Osnutek zapisnika iz gradiva poznejše seje"
+        "name": "Objavljeni osnutek zapisnika 24. redne seje; potrditev ni dokazana",
+        "note": "Objavljeni osnutek zapisnika; potrditev ni dokazana"
       }
     ]
   },
@@ -1278,6 +1279,7 @@
     "kind": "regular",
     "start": "2026-09-29T17:00",
     "has_minutes_link": false,
+    "minutes_status": "missing",
     "agenda": [
       "Otvoritev seje in ugotovitev sklepčnosti",
       "Pregled realizacije sklepov ter potrditev zapisnika 24. redne seje občinskega sveta z dne 29. 7. 2026",
@@ -1300,6 +1302,26 @@
         "url": "https://www.komen.si/mma/Sklic_25._redne_seje_29.9.2026.pdf/2026091813255737/?m=1789730757",
         "name": "Sklic 25. redne seje 29.9.2026.pdf",
         "note": "Sklic oziroma sprememba dnevnega reda"
+      }
+    ],
+    "published_acts": [
+      {
+        "agenda_order": 4,
+        "url": "https://pisrs.si/api/uradni-list/objava/u20261716.pdf",
+        "name": "Sprejeti odlok o razglasitvi Zadružnega doma — Uradni list RS",
+        "note": "Uradna objava potrjuje sprejetje na 25. redni seji; seštevka glasov ne navaja."
+      },
+      {
+        "agenda_order": 5,
+        "url": "https://pisrs.si/api/uradni-list/objava/u20261638.pdf",
+        "name": "Sprejeti odlok o kategorizaciji občinskih cest — Uradni list RS",
+        "note": "Uradna objava potrjuje sprejetje na 25. redni seji; seštevka glasov ne navaja."
+      },
+      {
+        "agenda_order": 6,
+        "url": "https://www.komen.si/mma/Sklep_o_ukinitvi_statusa_JD_k.o.___tanjel.pdf/2026102112461415/?m=1792579574",
+        "name": "Sprejeti sklep o ukinitvi javnega dobra za parcelo 949/13",
+        "note": "Uradna objava občine potrjuje sprejetje na 25. redni seji; seštevka glasov ne navaja."
       }
     ]
   }

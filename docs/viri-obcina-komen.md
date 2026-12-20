@@ -104,6 +104,14 @@ Ukaz izpiše vrstico `PARLASITE_ARCHIVED_COUNCIL_TERMS=…`. Vstavi jo v lokalni
 z `docker compose up -d --force-recreate parlasite`. Izbirnik prikaže samo
 uvožene mandate in ne preklaplja podatkov o sejah, glasovanjih ali odlokih.
 
+Isti ukaz uvozi tudi preverjena delovna telesa za mandat 2022–2026. Posnetek
+[`komen_working_bodies_2022_2026.json`](../parladata/scripts/komen_working_bodies_2022_2026.json)
+hrani sestavo, uradne strani teles in sklepe o imenovanju: [1. seja (14. 12. 2022)](https://www.komen.si/mma/Zapisnik_1._redne_seje_14.12.2022.pdf/2023021517233161/?m=1676478211),
+[2. seja (15. 2. 2023)](https://www.komen.si/mma/ZAPISNIK_2._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_15.2.2023.pdf/2023040516415431/?m=1680705714)
+in [11. seja (11. 9. 2024; zamenjava)](https://www.komen.si/mma/Zapisnik__11._redna..pdf/2024120512495378/?m=1733399393).
+Ponovni zagon istega ukaza posodobi datume članstev, ne podvaja organizacij,
+članstev ali virov.
+
 ## Kandidatne liste pred letom 2010
 
 - **1998–2002:** vseh 13 povezav med svetnikom in listo je navedenih v
@@ -234,6 +242,11 @@ Pri [sklicu 25. redne seje](https://www.komen.si/novice/seje-obcinskega-sveta/20
 priloga [»zapisnik 3. dopisne seje«](https://www.komen.si/mma/zapisnik_3._dopisne_seje.pdf/2026092407400225/?m=1790228402)
 pripada Komisiji za mandatna vprašanja, volitve in imenovanja (23. 9. 2026),
 ne občinskemu svetu. Zato je ne štejemo med zapisnike sej občinskega sveta.
+Za 25. redno sejo so bili posebej najdeni in k točkam 4–6 dodani
+[sprejeti odlok o Zadružnem domu](https://pisrs.si/api/uradni-list/objava/u20261716.pdf),
+[sprejeti odlok o kategorizaciji cest](https://pisrs.si/api/uradni-list/objava/u20261638.pdf) in
+[sprejeti sklep za parcelo 949/13](https://www.komen.si/novice/objave/2026102112463539/sklep-o-ukinitvi-statusa-jd-parcela-949-13-k-o-stanjel/).
+Objave potrjujejo sprejetje aktov, ne seštevka glasov ali svetniških vprašanj.
 
 #### Drugi pregled uradnih zapisnikov
 
@@ -303,6 +316,9 @@ Na **7. dopisni** prikažemo število pravočasnih glasovalcev, ne fizične
 prisotnosti. Imenske podatke ob odprtju smo dodali tudi na **17., 14. in 13.
 redni** seji. Na 14. seji sta posebej zapisana začasna odhoda in vrnitvi.
 Prisotnost ne pomeni, da je oseba glasovala pri vseh točkah.
+Na profilu svetnika so po sejah prikazani samo izrecno poimensko navedeni
+prisotni ob odprtju ali odsotni iz zapisnika. Manjkajoč zapis ni odsotnost.
+Pri dopisnih sejah skupni seštevek ne pove, kdo je glasoval.
 
 Vir za ponovni uvoz: [`komen_attendance_2022_2026.json`](../parladata/scripts/komen_attendance_2022_2026.json).
 
@@ -376,12 +392,43 @@ Vir za ponovni uvoz: [`komen_attendance_2022_2026.json`](../parladata/scripts/ko
   soglasnih izidov (13 za), podatki o 13 prisotnih in uradni zaključek seje
   ob 17.35. [Uradni PDF](https://www.komen.si/mma/Zapisnik_1._redne_seje_14.12.2022.pdf/2023021517233161/?m=1676478211).
 
-Zaključen je pregled vseh **20 najdenih končnih zapisnikov** iz 35 občinskih
-objav v mandatu. V aplikaciji je **193 povzetih sklepov, 154 strukturiranih
-skupnih izidov in 20 evidenc udeležbe**. Delni izidi, potrjeni popravki in
+Zaključen je pregled **34 od 35 sej** z objavljenim zapisnikom ali osnutkom iz
+gradiva poznejše seje. **25. redna seja** je edina brez najdenega zapisnika;
+osnutek **24. redne seje** je objavljen pri gradivu **25. redne seje**, ne pa
+javni zapisnik 25. seje. Zato brez javnega zapisnika 25. seje ni neodvisnega dokaza
+rezultata potrditve. V aplikaciji je **346 povzetih sklepov, 284
+strukturiranih skupnih izidov in 34 evidenc udeležbe**. Delni izidi, potrjeni popravki in
 nesklepčnost so zapisani v povzetkih in niso dodatna strukturirana glasovanja.
-V uvoženih virih ni bilo poimenskih izidov. Za druge seje ostanejo sklici,
-gradivo in stanje zapisnika v tabeli; iz osnutkov nismo privzeli končnih izidov.
+V uvoženih virih ni bilo poimenskih izidov. Osnutki so uporabljeni kot uradno
+objavljeno gradivo, ne predstavljajo pa nujno končno potrjenega besedila.
+Pri **20. redni seji** ima dokument o potrditvi očitno napačno številko seje;
+datum, vsebina in povezava v gradivu so razlog, da vsebine nismo zavrgli.
+
+#### Ponovni pregled pokritosti mandata
+
+- Vse tri strani občinskega arhiva se ujemajo s 35 uvoženimi sejami. V bazi
+  se s podatkovnimi predlogami ujemajo tudi vrstni red 326 predlaganih točk,
+  284 skupnih izidov in 34 evidenc udeležbe. Predlagani dnevni red ni nujno
+  enak sprejetemu.
+- Dopolnitev iz občinskih objav je dodala 893 novih povezav. Skupaj je v
+  [`komen_materials_2022_2026.json`](../parladata/scripts/komen_materials_2022_2026.json)
+  957 povezav do priponk vseh 35 sej, od tega 741 pri posameznih točkah.
+  Števec vključuje ponovljene objave, vzporedne formate in osnutke. Pri
+  [25. redni seji](/seja/36/dnevni-red) je 20 priponk pri točkah 2 in 4–8.
+  Sklic in ločeno gradivo odbora sta med gradivi seje. Gradiva brez potrjene
+  točke ostanejo pod »Drugo gradivo seje«. Splošni zapisnik se ne podvaja
+  pri vsaki točki.
+- Uporabi `python scripts/collect_komen_materials.py --output /tmp/komen-gradiva.json`
+  iz imenika `parladata` za nov posnetek. Skripta primerja številko in naslov
+  točke z uvoženim dnevnim redom ter ne spreminja baze. Pred zamenjavo
+  posnetka preglej razlike, zlasti gradiva pri naknadno dodanih točkah.
+- V [`komen_questions_2022_2026.json`](../parladata/scripts/komen_questions_2022_2026.json)
+  je 194 preverjenih vnosov (vprašanj in pobud iz 23 sej), od tega 74 z virom
+  za odgovor. Pri ciljnih poznejših gradivih so vključeni samo jasno poimensko
+  pripisani vnosi iz namenske točke; običajna razprava pri drugih točkah ni
+  šteta. Prikaz zato ni popolna statistika mandata. Na
+  arhivskih profilih se za vprašanja uporabi konec mandata, ne datum začetne
+  sestave sveta. Odgovor ohrani svoj datum in vir, tudi če je bil podan pozneje.
 
 ### Osnovne informacije na prvi strani
 

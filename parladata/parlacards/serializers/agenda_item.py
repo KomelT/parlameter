@@ -97,7 +97,11 @@ class AgendaItemsSerializer(CommonCachableSerializer):
         times = [instance.updated_at]
 
         last_document = (
-            Link.objects.filter(agenda_item__session=instance)
+            Link.objects.filter(
+                Q(session=instance)
+                | Q(agenda_item__session=instance)
+                | Q(motion__session=instance)
+            )
             .order_by("updated_at")
             .last()
         )

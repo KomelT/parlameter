@@ -62,6 +62,16 @@ class SessionSerializer(CommonCachableSerializer):
     def get_has_votes(self, session):
         return Vote.objects.filter(motion__session=session).exists()
 
+    def get_minutes_status(self, session):
+        if session.links.filter(
+            Q(note__icontains="osnutek zapisnika")
+            | Q(name__icontains="osnutek zapisnika")
+        ).exists():
+            return "draft"
+        if session.in_review:
+            return "missing"
+        return "confirmed"
+
     def get_joint_data(self, session):
         if session.is_joint_session:
             return SessionJointPartSerializer(
@@ -88,3 +98,4 @@ class SessionSerializer(CommonCachableSerializer):
     has_minutes = serializers.SerializerMethodField()
     has_legislation = serializers.SerializerMethodField()
     has_votes = serializers.SerializerMethodField()
+    minutes_status = serializers.SerializerMethodField()

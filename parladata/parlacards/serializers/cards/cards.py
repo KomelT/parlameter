@@ -81,6 +81,7 @@ from parlacards.serializers.vote import (
     ToolsUnitySerializer,
     VoteSerializer,
 )
+from parlacards.attendance import STATUS_ORDER, classify_attendance
 from parlacards.serializers.voting_distance import (
     GroupVotingDistanceSerializer,
     VotingDistanceSerializer,
@@ -103,6 +104,7 @@ from parladata.models.person import Person
 from parladata.models.public_question import PublicPersonQuestion
 from parladata.models.question import Question
 from parladata.models.speech import Speech
+from parladata.models.session import Session
 from parladata.models.vote import Vote
 
 
@@ -124,6 +126,16 @@ class PersonCardSerializer(PersonScoreCardSerializer):
         if self.context.get("GET", {}).get("include_council_mandates") == "true":
             terms = self.get_council_mandates(memberships)
             results["council_mandates"] = terms
+            if self.playing_field.classification == "house":
+                results["council_attendance"] = self.get_council_attendance(person)
+                results["council_activity_through"] = (
+                    self.mandate.ending.date().isoformat() if self.mandate.ending else None
+                )
+                results["has_named_council_votes"] = Vote.objects.filter(
+                    motion__session__mandate=self.mandate,
+                    motion__session__organizations=self.playing_field,
+                    ballots__personvoter__isnull=False,
+                ).exists()
             recorded_mandates = len(terms)
         else:
             recorded_mandates = (
@@ -132,6 +144,37 @@ class PersonCardSerializer(PersonScoreCardSerializer):
         if recorded_mandates:
             results["number_of_mandates"] = recorded_mandates
         return results
+
+    def get_council_attendance(self, person, whole_mandate=False):
+        cutoff = min(
+            self.mandate.ending
+            if whole_mandate and self.mandate.ending
+            else self.context["request_date"],
+            datetime.now(),
+        )
+        sessions = (
+            Session.objects.filter(
+                mandate=self.mandate,
+                organizations=self.playing_field,
+                start_time__lte=cutoff,
+            )
+            .order_by("-start_time", "-pk")
+            .values("id", "name", "start_time", "minutes_attendance")
+        )
+        records = []
+        for session in sessions:
+            evidence = session.pop("minutes_attendance") or {}
+            name = person.versionable_property_value_on_date(
+                person, "PersonName", session["start_time"]
+            )
+            if not name:
+                continue
+            statuses, _ = classify_attendance(evidence, [name])
+            status = statuses[name]
+            if status != "unknown":
+                records.append({**session, "status": status})
+        return records
+
 
     def get_council_mandates(self, memberships):
         memberships = memberships.select_related("mandate", "on_behalf_of").order_by(
@@ -162,8 +205,50 @@ class PersonCardSerializer(PersonScoreCardSerializer):
         return list(terms.values())
 
 
+class PersonSessionAttendanceCardSerializer(PersonCardSerializer):
+    def __init__(self, person, *args, **kwargs):
+        super().__init__(person, *args, **kwargs)
+        mandate_id = self.context.get("GET", {}).get("siteMandate")
+        if not mandate_id:
+            return
+        membership = (
+            PersonMembership.objects.filter(
+                member=person,
+                mandate_id=mandate_id,
+                role="voter",
+                organization__classification="house",
+            )
+            .select_related("mandate", "organization")
+            .order_by("start_time", "id")
+            .first()
+        )
+        if membership:
+            self.mandate = membership.mandate
+            self.playing_field = membership.organization
+            self.context["playing_field"] = self.playing_field
+
+    def get_results(self, person):
+        totals = {"present": 0, "partial": 0, "absent": 0}
+        for record in self.get_council_attendance(person, whole_mandate=True):
+            totals[record["status"]] += 1
+        return totals
+
+
 class PersonAvgSpeechesPerSessionCardSerializer(PersonScoreCardSerializer):
     results = ScoreSerializerField(property_model_name="PersonAvgSpeechesPerSession")
+
+
+class PersonCouncilMandatesCardSerializer(PersonCardSerializer):
+    def get_results(self, person):
+        memberships = PersonMembership.valid_before(
+            self.context["request_date"]
+        ).filter(
+            member=person,
+            organization=self.playing_field,
+            organization__classification="house",
+            role="voter",
+        )
+        return self.get_council_mandates(memberships)
 
 
 class PersonVoteAttendanceCardSerializer(PersonScoreCardSerializer):
@@ -778,6 +863,62 @@ class SessionGroupAttendanceCardSerializer(SessionScoreCardSerializer):
             attendances, many=True, context=self.context
         )
         return attendance_serializer.data
+
+
+class SessionAttendanceCardSerializer(SessionScoreCardSerializer):
+    def get_results(self, session):
+        council = session.organizations.filter(classification="house").first()
+        if not council or not session.minutes_attendance:
+            return {"people": [], "groups": []}
+        memberships = list(
+            PersonMembership.valid_at(session.start_time)
+            .filter(organization=council, mandate=session.mandate, role="voter")
+            .select_related("member", "on_behalf_of")
+        )
+        memberships_by_person = {}
+        for membership in memberships:
+            memberships_by_person.setdefault(membership.member_id, membership)
+        people = list(memberships_by_person.values())
+        names = [
+            p.member.versionable_property_value_on_date(
+                p.member, "PersonName", session.start_time
+            )
+            for p in people
+        ]
+        statuses, _ = classify_attendance(session.minutes_attendance, names)
+        serialized_people = []
+        for membership, name in zip(people, names):
+            person = CommonPersonSerializer(
+                membership.member, context=self.context
+            ).data
+            person["id"] = membership.member_id
+            # CommonPersonSerializer deliberately only exposes slugs for the
+            # currently active mandate.  Attendance is historical, so the
+            # membership that put this person in this session is the source
+            # of truth for the profile link.
+            person["slug"] = membership.member.slug
+            person["status"] = statuses[name]
+            person["name"] = name
+            if person["status"] == "partial":
+                person["reason"] = session.minutes_attendance.get("partial_reasons", {}).get(name)
+            serialized_people.append(person)
+        serialized_people.sort(key=lambda p: (STATUS_ORDER.index(p["status"]), p["name"]))
+        groups = {}
+        memberships_by_id = {membership.member_id: membership for membership in people}
+        for person in serialized_people:
+            membership = memberships_by_id[person["id"]]
+            group = membership.on_behalf_of
+            key = group.pk if group else None
+            bucket = groups.setdefault(key, {
+                "name": group.name if group else "Nepovezani",
+                "acronym": group.acronym if group else None,
+                "slug": group.slug if group else None,
+                "members": [],
+                **{status: [] for status in STATUS_ORDER},
+            })
+            bucket["members"].append(person)
+            bucket[person["status"]].append(person)
+        return {"people": serialized_people, "groups": list(groups.values())}
 
 
 class SessionSpeechesCardSerializer(SessionScoreCardSerializer):

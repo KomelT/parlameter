@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Komisija za mandatna vprašanja, volitve in imenovanja",
+    "classification": "commission",
+    "url": "https://www.komen.si/organi-obcine/obcinski-svet/komisija-za-mandatna-vprasanja--volitve-in-imenovanja/",
+    "appointed": "2022-12-14",
+    "source": "https://www.komen.si/mma/Zapisnik_1._redne_seje_14.12.2022.pdf/2023021517233161/?m=1676478211",
+    "president": "David Zega",
+    "members": ["Goran Živec", "Stojan Kosmina"]
+  },
+  {
+    "name": "Odbor za negospodarstvo in družbene dejavnosti",
+    "classification": "committee",
+    "url": "https://www.komen.si/organi-obcine/obcinski-svet/odbor-za-negospodarstvo-in-druzbene-dejavnosti/",
+    "appointed": "2023-02-15",
+    "source": "https://www.komen.si/mma/ZAPISNIK_2._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_15.2.2023.pdf/2023040516415431/?m=1680705714",
+    "president": "Urban Grmek Masič",
+    "members": ["Dunja Peric", "Metka Zver", "Denis Rebula", "Marjan Mržek"]
+  },
+  {
+    "name": "Odbor za gospodarstvo, okolje in prostor ter gospodarske javne službe",
+    "classification": "committee",
+    "url": "https://www.komen.si/organi-obcine/obcinski-svet/odbor-za-gospodarstvo--okolje-in-prostor-ter-gospodarske-javne-sluzbe/",
+    "appointed": "2023-02-15",
+    "source": "https://www.komen.si/mma/ZAPISNIK_2._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_15.2.2023.pdf/2023040516415431/?m=1680705714",
+    "president": "Bojan Žlebnik",
+    "members": ["David Zega", "Ivo Kobal", "Dalibor Kosmina", "Tomaž Zver"],
+    "replacements": [
+      {
+        "outgoing": "Dalibor Kosmina",
+        "incoming": "Andrej Malgaj",
+        "last_day": "2024-09-10",
+        "confirmed": "2024-09-11",
+        "source": "https://www.komen.si/mma/Zapisnik__11._redna..pdf/2024120512495378/?m=1733399393"
+      }
+    ]
+  },
+  {
+    "name": "Odbor za proračun, finance, premoženjske in splošne zadeve",
+    "classification": "committee",
+    "url": "https://www.komen.si/organi-obcine/obcinski-svet/odbor-za-proracun--finance--premozenjske-in-splosne-zadeve/",
+    "appointed": "2023-02-15",
+    "source": "https://www.komen.si/mma/ZAPISNIK_2._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_15.2.2023.pdf/2023040516415431/?m=1680705714",
+    "president": "Damjan Grmek",
+    "members": ["Jožef Strnad", "Alenka Tavčar", "Ivan Žvokelj", "Marinka Žlebnik"]
+  },
+  {
+    "name": "Odbor za kmetijstvo, turizem, medobčinske in mednarodne odnose",
+    "classification": "committee",
+    "url": "https://www.komen.si/organi-obcine/obcinski-svet/odbor-za-kmetijstvo--turizem--medobcinske-in-mednarodne-odnose/",
+    "appointed": "2023-02-15",
+    "source": "https://www.komen.si/mma/ZAPISNIK_2._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_15.2.2023.pdf/2023040516415431/?m=1680705714",
+    "president": "Marko Bandelli",
+    "members": ["Damjan Grmek", "Adrijana Konjedič", "Evgen Kavčič", "Miroslav Prodnik"]
+  },
+  {
+    "name": "Statutarno-pravna komisija",
+    "classification": "commission",
+    "url": "https://www.komen.si/organi-obcine/obcinski-svet/statutarno---pravna-komisija/",
+    "appointed": "2023-02-15",
+    "source": "https://www.komen.si/mma/ZAPISNIK_2._REDNE_SEJE_OBCINSKEGA_SVETA_Z_DNE_15.2.2023.pdf/2023040516415431/?m=1680705714",
+    "president": "Stojan Kosmina",
+    "members": ["Martina Suban", "Goran Živec"]
+  }
+]

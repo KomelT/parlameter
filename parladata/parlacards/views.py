@@ -48,6 +48,7 @@ from parlacards.serializers.cards import (
     PersonBallotCardSerializer,
     PersonCardSerializer,
     PersonMediaReportsCardSerializer,
+    PersonCouncilMandatesCardSerializer,
     PersonMembershipCardSerializer,
     PersonMonthlyVoteAttendanceCardSerializer,
     PersonNumberOfQuestionsCardSerializer,
@@ -55,11 +56,13 @@ from parlacards.serializers.cards import (
     PersonSpeechesCardSerializer,
     PersonTfidfCardSerializer,
     PersonVoteAttendanceCardSerializer,
+    PersonSessionAttendanceCardSerializer,
     PublicPersonQuestionCardSerializer,
     QuoteCardSerializer,
     RootGroupBasicInfoCardSerializer,
     SearchDropdownSerializer,
     SessionAgendaItemCardSerializer,
+    SessionAttendanceCardSerializer,
     SessionGroupAttendanceCardSerializer,
     SessionLegislationCardSerializer,
     SessionMinutesCardSerializer,
@@ -285,6 +288,13 @@ class LeastVotesInCommon(CardView):
     thing = Person
     card_serializer = LeastVotesInCommonCardSerializer
 
+class PersonCouncilMandates(CardView):
+    """Council mandates held by a person."""
+
+    thing = Person
+    card_serializer = PersonCouncilMandatesCardSerializer
+
+
 
 class PersonMembership(CardView):
     """
@@ -338,6 +348,13 @@ class PersonVoteAttendance(CardView):
 
     thing = Person
     card_serializer = PersonVoteAttendanceCardSerializer
+
+
+class PersonSessionAttendance(CardView):
+    """Attendance at council sessions."""
+
+    thing = Person
+    card_serializer = PersonSessionAttendanceCardSerializer
 
 
 class PersonMonthlyVoteAttendance(CardView):
@@ -543,6 +560,11 @@ class SessionMinutesView(CardView):
 class SessionGroupAttendance(CardView):
     thing = Session
     card_serializer = SessionGroupAttendanceCardSerializer
+
+
+class SessionAttendance(CardView):
+    thing = Session
+    card_serializer = SessionAttendanceCardSerializer
 
 
 class GroupMostVotesInCommon(CardView):
