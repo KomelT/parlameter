@@ -22,10 +22,6 @@
         <% }); %>
         <h3><%- slovenianDate(session.start_time) %></h3>
       </div>
-      <% if (session.minutes_attendance) { %>
-        <%- await include('./_attendance.ejs', { attendance: session.minutes_attendance }) %>
-      <% } %>
-
       <div class="group-container-menu">
         <ul class="clearfix">
           <% if (session.has_legislation && !lang.startsWith('sl-obcina')) { %>
@@ -33,6 +29,9 @@
           <% } %>
           <% if (session.has_agenda_items) { %>
             <li><a href="/<%- sm.session.base %>/<%- session.id %>/<%- sm.session.agenda %>" class="<%- activeTab === 'dnevni-red' ? 'active' : '' %> nav-icon nav-icon-overview"><%- i18n('general.agenda') %></a></li>
+          <% } %>
+          <% if (lang === 'sl-obcina-komen' && sm.session.attendance && session.minutes_attendance) { %>
+            <li><a href="/<%- sm.session.base %>/<%- session.id %>/<%- sm.session.attendance %>" class="<%- activeTab === 'prisotnost' ? 'active' : '' %> nav-icon nav-icon-user"><span class="glyphicon glyphicon-user" aria-hidden="true"></span><%- i18n('general.attendance') %></a></li>
           <% } %>
           <% if (session.has_votes) { %>
           <li><a href="/<%- sm.session.base %>/<%- session.id %>/<%- sm.session.otherVotings %>" class="<%- activeTab === 'glasovanja' ? 'active' : '' %> nav-icon nav-icon-votings"><%- i18n('general.other_votings') %></a></li>

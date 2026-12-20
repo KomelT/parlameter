@@ -43,6 +43,7 @@
         "otherVotings": "glasovanja",
         "transcript": "transkript",
         "agenda": "dnevni-red",
+        "attendance": "prisotnost",
         "vote": "glasovanje",
         "minutes": "zapisnik"
     }

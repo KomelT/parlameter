@@ -62,6 +62,7 @@ export default {
 
     const sessionDocuments = cardData?.data?.results?.documents || [];
     const isKomen = this.$i18n.locale === 'sl-obcina-komen';
+    const agendaItems = cardData?.data?.results?.agenda_items || [];
     const officialNotice = isKomen
       ? sessionDocuments.find((link) =>
           link.url?.startsWith(
@@ -72,7 +73,7 @@ export default {
 
     return {
       session: cardData?.data?.session || {},
-      agendaItems: cardData?.data?.results?.agenda_items || [],
+      agendaItems,
       officialNotice,
       documents: isKomen ? [] : sessionDocuments,
     };

@@ -129,6 +129,9 @@ function getCardDataUrl(cardName, id, date, state) {
   if (date) {
     searchParams.set('date', date);
   }
+  if (state?.siteMandate) {
+    searchParams.set('siteMandate', state.siteMandate);
+  }
 
   if (cardName === 'misc/last-session' && state?.mandate) {
     searchParams.set('mandate', state.mandate);

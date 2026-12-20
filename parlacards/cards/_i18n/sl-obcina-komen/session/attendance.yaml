@@ -1,0 +1,15 @@
+card:
+  title: Prisotnost svetnikov
+  councillors: Prisotnost svetnikov
+  groups: Prisotnost svetniških skupin
+  info: >-
+    # Prisotnost svetnikov po uradnem zapisniku seje.
+
+
+    Prikaz uporablja samo izrecne poimenske podatke iz zapisnika. Iz skupnega
+    števila prisotnih ne sklepamo, kdo je bil odsoten.
+attendance:
+  absent: Odsoten
+  partial: Delno
+  present: Prisoten
+  unknown: Ni dovolj podatkov

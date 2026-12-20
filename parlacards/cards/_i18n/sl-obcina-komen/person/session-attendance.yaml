@@ -1,0 +1,13 @@
+card:
+  title: Udeležba na sejah
+  info: >-
+    # Udeležba svetnika_ce na sejah občinskega sveta v izbranem mandatu.
+
+
+    Prikaz uporablja samo izrecne poimenske podatke iz uradnih zapisnikov.
+    Seje brez poimenskih podatkov niso štete kot odsotnosti. Delna prisotnost
+    pomeni, da je svetnik_ca na sejo zamudil_a ali jo predčasno zapustil_a.
+attendance:
+  present: Prisoten
+  partial: Delno
+  absent: Odsoten

@@ -177,6 +177,33 @@ const renderAgenda = async (render, req, res, next) => {
   }
 };
 
+const renderAttendance = async (render, req, res, next) => {
+  const sesData = await getNewData(req.params.id);
+  if (
+    !sesData ||
+    (res.locals.lang || locale) !== 'sl-obcina-komen' ||
+    !sm.session.attendance ||
+    !sesData.session.minutes_attendance
+  ) {
+    next();
+    return;
+  }
+
+  render('seja/prisotnost', {
+    ogImageUrl: getOgImageUrl('circle', {
+      title: `${i18n('titles.session')} - ${i18n('titles.attendance')}`,
+      h1: sesData.session.name,
+      h2: slovenianDate(sesData.session.start_time),
+      icon: `${urls.cdn}/icons/${sessionClassification(sesData.session.classification).icon}.svg`,
+    }),
+    activeMenu: 'session',
+    pageTitle: `${i18n('titles.session')} - ${i18n('titles.attendance')}`,
+    activeTab: 'prisotnost',
+    sessionIcon: `${urls.cdn}/icons/${sessionClassification(sesData.session.classification).icon}.svg`,
+    ...sesData,
+  });
+};
+
 const renderTranscript = async (render, req, res, next) => {
   const sesData = await getNewData(req.params.id);
   if (sesData) {
@@ -303,6 +330,9 @@ router.get('/:id', ar(renderDynamic));
 router.get(`/:id/${sm.session.legislation}`, ar(renderLegislation));
 router.get(`/:id/${sm.session.otherVotings}`, ar(renderVotes));
 router.get(`/:id/${sm.session.agenda}`, ar(renderAgenda));
+if (sm.session.attendance) {
+  router.get(`/:id/${sm.session.attendance}`, ar(renderAttendance));
+}
 router.get(`/:id/${sm.session.transcript}`, ar(renderTranscript));
 router.get(`/:id/${sm.session.minutes}`, ar(renderMinutes));
 router.get(`/:id/${sm.session.vote}/:motionId`, ar(renderMotion));

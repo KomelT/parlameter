@@ -229,6 +229,7 @@ date: Datum
 start-date: Datum začetka
 end-date: Datum konca
 missing-date: Brez datuma
+answer-source: Vir odgovora
 legislation: Odloki in akti
 laws: Odloki
 acts: Akti
@@ -427,6 +428,15 @@ deputy-member--f: Nadomestna članica
 number-of-seats: "Število svetniških sedežev"
 contact: "Kontakt"
 mp: Svetnik/-ka
+attendance:
+  absent: Odsoten/-na
+  partial: Delna prisotnost
+  present: Prisoten/-na
+  unknown: Ni dovolj podatkov
+card:
+  attendance: Prisotnost svetnikov
+  councillors: Prisotnost svetnikov
+  groups: Prisotnost svetniških skupin
 addressee: Naslovljenec/-ka
 analysis-texts--party:
   seat_count:

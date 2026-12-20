@@ -7,6 +7,13 @@
   </div>
   <div v-if="showAnswer" class="answer">
     <p>{{ authors }} {{ event.answer.text }}</p>
+    <a
+      v-if="event.answer.url && $te('answer-source')"
+      :href="event.answer.url"
+      target="_blank"
+      rel="noopener noreferrer"
+      >{{ $t('answer-source') }}</a
+    >
   </div>
 </template>
 

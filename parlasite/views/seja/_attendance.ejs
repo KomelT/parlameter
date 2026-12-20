@@ -1,5 +1,12 @@
-<details class="session-minutes-attendance">
-  <summary><%= i18n('general.minutes-attendance') %></summary>
+<section id="session-attendance" class="session-minutes-attendance" aria-labelledby="session-attendance-heading">
+  <h2 id="session-attendance-heading"><%= i18n('general.attendance') %></h2>
+  <% let officialSource = false; %>
+  <% if (typeof attendance.source === 'string') { %>
+    <% try { const sourceUrl = new URL(attendance.source); officialSource = sourceUrl.protocol === 'https:' && (sourceUrl.hostname === 'www.komen.si' || sourceUrl.hostname === 'komen.si'); } catch (error) { officialSource = false; } %>
+  <% } %>
+  <% if (officialSource) { %>
+    <p><a href="<%= attendance.source %>" target="_blank" rel="noopener noreferrer"><%= i18n('council_archive.attendance-source') %></a></p>
+  <% } %>
   <% if (typeof attendance.opening_count === 'number') { %>
     <p><strong><%= i18n('general.minutes-attendance-opening', { count: attendance.opening_count }) %></strong></p>
   <% } %>
@@ -22,4 +29,4 @@
       <% } %>
     </ul>
   <% } %>
-</details>
+</section>
