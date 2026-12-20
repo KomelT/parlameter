@@ -4,6 +4,7 @@
 
 <div class="row about-wrapper">
   <div class="col-md-6" id="about">
+    <h1 class="h3"><%= i18n('landing.selected-mandate', { mandate: selectedMandate.name }) %></h1>
     <div class="lead-text-container">
       <a href="<%- sm.landing.about %>" target="_blank" rel="noopener noreferrer">
         <span class="lead-text">
@@ -76,7 +77,11 @@
     <%# fetchCard('/misc/promoted-legislation/', rootOrgId) %>
   </div>
   <div class="col-md-12">
-    <%- fetchCard('/misc/last-session/', rootOrgId, { mandate: mandateId }) %>
+    <% if (selectedMandate.date && !selectedMandate.hasSessions) { %>
+      <h2><%= i18n('landing.no-archived-sessions', { mandate: selectedMandate.name }) %></h2>
+    <% } else { %>
+      <%- fetchCard('/misc/last-session/', rootOrgId, { mandate: mandateId }) %>
+    <% } %>
   </div>
 </div>
 

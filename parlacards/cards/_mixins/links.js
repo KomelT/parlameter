@@ -2,6 +2,13 @@ import { SPEECHES_PER_PAGE } from '@/_helpers/constants.js';
 
 export default {
   methods: {
+    withSiteMandate(url) {
+      const { cardState } = this.$root.$options.contextData;
+      if (!cardState?.siteMandate) return url;
+      const result = new URL(url);
+      result.searchParams.set('mandat', cardState.siteMandate);
+      return result.toString();
+    },
     getLeaderLink() {
       const { urls, siteMap: sm } = this.$root.$options.contextData;
       return `${urls.site}/${sm.member.leaderBase}`;
@@ -38,7 +45,9 @@ export default {
         return null;
       }
       const { urls, siteMap: sm } = this.$root.$options.contextData;
-      return `${urls.site}/${sm.member.base}/${person.slug}`;
+      return this.withSiteMandate(
+        `${urls.site}/${sm.member.base}/${person.slug}`,
+      );
     },
     getPersonPortrait(person) {
       const { urls } = this.$root.$options.contextData;
@@ -49,7 +58,9 @@ export default {
         return null;
       }
       const { urls, siteMap: sm } = this.$root.$options.contextData;
-      return `${urls.site}/${sm.party.base}/${party.slug}`;
+      return this.withSiteMandate(
+        `${urls.site}/${sm.party.base}/${party.slug}`,
+      );
     },
     getSessionLink(session) {
       const { urls, siteMap: sm } = this.$root.$options.contextData;
@@ -107,7 +118,7 @@ export default {
       ]
         .filter(Boolean)
         .join('&');
-      return `${url}/?${query}`;
+      return this.withSiteMandate(`${url}/?${query}`);
     },
     getLegislationLink(legislation) {
       const { urls, siteMap: sm } = this.$root.$options.contextData;

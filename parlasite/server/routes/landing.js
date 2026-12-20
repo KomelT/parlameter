@@ -3,11 +3,8 @@ const {
   asyncRender: ar,
   getOgImageUrl,
   getQueryParamString,
-  sentryFetch,
-  stringifyParams,
 } = require('../utils');
 const { i18n } = require('../server');
-const { councilMandates, rootOrgId, urls } = require('../../config');
 
 const sm = i18n.siteMap;
 
@@ -34,35 +31,15 @@ router.get(
 
 router.get(
   `/${sm.landing.members}`,
-  ar(async (render, req, res, next) => {
-    if (req.query.mandat != null) {
-      const archivedMandate = councilMandates.find(
-        ({ id, date }) => date && String(id) === req.query.mandat,
-      );
-      if (!archivedMandate) return next();
-
-      const params = stringifyParams({
-        id: rootOrgId,
-        date: archivedMandate.date,
-        'members:per_page': 100,
-      });
-      const response = await sentryFetch(
-        `${urls.parladata}/cards/misc/members/${params}`,
-      );
-      const { results } = await response.json();
-      render('landing/arhiv-svetnikov', {
-        activeMenu: 'mps',
-        pageTitle: `${i18n('menu.mps')} – ${archivedMandate.name}`,
-        archivedMandate,
-        members: results.members,
-      });
-      return;
-    }
-
+  ar((render, req, res) => {
+    const term = res.locals.selectedMandate;
+    const title = term.date
+      ? `${i18n('menu.mps')} – ${term.name}`
+      : i18n('menu.mps');
     render('landing/poslanci', {
-      ogImageUrl: getOgImageUrl('generic', { title: i18n('menu.mps') }),
+      ogImageUrl: getOgImageUrl('generic', { title }),
       activeMenu: 'mps',
-      pageTitle: i18n('menu.mps'),
+      pageTitle: title,
     });
   }),
 );

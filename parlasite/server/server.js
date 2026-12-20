@@ -2,6 +2,7 @@ const Sentry = require('@sentry/node');
 const ejs = require('ejs');
 const express = require('express');
 const config = require('../config');
+const { findMandate } = require('./mandates');
 const { sanitizeSlug } = require('./sanitize');
 const { i18n: _i18n, asyncRender: ar } = require('./utils');
 
@@ -32,7 +33,6 @@ function setupExpress() {
     app.locals.config = config;
     app.locals.sm = i18n.siteMap;
     app.locals.rootOrgId = config.rootOrgId;
-    app.locals.mandateId = config.mandateId;
     app.locals.newsletterSegmentId = config.newsletterSegmentId;
 
     // i18n middleware
@@ -52,6 +52,14 @@ function setupExpress() {
     });
 
     // request info middleware
+    app.use((req, res, next) => {
+      const terms = config.councilMandates;
+      res.locals.selectedMandate =
+        findMandate(terms, req.query.mandat) || terms[0];
+      res.locals.mandateId = res.locals.selectedMandate.id;
+      next();
+    });
+
     app.use((req, res, next) => {
       res.locals.request = {
         protocol: req.protocol,

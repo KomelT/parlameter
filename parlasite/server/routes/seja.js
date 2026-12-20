@@ -6,7 +6,13 @@ const {
   stringifyParams,
   sentryFetch,
 } = require('../utils');
-const { urls, locale, defaultCardDate } = require('../../config');
+const {
+  urls,
+  locale,
+  defaultCardDate,
+  councilMandates,
+} = require('../../config');
+const { findMandate } = require('../mandates');
 const { i18n } = require('../server');
 
 const sm = i18n.siteMap;
@@ -55,6 +61,7 @@ async function getNewData(id) {
         ...session,
       },
       sessionSourceLinks: links,
+      sessionMandate: findMandate(councilMandates, data.mandate?.id),
     };
   } catch (error) {
     if (error.response && [400, 404].includes(error.response.status)) {

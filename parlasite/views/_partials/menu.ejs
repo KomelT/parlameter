@@ -15,18 +15,20 @@
     <div class="container">
       <div class="menu-container">
         <div class="logo-and-mandate">
-          <a class="logo" href="/" aria-label="<%- i18n('landing.home-link-label') %>">
+          <a class="logo" href="<%= mandateHref('/') %>" aria-label="<%- i18n('landing.home-link-label') %>">
             <img class="logo-image-height" src="<%- config.urls.cdn %>/img/logo-parlameter.svg" alt="">
           </a>
           <% if (config.councilMandates.length) { %>
-          <div class="select">
-            <% const selectedTerm = typeof archivedMandate === 'undefined' ? mandateId : archivedMandate.id; %>
-            <select class="mandate-select" aria-label="<%= i18n('menu.council-mandate') %>">
-              <% for (const m of config.councilMandates) { %>
-                <% const url = `/${sm.landing.members}${m.date ? `?mandat=${encodeURIComponent(m.id)}` : ''}`; %>
-                <option value="<%= url %>" <%= String(selectedTerm) === String(m.id) ? 'selected' : '' %>><%= m.name %></option>
-              <% } %>
-            </select>
+          <div class="mandate-control">
+            <label for="council-mandate"><%= i18n('menu.mandate-label') %></label>
+            <div class="select">
+              <select id="council-mandate" class="mandate-select" aria-label="<%= i18n('menu.council-mandate') %>">
+                <% for (const m of config.councilMandates) { %>
+                  <% const url = mandateHref('/', m); %>
+                  <option value="<%= url %>" <%= String(selectedMandate.id) === String(m.id) ? 'selected' : '' %>><%= m.name %></option>
+                <% } %>
+              </select>
+            </div>
           </div>
           <% } %>
         </div>
@@ -39,14 +41,14 @@
           </a>
         </div>
         <nav aria-label="<%- i18n('menu.navigation-label') %>" class="menu">
-          <a <% if (isActiveMenu('sessions')) {    %>class="active" aria-current="page"<% } %> href="/<%- sm.landing.sessions    %>"><%- i18n('menu.sessions')    %></a>
-          <a <% if (isActiveMenu('mps')) {         %>class="active" aria-current="page"<% } %> href="/<%- sm.landing.members     %>"><%- i18n('menu.mps')         %></a>
-          <a <% if (isActiveMenu('pgs')) {         %>class="active" aria-current="page"<% } %> href="/<%- sm.landing.parties     %>"><%- i18n('menu.pgs')         %></a>
-          <a <% if (isActiveMenu('legislation')) { %>class="active" aria-current="page"<% } %> href="/<%- sm.landing.legislation %>"><%- i18n('menu.legislation') %></a>
-          <a <% if (isActiveMenu('tools')) {       %>class="active" aria-current="page"<% } %> href="/<%- sm.landing.tools       %>"><%- i18n('menu.tools')       %></a>
+          <a <% if (isActiveMenu('sessions')) {    %>class="active" aria-current="page"<% } %> href="<%= mandateHref('/' + sm.landing.sessions) %>"><%- i18n('menu.sessions')    %></a>
+          <a <% if (isActiveMenu('mps')) {         %>class="active" aria-current="page"<% } %> href="<%= mandateHref('/' + sm.landing.members) %>"><%- i18n('menu.mps')         %></a>
+          <a <% if (isActiveMenu('pgs')) {         %>class="active" aria-current="page"<% } %> href="<%= mandateHref('/' + sm.landing.parties) %>"><%- i18n('menu.pgs')         %></a>
+          <a <% if (isActiveMenu('legislation')) { %>class="active" aria-current="page"<% } %> href="<%= mandateHref('/' + sm.landing.legislation) %>"><%- i18n('menu.legislation') %></a>
+          <a <% if (isActiveMenu('tools')) {       %>class="active" aria-current="page"<% } %> href="<%= mandateHref('/' + sm.landing.tools) %>"><%- i18n('menu.tools')       %></a>
         </nav>
         <div class="open-search">
-          <a href="/<%- sm.landing.sessions %>/<%- sm.sessions.search.base %>/"><span class="glyphicon glyphicon-search" aria-hidden="true"></span><span class="sr-only"><%- i18n('menu.search') %></span></a>
+          <a href="<%= mandateHref(`/${sm.landing.sessions}/${sm.sessions.search.base}/`) %>"><span class="glyphicon glyphicon-search" aria-hidden="true"></span><span class="sr-only"><%- i18n('menu.search') %></span></a>
         </div>
       </div>
     </div>

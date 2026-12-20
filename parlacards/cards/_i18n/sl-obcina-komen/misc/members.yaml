@@ -1,7 +1,7 @@
 card:
   title: Seznam svetnikov
   info: >-
-    # Množica vseh trenutno aktivnih svetnikov, ki ustrezajo uporabniškemu vnosu.
+    # Množica svetnikov, aktivnih na presečni datum izbranega mandata, ki ustrezajo uporabniškemu vnosu.
 
 
-    Stolpec analiza izraža skupni rezultat trenutnega mandata.
+    Stolpec analiza izraža skupni rezultat izbranega mandata.

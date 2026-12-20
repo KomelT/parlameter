@@ -19,18 +19,18 @@ function isLeader(slugParam) {
 }
 
 function redirectIfLeader(req, res, next) {
-  if (isLeader(req.params.slug)) {
+  if (isLeader(req.params.slug) && !res.locals.selectedMandate.date) {
     res.redirect(`/${sm.member.leaderBase}`);
   } else {
     next();
   }
 }
 
-async function getNewData(slug, includeCouncilMandates = false) {
+async function getNewData(slug, date, includeCouncilMandates = false) {
   const id = parseInt(slug.split('-')[0], 10);
   const params = stringifyParams({
     id,
-    date: defaultCardDate || null,
+    date: date || defaultCardDate || null,
     include_council_mandates: includeCouncilMandates ? true : null,
   });
   try {
@@ -62,7 +62,11 @@ router.get(
   ['/:slug', `/:slug/${sm.member.overview}`],
   redirectIfLeader,
   ar(async (render, req, res, next) => {
-    const mpData = await getNewData(req.params.slug, true);
+    const mpData = await getNewData(
+      req.params.slug,
+      res.locals.selectedMandate.date,
+      true,
+    );
     if (mpData) {
       render('poslanec/pregled', {
         ogImageUrl: getOgImageUrl('circle', {
@@ -88,7 +92,10 @@ router.get(
   [`/:slug/${sm.member.votings}`],
   redirectIfLeader,
   ar(async (render, req, res, next) => {
-    const mpData = await getNewData(req.params.slug);
+    const mpData = await getNewData(
+      req.params.slug,
+      res.locals.selectedMandate.date,
+    );
     if (mpData) {
       render('poslanec/glasovanja', {
         ogImageUrl: getOgImageUrl('circle', {
@@ -114,7 +121,10 @@ router.get(
   [`/:slug/${sm.member.speeches}`],
   redirectIfLeader,
   ar(async (render, req, res, next) => {
-    const mpData = await getNewData(req.params.slug);
+    const mpData = await getNewData(
+      req.params.slug,
+      res.locals.selectedMandate.date,
+    );
     if (mpData) {
       render('poslanec/govori', {
         ogImageUrl: getOgImageUrl('circle', {
@@ -141,7 +151,7 @@ const leaderRouter = express.Router();
 leaderRouter.get(
   '/',
   ar(async (render, req, res, next) => {
-    const mpData = await getNewData(leaderId);
+    const mpData = await getNewData(leaderId, res.locals.selectedMandate.date);
     if (mpData) {
       render('poslanec/zupan', {
         ogImageUrl: getOgImageUrl('circle', {

@@ -5,7 +5,6 @@ const {
   getQueryParamString,
 } = require('../utils');
 const { i18n } = require('../server');
-const { councilMandates, mandateId } = require('../../config');
 
 const sm = i18n.siteMap;
 
@@ -13,18 +12,10 @@ const router = express.Router();
 
 router.get(
   '/',
-  ar((render, req, res, next) => {
-    const term = req.query.mandat;
-    if (term != null && typeof term !== 'string') return next();
-    const requestedMandate =
-      term == null
-        ? null
-        : councilMandates.find(
-            ({ id, hasSessions }) => hasSessions && String(id) === term,
-          );
-    if (term != null && !requestedMandate) return next();
-    const title = requestedMandate
-      ? `${i18n('titles.session-list')} – ${requestedMandate.name}`
+  ar((render, req, res) => {
+    const term = res.locals.selectedMandate;
+    const title = term.date
+      ? `${i18n('titles.session-list')} – ${term.name}`
       : i18n('titles.session-list');
     render('seje', {
       ogImageUrl: getOgImageUrl('generic', {
@@ -32,8 +23,6 @@ router.get(
       }),
       activeMenu: 'sessions',
       pageTitle: title,
-      mandateId: requestedMandate ? requestedMandate.id : mandateId,
-      ...(requestedMandate ? { archivedMandate: requestedMandate } : {}),
     });
   }),
 );

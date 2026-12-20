@@ -2,6 +2,8 @@
   "landing": {
     "title": "Parlameter Komen",
     "home-link-label": "Parlameter Komen – vstopna stran",
+    "selected-mandate": "Mandat {mandate}",
+    "no-archived-sessions": "Za mandat {mandate} še ni uvoženih sej.",
     "lead": "Parlameter Komen omogoča spremljanje dela Občinskega sveta Občine Komen.",
     "description": "Razišči, kdo so občinski svetniki in svetnice, katere teme obravnavajo na sejah, kako glasujejo ter katere odloke in druge akte je občina sprejela v tem mandatu. Prikaz je odvisen od razpoložljivih podatkov.",
     "search": {
@@ -52,6 +54,7 @@
     "skip-link": "Preskoči na glavno vsebino",
     "navigation-label": "Glavna navigacija",
     "council-mandate": "Mandat občinskega sveta",
+    "mandate-label": "Mandat",
     "legislation": "Odloki",
     "sessions": "Seje",
     "mps": "Svetniki",

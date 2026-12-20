@@ -12,9 +12,9 @@ const sm = i18n.siteMap;
 
 const router = express.Router();
 
-async function getNewData(slug) {
+async function getNewData(slug, date) {
   const id = parseInt(slug.split('-')[0], 10);
-  const params = stringifyParams({ id, date: defaultCardDate || null });
+  const params = stringifyParams({ id, date: date || defaultCardDate || null });
   try {
     const res = await sentryFetch(
       `${urls.parladata}/cards/group/basic-information/${params}`,
@@ -38,7 +38,10 @@ async function getNewData(slug) {
 router.get(
   ['/:slug', `/:slug/${sm.party.overview}`],
   ar(async (render, req, res, next) => {
-    const pgData = await getNewData(req.params.slug);
+    const pgData = await getNewData(
+      req.params.slug,
+      res.locals.selectedMandate.date,
+    );
     if (pgData) {
       render('poslanska-skupina/pregled', {
         ogImageUrl: getOgImageUrl('circle', {
@@ -60,7 +63,10 @@ router.get(
 router.get(
   [`/:slug/${sm.party.votings}`],
   ar(async (render, req, res, next) => {
-    const pgData = await getNewData(req.params.slug);
+    const pgData = await getNewData(
+      req.params.slug,
+      res.locals.selectedMandate.date,
+    );
     if (pgData) {
       render('poslanska-skupina/glasovanja', {
         ogImageUrl: getOgImageUrl('circle', {
@@ -82,7 +88,10 @@ router.get(
 router.get(
   [`/:slug/${sm.party.speeches}`],
   ar(async (render, req, res, next) => {
-    const pgData = await getNewData(req.params.slug);
+    const pgData = await getNewData(
+      req.params.slug,
+      res.locals.selectedMandate.date,
+    );
     if (pgData) {
       render('poslanska-skupina/govori', {
         ogImageUrl: getOgImageUrl('circle', {

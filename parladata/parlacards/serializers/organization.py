@@ -62,11 +62,12 @@ class RootOrganizationBasicInfoSerializer(CommonSerializer):
     budget = serializers.SerializerMethodField()
 
     def get_leader(self, obj):
-        people = obj.query_members_by_role(role="leader")
-        if people:
-            return CommonPersonSerializer(people.first(), context=self.context).data
-        else:
-            raise Exception(f"There`s not a leader of this organization")
+        leader = obj.query_members_by_role(
+            role="leader", timestamp=self.context["request_date"]
+        ).first()
+        if leader is None:
+            return None
+        return CommonPersonSerializer(leader, context=self.context).data
 
     def get_website(self, obj):
         website = Link.objects.filter(organization=obj, tags__name="website")

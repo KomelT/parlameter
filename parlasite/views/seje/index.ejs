@@ -1,5 +1,10 @@
 <%- await include('../_partials/header.ejs') %>
 
-<%- fetchCard('/misc/sessions/', mandateId, { generator: true, showOrganizationColumn: "secondary-only", "showExportButton": true }) %>
+<% if (selectedMandate.date && !selectedMandate.hasSessions) { %>
+  <h1><%= pageTitle %></h1>
+  <p><%= i18n('landing.no-archived-sessions', { mandate: selectedMandate.name }) %></p>
+<% } else { %>
+  <%- fetchCard('/misc/sessions/', mandateId, { generator: true, showOrganizationColumn: "secondary-only", "showExportButton": true }) %>
+<% } %>
 
 <%- await include('../_partials/footer.ejs') %>

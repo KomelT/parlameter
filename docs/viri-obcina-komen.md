@@ -45,6 +45,9 @@ Danijel Božič (2010–2014), Marko Bandelli (2014–2018; od 22. 6. 2018 do
 12. 12. 2018 je funkcijo začasno opravljal podžupan Valter Ščuka) in Erik
 Modic od leta 2018. Ponovno izvolitev za mandat 2022–2026 potrjuje spodaj
 navedeni uradni volilni izid.
+Uradna občinska stran navaja tudi Uroša Slamiča (1998–2010) in Jožefa
+Adamiča (1994–1998). Za starejše mandate uvoz uporablja tehnične meje
+mandata, ne nujno točnih datumov nastopa funkcije.
 
 ## Sestava sveta: volilni izidi in potrditve mandatov
 

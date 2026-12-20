@@ -73,6 +73,33 @@ def seed_municipality_information(municipality):
         link.tags.add(tag)
 
 
+def import_mayors(municipality, mandate, term):
+    mayor = term.get("mayor")
+    if not mayor:
+        return
+
+    start = local_midnight(term["beginning"])
+    end = local_midnight(term["end_before"]) - timedelta(microseconds=1)
+    periods = [(mayor, start, end)]
+    if acting_mayor := term.get("acting_mayor"):
+        handover = local_midnight(acting_mayor["from"])
+        if not start < handover <= end:
+            raise ValueError(f"Invalid mayor handover for {term['name']}")
+        periods = [
+            (mayor, start, handover - timedelta(microseconds=1)),
+            (acting_mayor["name"], handover, end),
+        ]
+
+    for name, start_time, end_time in periods:
+        PersonMembership.objects.get_or_create(
+            organization=municipality,
+            mandate=mandate,
+            member=named_record(PersonName, name),
+            role="leader",
+            defaults={"start_time": start_time, "end_time": end_time},
+        )
+
+
 @transaction.atomic
 def import_councils(terms):
     council = Organization.objects.get(
@@ -104,6 +131,7 @@ def import_councils(terms):
             defaults={"beginning": start, "ending": end},
         )
         dates = {"start_time": start, "end_time": end}
+        import_mayors(municipality, mandate, term)
         OrganizationMembership.objects.get_or_create(
             organization=municipality, member=council, mandate=mandate, defaults=dates
         )

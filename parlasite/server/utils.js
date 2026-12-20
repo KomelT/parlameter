@@ -2,7 +2,8 @@ const Sentry = require('@sentry/node');
 const fs = require('fs');
 const _ = require('lodash');
 const { sanitizeSlug } = require('./sanitize');
-const { urls, locale, defaultCardDate } = require('../config');
+const { withMandate } = require('./mandates');
+const { urls, locale, defaultCardDate, mandateId } = require('../config');
 
 function formatError(error, indent = '') {
   let lines = [];
@@ -211,8 +212,17 @@ function fixFetchCardArgs(res, cardPath, id, params = {}) {
   params.template = 'site';
   params.locale = res.locals.lang || res.app.locals.lang || locale;
 
-  if (!params.date && defaultCardDate) {
-    params.date = defaultCardDate;
+  const selectedMandate = res.locals.selectedMandate;
+  if (selectedMandate && String(selectedMandate.id) !== String(mandateId)) {
+    params.siteMandate = selectedMandate.id;
+  }
+  const useSnapshotDate =
+    /^(person|group)\//.test(cardPath) ||
+    ['misc/members', 'misc/groups', 'misc/basic-information'].includes(
+      cardPath,
+    );
+  if (!params.date) {
+    params.date = (useSnapshotDate && selectedMandate?.date) || defaultCardDate;
   }
 
   return { cardPath, params };
@@ -309,6 +319,11 @@ const asyncRender = (fn) => (req, res, next) => {
     const i18n = res.locals.i18n || req.app.locals.i18n;
     const renderData = {
       ...data,
+      mandateHref: (
+        path,
+        term = data.sessionMandate || res.locals.selectedMandate,
+      ) => withMandate(path, term, mandateId),
+      ...(data.sessionMandate ? { selectedMandate: data.sessionMandate } : {}),
       slovenianDate,
       sessionName: sessionName.bind({ i18n }),
       joinSessionNamesAndOrgs,

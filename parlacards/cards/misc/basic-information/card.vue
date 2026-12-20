@@ -8,9 +8,10 @@
         <div class="bordertop0">
           <span class="key">
             {{ $t('mayor') }}:
-            <a :href="getLeaderLink()" class="funblue-light-hover">
+            <a v-if="leaderLink" :href="leaderLink" class="funblue-light-hover">
               {{ results.leader?.name }}
             </a>
+            <span v-else>{{ results.leader?.name || $t('no-data') }}</span>
           </span>
         </div>
       </div>
@@ -101,6 +102,13 @@ export default {
         .split(';')
         .map((email) => email.trim())
         .filter(Boolean);
+    },
+    leaderLink() {
+      if (!this.results.leader) return null;
+      const { cardState } = this.$root.$options.contextData;
+      return cardState?.siteMandate
+        ? this.getPersonLink(this.results.leader)
+        : this.getLeaderLink();
     },
   },
   methods: {
